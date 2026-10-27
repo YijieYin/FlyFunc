@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 KNOWN_CSV = "~/known_types_snapshots/known_types_180726.csv"
-LIT_CSV = "~/llm_circuit_analysis/function_extraction_from_papers/extraction_results/cell_function_summaries.csv"
+LIT_CSV = "~/llm_circuit_analysis/function_extraction_from_papers/extraction_results/cell_function_summaries_200626.csv"
 CONNECTOME_DIR = "~/interpret_connectome/data"
 
 # Per dataset: neuron metadata file, its super-class column, and the super classes
@@ -86,6 +86,20 @@ def load_types(dataset, connectome_dir=CONNECTOME_DIR):
     return types[~types.super_class.str.contains(excluded)].reset_index(drop=True)
 
 
+def anonymised_names(dataset, connectome_dir=CONNECTOME_DIR):
+    """Return every cell type of a dataset with its anonymised name (cell_type_<i>).
+
+    Types are numbered in order of first appearance in the metadata file, the same
+    scheme as --dummy-names in llm_circuit_analysis/neuron_interpretation.
+    """
+    path = DATASETS[dataset][0]
+    meta = pd.read_csv(os.path.join(os.path.expanduser(connectome_dir), path),
+                       usecols=["cell_type"], low_memory=False)
+    types = meta.cell_type.unique()
+    return pd.DataFrame({"cell_type": types,
+                         "anonymised_name": [f"cell_type_{i}" for i in range(len(types))]})
+
+
 def sample_panel(types, labelled, n_types, seed=0):
     """Sample the false-cover panel: n_types labelled types, split across super
     classes in proportion to how many scored types each super class has.
@@ -116,6 +130,7 @@ def call_json(client, model, system_prompt, user_prompt, seed=0, temperature=0.0
     """Ask for a JSON object and return it parsed. Retries on unparsable output."""
     last_error = None
     for attempt in range(retries):
+        text = ""
         try:
             response = client.chat.completions.create(
                 model=model,
@@ -126,10 +141,14 @@ def call_json(client, model, system_prompt, user_prompt, seed=0, temperature=0.0
                 max_tokens=max_tokens,
                 response_format={"type": "json_object"},
             )
-            text = response.choices[0].message.content or ""
+            message = response.choices[0].message
+            # Some servers put the answer in a separate reasoning field instead.
+            text = message.content or (message.model_extra or {}).get("reasoning_content") or ""
             text = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL).strip()
-            return json.loads(text)
+            # Take the outermost {...}, ignoring any text or code fences around it.
+            match = re.search(r"\{.*\}", text, flags=re.DOTALL)
+            return json.loads(match.group(0) if match else text)
         except Exception as e:  # parse errors and transient server errors alike
-            last_error = e
+            last_error = f"{e}; reply began: {text[:200]!r}"
             time.sleep(2)
     raise RuntimeError(f"no valid JSON after {retries} attempts: {last_error}")

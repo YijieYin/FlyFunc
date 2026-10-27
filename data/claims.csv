@@ -1,0 +1,2108 @@
+claim_id,statement_id,cell_type,source,claim
+,known_2,additional LC neurons,known,
+known_4_0,known_4,aMe3,known,this neuron provides input to clock neurons
+known_6_0,known_6,aMe8,known,This neuron provides input to clock neurons.
+known_7_0,known_7,AN_AVLP_20,known,This neuron takes part in courtship promotion.
+known_5_0,known_5,aMe6a,known,This neuron provides input to clock neurons.
+known_0_0,known_0,abd_SAG_IN_input,known,This neuron takes part in oviposition.
+known_1_0,known_1,abdominal_terminalia_bristle,known,this neuron takes part in oviposition
+known_1_1,known_1,abdominal_terminalia_bristle,known,this neuron takes part in egg_laying
+known_8_0,known_8,AN03A001,known,This neuron takes part in walking.
+known_3_0,known_3,aMe12,known,This neuron responds to visual chromatic stimuli.
+known_10_0,known_10,AN05B102a,known,This neuron takes part in courtship promotion.
+known_12_0,known_12,AN07B033,known,this neuron takes part in grooming behaviour
+known_9_0,known_9,AN05B023,known,This neuron responds to pheromones.
+known_13_0,known_13,AN07B038,known,This neuron takes part in grooming behaviour.
+known_15_0,known_15,AN07B047,known,This neuron takes part in grooming behaviour.
+known_16_0,known_16,AN07B067,known,This neuron takes part in grooming behaviour.
+known_14_0,known_14,AN07B043,known,This neuron takes part in grooming.
+known_11_0,known_11,AN06B011,known,This neuron takes part in stride.
+known_11_1,known_11,AN06B011,known,This neuron takes part in walking.
+known_17_0,known_17,AN08B022,known,AN08B022 is a neuron type that is associated with the puff state in Drosophila
+known_24_0,known_24,AN10B001,known,This neuron is involved in turning.
+known_22_0,known_22,AN08B134,known,This neuron is involved in proboscis extension.
+known_23_0,known_23,AN09B017,known,This neuron responds to pheromone.
+known_19_0,known_19,AN08B043,known,This neuron responds to sine song.
+known_19_1,known_19,AN08B043,known,This neuron responds to wing vibration.
+known_18_0,known_18,AN08B031,known,This neuron responds to sine song.
+known_18_1,known_18,AN08B031,known,This neuron responds to wing vibration.
+known_20_0,known_20,AN08B059,known,This neuron responds to sine song.
+known_20_1,known_20,AN08B059,known,This neuron responds to wing vibration.
+known_21_0,known_21,AN08B069,known,This neuron responds to sine song.
+known_21_1,known_21,AN08B069,known,This neuron responds to wing vibration.
+known_25_0,known_25,AN10B005,known,This neuron is involved in rest.
+known_28_0,known_28,AN27X005,known,this neuron takes part in walking
+known_27_0,known_27,AN27X004,known,This neuron takes part in flight induction.
+known_26_0,known_26,AN19A018,known,This neuron is involved in halting behaviour.
+known_29_0,known_29,AN27X008,known,This neuron takes part in flight induction.
+known_32_0,known_32,aSP22,known,This neuron takes part in the courtship behavioural motif.
+known_35_0,known_35,CB0041,known,this neuron controls the length of yeast feeding bursts
+known_31_0,known_31,AOTU025,known,This neuron responds to objects in the lateral visual field.
+known_31_1,known_31,AOTU025,known,This neuron steers objects towards the midline.
+known_33_0,known_33,C2,known,This neuron responds to ON visual stimuli.
+known_33_1,known_33,C2,known,This neuron exhibits visual direction selectivity.
+known_38_0,known_38,CB0726,known,this neuron is neuromodulatory
+known_30_0,known_30,AOTU019,known,This neuron responds to objects in the frontal visual field.
+known_30_1,known_30,AOTU019,known,This neuron steers objects towards the midline.
+known_30_2,known_30,AOTU019,known,This neuron increases forward velocity.
+known_36_0,known_36,CB0257,known,This neuron can initiate walking.
+known_36_1,known_36,CB0257,known,This neuron can control walking speed.
+known_34_0,known_34,C3,known,This neuron responds to ON visual stimuli.
+known_34_1,known_34,C3,known,This neuron exhibits direction selectivity to visual stimuli.
+known_40_0,known_40,CB0905,known,This neuron is neuromodulatory.
+known_37_0,known_37,CB0339,known,This neuron takes part in aversive memory retrieval.
+known_37_1,known_37,CB0339,known,This neuron takes part in innate olfactory approach.
+known_42_0,known_42,CB0997,known,this neuron responds to the rate of change of cVA concentration
+known_43_0,known_43,CB2842,known,This neuron takes part in aversive memory retrieval.
+known_43_1,known_43,CB2842,known,This neuron takes part in innate olfactory approach.
+known_44_0,known_44,CB2977,known,This neuron takes part in aversive memory retrieval.
+known_44_1,known_44,CB2977,known,This neuron takes part in innate olfactory approach.
+known_41_0,known_41,CB0916,known,This neuron is involved in neck control.
+known_41_1,known_41,CB0916,known,This neuron is involved in neck motor function.
+known_45_0,known_45,CB3009,known,This neuron takes part in aversive memory retrieval.
+known_45_1,known_45,CB3009,known,This neuron takes part in innate olfactory approach.
+known_39_0,known_39,CB0831,known,This neuron responds to pitch head downward 10-15 degrees.
+known_39_1,known_39,CB0831,known,This neuron takes part in gaze stabilization.
+known_39_2,known_39,CB0831,known,This neuron takes part in neck control.
+known_46_0,known_46,CB3198,known,This neuron takes part in aversive memory retrieval.
+known_46_1,known_46,CB3198,known,This neuron takes part in innate olfactory approach.
+known_47_0,known_47,CB3205,known,This neuron takes part in aversive memory retrieval.
+known_47_1,known_47,CB3205,known,This neuron takes part in innate olfactory approach.
+known_49_0,known_49,claw_tpGRN,known,This neuron responds to carbonation.
+known_49_1,known_49,claw_tpGRN,known,This neuron responds to fatty acids.
+known_50_0,known_50,CL249,known,This neuron can initiate walking.
+known_50_1,known_50,CL249,known,This neuron can control walking speed.
+known_52_0,known_52,"CRZ01,CRZ02",known,This neuron is neuromodulatory and takes part in regulating heart function.
+known_54_0,known_54,CvN_A2,known,this neuron is involved in neck motor function
+known_51_0,known_51,CMU,known,This neuron is involved in uterine contraction.
+known_51_1,known_51,CMU,known,This neuron is involved in egg laying.
+known_55_0,known_55,CvN1,known,This neuron is involved in neck motor function.
+known_53_0,known_53,CvN_A1,known,This neuron is involved in neck motor function.
+known_48_0,known_48,CEM,known,This neuron responds to postingestive signals indicating food has entered the crop.
+known_48_1,known_48,CEM,known,This neuron mediates the decision to allow food to pass from the foregut into the crop.
+known_56_0,known_56,CvN2,known,This neuron is involved in neck motor function.
+known_57_0,known_57,CvN3,known,This neuron is involved in neck motor function.
+known_62_0,known_62,CvN8,known,This neuron is involved in neck motor function.
+known_58_0,known_58,CvN4,known,This neuron is involved in neck control.
+known_58_1,known_58,CvN4,known,This neuron is involved in neck motor function.
+known_59_0,known_59,CvN5,known,This neuron is involved in neck control.
+known_59_1,known_59,CvN5,known,This neuron is involved in neck motor function.
+known_60_0,known_60,CvN6,known,This neuron is involved in neck control.
+known_60_1,known_60,CvN6,known,This neuron is involved in neck motor function.
+known_64_0,known_64,DA1_lPN,known,this neuron responds to cVA male pheromone
+known_65_0,known_65,DA1_vPN,known,this neuron responds to cVA male pheromone
+known_63_0,known_63,D_adPN,known,this neuron responds to dangerous stimuli
+known_63_1,known_63,D_adPN,known,this neuron responds to odours with negative valence
+known_63_2,known_63,D_adPN,known,this neuron responds to pheromones
+known_63_3,known_63,D_adPN,known,this neuron responds to yeast volatiles
+known_66_0,known_66,DA2_lPN,known,this neuron responds to geosmin
+known_66_1,known_66,DA2_lPN,known,this neuron is involved in the perception of danger
+known_67_0,known_67,DA3_adPN,known,this neuron responds to fruity odors
+known_61_0,known_61,CvN7,known,This neuron responds to pitch head downward 10-15 degrees.
+known_61_1,known_61,CvN7,known,This neuron takes part in gaze stabilization.
+known_61_2,known_61,CvN7,known,This neuron takes part in neck control.
+known_71_0,known_71,DC3_adPN,known,This neuron responds to food.
+known_69_0,known_69,DC1_adPN,known,This neuron responds to fruity and dangerous odors.
+known_69_1,known_69,DC1_adPN,known,This neuron is involved in citrus fruit detection for selective oviposition.
+known_68_0,known_68,DA4l_adPN,known,This neuron detects the bacterial metabolite indole.
+known_68_1,known_68,DA4l_adPN,known,This neuron is involved in the detection of dangerous stimuli.
+known_70_0,known_70,DC2_adPN,known,This neuron responds to plant matter.
+known_70_1,known_70,DC2_adPN,known,This neuron mediates an aversive response.
+known_75_0,known_75,DL1_adPN,known,This neuron responds to CO2.
+known_74_0,known_74,dCH,known,This neuron responds to horizontal wide-field motion.
+known_76_0,known_76,DL2d_adPN,known,this neuron responds to decaying fruit
+known_78_0,known_78,DL2v_adPN,known,this neuron responds to decaying fruit
+known_79_0,known_79,DL3_lPN,known,this neuron responds to pheromones
+known_77_0,known_77,DL2d_vPN,known,This neuron responds to decaying fruit.
+known_73_0,known_73,DC4_vPN,known,This neuron responds to acid.
+known_73_1,known_73,DC4_vPN,known,This neuron responds to high concentration CO2.
+known_73_2,known_73,DC4_vPN,known,This neuron mediates aversion to acid.
+known_73_3,known_73,DC4_vPN,known,This neuron mediates aversion to high concentration CO2.
+known_81_0,known_81,DL5_adPN,known,"this neuron responds to alcoholic fermentation, dangerous stimuli, and plant matter"
+known_81_1,known_81,DL5_adPN,known,this neuron responds to aversive odours
+known_80_0,known_80,DL4_adPN,known,"This neuron responds to the sex pheromone of the parasitic wasp L. boulardi, which is dangerous."
+known_84_0,known_84,DM3_adPN,known,"this neuron responds to yeasty, fruity, and dangerous stimuli"
+known_72_0,known_72,DC4_adPN,known,This neuron responds to dangerous conditions.
+known_72_1,known_72,DC4_adPN,known,This neuron responds to acid.
+known_72_2,known_72,DC4_adPN,known,This neuron responds to high concentration CO2.
+known_72_3,known_72,DC4_adPN,known,This neuron mediates aversion to dangerous conditions.
+known_72_4,known_72,DC4_adPN,known,This neuron mediates aversion to acid.
+known_72_5,known_72,DC4_adPN,known,This neuron mediates aversion to high concentration CO2.
+known_85_0,known_85,DM3_vPN,known,"This neuron responds to yeasty, fruity, and dangerous stimuli."
+known_86_0,known_86,Dm3a,known,This neuron responds to stripes.
+known_83_0,known_83,DM2_lPN,known,This neuron responds to alcoholic fermentation and fruity odors.
+known_83_1,known_83,DM2_lPN,known,This neuron mediates attraction to alcoholic fermentation and fruity odors.
+known_88_0,known_88,Dm3c,known,This neuron responds to stripe visual stimuli.
+known_89_0,known_89,Dm3p,known,This neuron responds to stripes.
+known_87_0,known_87,Dm3b,known,This neuron responds to OFF stimuli.
+known_87_1,known_87,Dm3b,known,This neuron is selective for stripe stimuli.
+known_82_0,known_82,DM1_lPN,known,This neuron responds to yeast.
+known_82_1,known_82,DM1_lPN,known,This neuron responds to vinegar.
+known_82_2,known_82,DM1_lPN,known,This neuron responds to CO2 in a phasic manner.
+known_82_3,known_82,DM1_lPN,known,This neuron contributes to attraction to yeast.
+known_82_4,known_82,DM1_lPN,known,This neuron contributes to attraction to vinegar.
+known_82_5,known_82,DM1_lPN,known,This neuron contributes to attraction to CO2.
+known_93_0,known_93,DM4_vPN,known,this neuron responds to yeast
+known_91_0,known_91,Dm3v,known,This neuron responds to stripes.
+known_90_0,known_90,Dm3q,known,This neuron responds to OFF stimuli.
+known_90_1,known_90,Dm3q,known,This neuron is selective for stripes.
+known_94_0,known_94,DM5_lPN,known,this neuron responds to yeasty odors
+known_92_0,known_92,DM4_adPN,known,This neuron responds to yeast.
+known_96_0,known_96,Dm13,known,This neuron responds to UV light.
+known_95_0,known_95,DM6_adPN,known,this neuron responds to yeasty odours
+known_95_1,known_95,DM6_adPN,known,this neuron's activity shows negative covariance with odour valence
+known_97_0,known_97,DM16,known,This neuron responds to OFF stimuli.
+known_99_0,known_99,Dm8a,known,This neuron pools UV light information.
+known_100_0,known_100,Dm8b,known,This neuron pools UV light input.
+known_101_0,known_101,Dm9,known,this neuron is color opponent
+known_101_1,known_101,Dm9,known,this neuron is UV selective
+known_98_0,known_98,Dm8,known,This neuron responds to visual chromatic stimuli.
+known_98_1,known_98,Dm8,known,This neuron takes part in phototaxis.
+known_104_0,known_104,dMS9,known,This neuron takes part in singing behaviour.
+known_104_1,known_104,dMS9,known,This neuron takes part in wing vibration behaviour.
+known_106_0,known_106,DN1pA,known,This neuron exhibits time-of-day-dependent activity.
+known_106_1,known_106,DN1pA,known,This neuron is active in the morning.
+known_107_0,known_107,DN1pB,known,This neuron exhibits time-of-day-dependent activity.
+known_107_1,known_107,DN1pB,known,This neuron is active in the morning.
+known_111_0,known_111,DNa04,known,This neuron is involved in wing steering.
+known_105_0,known_105,DN1a,known,This neuron responds to temperature changes.
+known_105_1,known_105,DN1a,known,This neuron regulates sleep.
+known_105_2,known_105,DN1a,known,This neuron is active in a time-of-day-dependent manner.
+known_112_0,known_112,DNa05,known,this neuron takes part in flight saccades
+known_108_0,known_108,DNa01,known,This neuron is involved in ipsiversive steering.
+known_108_1,known_108,DNa01,known,This neuron has low gain in its steering function.
+known_108_2,known_108,DNa01,known,This neuron is involved in turning.
+known_109_0,known_109,DNa02,known,"This neuron is involved in ipsiversive, high gain steering."
+known_109_1,known_109,DNa02,known,This neuron shortens the stride of the inside leg.
+known_109_2,known_109,DNa02,known,This neuron takes part in goal-directed navigation.
+known_117_0,known_117,DNa15,known,This neuron is involved in turning during flight.
+known_115_0,known_115,DNa12,known,this neuron responds to abdomen curl
+known_115_1,known_115,DNa12,known,this neuron responds to abdomen motion
+known_113_0,known_113,DNa10,known,this neuron is involved in wing thrust
+known_113_1,known_113,DNa10,known,this neuron is involved in lift
+known_113_2,known_113,DNa10,known,this neuron is involved in pitch
+known_110_0,known_110,DNa03,known,This neuron is involved in ipsilateral turning during walking.
+known_110_1,known_110,DNa03,known,This neuron is involved in ipsilateral turning during flight.
+known_110_2,known_110,DNa03,known,This neuron anticipates turns.
+known_110_3,known_110,DNa03,known,This neuron takes part in goal-directed navigation.
+known_114_0,known_114,DNa11,known,This neuron mediates rapid ipsilateral saccadic turning.
+known_114_1,known_114,DNa11,known,This neuron takes part in goal-directed navigation.
+known_118_0,known_118,DNae003,known,This neuron is involved in ipsilateral turning.
+known_116_0,known_116,DNa13,known,This neuron is involved in backwards walking behaviour.
+known_116_1,known_116,DNa13,known,This neuron is involved in turning behaviour.
+known_119_0,known_119,DNae014,known,this neuron is involved in turning or saccade in flight
+known_120_0,known_120,DNb01,known,This neuron is involved in turning during flight.
+,known_128,DNd03,known,
+known_121_0,known_121,DNb02,known,This neuron is involved in turning behavior.
+known_121_1,known_121,DNb02,known,This neuron is involved in front leg flexion.
+known_122_0,known_122,DNb05,known,This neuron is involved in ipsiversive steering.
+known_122_1,known_122,DNb05,known,This neuron is involved in turning.
+,known_127,DNd02,known,
+known_123_0,known_123,DNb06,known,This neuron is involved in contraversive steering.
+known_123_1,known_123,DNb06,known,This neuron is involved in turning.
+known_124_0,known_124,DNb08,known,This neuron is involved in rhythmic leg movements.
+known_126_0,known_126,DNc02,known,This neuron takes part in reproduction.
+known_126_1,known_126,DNc02,known,This neuron takes part in feeding.
+known_130_0,known_130,DNg10,known,this neuron is involved in anterior grooming behavior
+known_132_0,known_132,DNg104,known,this neuron is active during locomotion
+known_125_0,known_125,DNc01,known,This neuron enhances appetitive behaviour.
+known_125_1,known_125,DNc01,known,This neuron enhances food intake.
+known_125_2,known_125,DNc01,known,This neuron sensitizes olfactory signaling.
+known_131_0,known_131,DNg100,known,This neuron responds to forward walking.
+known_129_0,known_129,DNg02,known,this neuron responds to visual motion in flight
+known_129_1,known_129,DNg02,known,this neuron modulates contralateral wingbeat amplitude
+,known_138,DNg22,known,
+known_133_0,known_133,DNg11,known,This neuron is involved in front leg rubbing.
+known_133_1,known_133,DNg11,known,This neuron is involved in grooming.
+,known_141,DNg30,known,
+known_137_0,known_137,DNg17,known,This neuron responds to wingbeat amplitude.
+known_139_0,known_139,DNg26,known,This neuron takes part in reproduction.
+known_140_0,known_140,DNg28,known,This neuron takes part in feeding.
+known_134_0,known_134,DNg12,known,This neuron is involved in front leg rubbing.
+known_134_1,known_134,DNg12,known,This neuron is involved in ventral head sweeps.
+known_134_2,known_134,DNg12,known,This neuron is involved in grooming.
+known_136_0,known_136,DNg14,known,This neuron is involved in abdominal curling behaviour.
+known_136_1,known_136,DNg14,known,This neuron is involved in vibration response.
+known_135_0,known_135,DNg13,known,This neuron is involved in ipsiversive steering.
+known_135_1,known_135,DNg13,known,This neuron is involved in turning.
+known_135_2,known_135,DNg13,known,This neuron lengthens the stride of the outside leg.
+known_143_0,known_143,DNg55,known,this neuron takes part in walking behaviour
+,known_146,DNg70,known,
+known_145_0,known_145,DNg66,known,Eliminating this neuron leads to an increase in male-male courtship
+known_147_0,known_147,DNg75,known,this neuron responds to forward walking
+known_144_0,known_144,DNg62,known,this neuron is involved in antennal grooming
+known_144_1,known_144,DNg62,known,this neuron is involved in uncoordinated front leg movement in headless animals
+known_148_0,known_148,DNg97,known,this neuron responds to forward walking
+known_148_1,known_148,DNg97,known,this neuron takes part in forward walking
+known_149_0,known_149,DNge011,known,This neuron takes part in antennal grooming.
+known_150_0,known_150,DNge012,known,This neuron takes part in antennal grooming.
+known_151_0,known_151,DNge050,known,this neuron takes part in walking behaviour
+,known_154,DNge138,known,
+known_142_0,known_142,DNg34,known,This neuron has a graded relationship with forward velocity.
+known_142_1,known_142,DNg34,known,This neuron responds to octopamine.
+known_142_2,known_142,DNg34,known,Eliminating fruitless in this neuron leads to an increase in male-male courtship.
+,known_155,DNge149,known,
+,known_158,DNge152,known,
+,known_157,DNge151,known,
+known_152_0,known_152,DNge053,known,This neuron takes part in walking.
+known_153_0,known_153,DNge078,known,this neuron takes part in antennal grooming
+known_153_1,known_153,DNge078,known,this neuron takes part in front leg approach in headless animals
+known_156_0,known_156,DNge150,known,Eliminating this neuron leads to an increase in male-male courtship
+known_159_0,known_159,DNge172,known,This neuron takes part in oviposition.
+known_160_0,known_160,DNp01,known,This neuron takes part in the escape takeoff behaviour.
+known_163_0,known_163,DNp04,known,this neuron takes part in the escape_takeoff behaviour
+known_162_0,known_162,DNp03,known,This neuron responds to looming stimuli.
+known_162_1,known_162,DNp03,known,This neuron takes part in flight saccades.
+known_167_0,known_167,DNp10,known,This neuron takes part in landing behaviour.
+known_161_0,known_161,DNp02,known,This neuron is involved in backward-jumping behavior.
+known_161_1,known_161,DNp02,known,This neuron is involved in escape takeoff behavior.
+known_165_0,known_165,DNp07,known,This neuron takes part in landing.
+known_164_0,known_164,DNp06,known,this neuron is involved in turning behaviour
+known_164_1,known_164,DNp06,known,this neuron is involved in flight behaviour
+known_164_2,known_164,DNp06,known,this neuron is involved in escape takeoff behaviour
+,known_174,DNp27,known,
+known_169_0,known_169,DNp13,known,This neuron takes part in oviposition.
+known_169_1,known_169,DNp13,known,This neuron takes part in reproduction.
+known_173_0,known_173,DNp25,known,this neuron responds to thermo-hygro stimuli
+known_168_0,known_168,DNp11,known,This neuron is involved in forward-jumping behavior.
+known_168_1,known_168,DNp11,known,This neuron is involved in escape takeoff behavior.
+known_172_0,known_172,DNp22,known,This neuron responds to visual rotation in the azimuth direction.
+,known_175,DNp28,known,
+known_166_0,known_166,DNp09,known,This neuron responds to unilateral activation by turning on.
+known_166_1,known_166,DNp09,known,This neuron responds to bilateral activation by promoting forward movement.
+known_166_2,known_166,DNp09,known,This neuron takes part in the behaviour of abdomen curling.
+known_166_3,known_166,DNp09,known,This neuron takes part in the behaviour of freezing.
+known_178_0,known_178,DNp31,known,this neuron takes part in wing power
+known_177_0,known_177,DNp30,known,This neuron is a neuromodulatory neuron that takes part in hunger.
+,known_179,DNp32,known,
+known_180_0,known_180,DNp37,known,This neuron is involved in vaginal plate opening.
+known_170_0,known_170,DNp15,known,This neuron is involved in turning behaviour.
+known_170_1,known_170,DNp15,known,This neuron is involved in walking behaviour.
+known_170_2,known_170,DNp15,known,This neuron is involved in flight behaviour.
+known_170_3,known_170,DNp15,known,This neuron is tuned to rotation between roll and yaw axes.
+known_176_0,known_176,DNp29,known,Stimulation of this neuron mimics food-deprivation.
+known_176_1,known_176,DNp29,known,This neuron is involved in abdomen grooming.
+known_171_0,known_171,DNp20,known,This neuron responds to visual rotation at an azimuth of -139 degrees.
+known_171_1,known_171,DNp20,known,This neuron has slow dynamics.
+known_171_2,known_171,DNp20,known,This neuron increases contralateral wing amplitude.
+known_171_3,known_171,DNp20,known,This neuron increases contralateral wing deviation.
+known_182_0,known_182,DNp44,known,this neuron responds to thermo-hygro stimuli
+known_181_0,known_181,DNp42,known,This neuron is involved in geosmin avoidance.
+known_181_1,known_181,DNp42,known,This neuron is involved in backing up.
+known_183_0,known_183,DNp50,known,This neuron is involved in backwards walking behaviour.
+,known_185,DNpe048,known,
+known_184_0,known_184,DNp62,known,this neuron is a neuromodulatory neuron
+known_184_1,known_184,DNp62,known,this neuron is involved in hunger
+known_186_0,known_186,DNx02,known,This neuron is involved in neck motor function.
+,known_192,dPR1,known,
+known_187_0,known_187,dorsal_tpGRN,known,this neuron facilitates ingestion to increase yeast feeding burst length
+known_193_0,known_193,DProN1,known,this neuron is a neck motor neuron
+known_188_0,known_188,DP1l_adPN,known,This neuron responds to alcoholic fermentation.
+known_188_1,known_188,DP1l_adPN,known,This neuron responds to acid.
+known_189_0,known_189,DP1l_vPN,known,This neuron responds to alcoholic fermentation.
+known_189_1,known_189,DP1l_vPN,known,This neuron responds to acid.
+known_190_0,known_190,DP1m_adPN,known,This neuron responds to alcoholic fermentation.
+known_190_1,known_190,DP1m_adPN,known,This neuron responds to acid.
+known_191_0,known_191,DP1m_vPN,known,This neuron responds to alcoholic fermentation.
+known_191_1,known_191,DP1m_vPN,known,This neuron responds to acid.
+known_194_0,known_194,DProN2,known,This neuron is a neck motor neuron.
+known_195_0,known_195,DProN3,known,This neuron is a neck motor neuron.
+known_196_0,known_196,DProN4,known,This neuron is a neck motor neuron.
+known_197_0,known_197,DProN5,known,this neuron is a neck motor neuron
+known_200_0,known_200,ER4d,known,This neuron responds to ipsilateral vertical bars.
+known_202_0,known_202,FC2,known,this neuron is involved in allocentric goal processing
+known_201_0,known_201,FB2B,known,This neuron takes part in innate electric shock avoidance.
+known_205_0,known_205,GLNO,known,This neuron responds to rotational velocity.
+known_199_0,known_199,ER2,known,This neuron has a visual receptive field spanning 59 degrees in width and 30 degrees in height.
+known_204_0,known_204,FD3,known,this neuron responds to horizontal widefield visual motion
+known_198_0,known_198,EPG,known,This neuron is involved in heading direction.
+known_198_1,known_198,EPG,known,This neuron is involved in angular path integration.
+known_203_0,known_203,FD1,known,This neuron responds to horizontal widefield visual motion.
+known_211_0,known_211,HRN_VP1l,known,this neuron responds to humidity
+known_206_0,known_206,H1,known,This neuron responds to horizontal widefield visual motion.
+known_210_0,known_210,HRN_VP1d,known,this neuron is a hygrosensory neuron
+known_207_0,known_207,H2,known,This neuron responds to horizontal widefield motion in the visual system.
+known_213_0,known_213,HRN_VP5,known,this neuron responds to humidity
+known_208_0,known_208,HBeyelet,known,This neuron is involved in circadian photosensitivity.
+known_212_0,known_212,HRN_VP4,known,This neuron responds to dry conditions.
+known_217_0,known_217,HST,known,This neuron responds to horizontal flow.
+known_209_0,known_209,hDeltaC,known,This neuron responds to odor and wind direction.
+known_209_1,known_209,hDeltaC,known,This neuron's sparse activation promotes navigation.
+known_209_2,known_209,hDeltaC,known,This neuron is required for persistent upwind orientation during odor.
+known_219_0,known_219,IPC,known,This neuron secretes Drosophila insulin-like peptides.
+known_220_0,known_220,Janu-AstA,known,This neuron responds to thirst.
+known_220_1,known_220,Janu-AstA,known,This neuron drives water-seeking behaviour.
+known_216_0,known_216,HSS,known,This neuron responds to rotation about the yaw axis.
+known_216_1,known_216,HSS,known,This neuron responds to rotation about the azimuthal axis.
+known_215_0,known_215,HSN,known,This neuron responds to rotation about the yaw axis.
+known_215_1,known_215,HSN,known,This neuron responds to rotation about the azimuthal axis.
+known_221_0,known_221,JO-A,known,This neuron responds to high frequency sound.
+known_221_1,known_221,JO-A,known,This neuron responds to courtship song.
+known_221_2,known_221,JO-A,known,This neuron is activated in flight.
+known_222_0,known_222,JO-B,known,This neuron responds to low frequency sound.
+known_214_0,known_214,HSE,known,This neuron responds to horizontal flow.
+known_214_1,known_214,HSE,known,This neuron responds to widefield visual motion.
+known_214_2,known_214,HSE,known,This neuron responds to rotation about the yaw axis.
+known_214_3,known_214,HSE,known,This neuron responds to rotation about the azimuthal axis.
+known_229_0,known_229,JO-D,known,This neuron responds to vibration and static deflection of the antennal receiver.
+known_229_1,known_229,JO-D,known,This neuron responds to wing beat oscillation power in flight.
+known_223_0,known_223,JO-C,known,This neuron responds to static deflection (push) of the antenna.
+known_223_1,known_223,JO-C,known,Activation of this neuron induces grooming.
+known_223_2,known_223,JO-C,known,Activation of this neuron induces wing flapping.
+known_223_3,known_223,JO-C,known,This neuron takes part in wing beat oscillation power in flight.
+known_224_0,known_224,JO-CA,known,This neuron responds to static deflection (push) of the antenna.
+known_224_1,known_224,JO-CA,known,Activation of this neuron induces grooming.
+known_224_2,known_224,JO-CA,known,Activation of this neuron induces wing flapping.
+known_224_3,known_224,JO-CA,known,This neuron takes part in wing beat oscillation power in flight.
+known_227_0,known_227,JO-DA,known,This neuron responds to vibration of the antennal receiver.
+known_227_1,known_227,JO-DA,known,This neuron responds to static deflection of the antennal receiver.
+known_227_2,known_227,JO-DA,known,This neuron responds to wing beat oscillation power in flight.
+known_228_0,known_228,JO-DP,known,This neuron responds to vibration of the antennal receiver.
+known_228_1,known_228,JO-DP,known,This neuron responds to static deflection of the antennal receiver.
+known_228_2,known_228,JO-DP,known,This neuron responds to wing beat oscillation power in flight.
+known_225_0,known_225,JO-CL,known,This neuron responds to static deflection (push) of the antenna.
+known_225_1,known_225,JO-CL,known,Activation of this neuron induces grooming.
+known_225_2,known_225,JO-CL,known,Activation of this neuron induces wing flapping.
+known_225_3,known_225,JO-CL,known,This neuron takes part in wing beat oscillation power in flight.
+known_226_0,known_226,JO-CM,known,This neuron responds to static deflection (push) of the antenna.
+known_226_1,known_226,JO-CM,known,Activation of this neuron induces grooming.
+known_226_2,known_226,JO-CM,known,Activation of this neuron induces wing flapping.
+known_226_3,known_226,JO-CM,known,This neuron takes part in wing beat oscillation power in flight.
+,known_239,l-LNv,known,
+known_238_0,known_238,JO-F,known,This neuron responds to backward motion.
+known_238_1,known_238,JO-F,known,This neuron takes part in grooming behaviour.
+known_237_0,known_237,JO-E,known,This neuron responds to static deflection (pull) of the antenna.
+known_237_1,known_237,JO-E,known,Activation of this neuron induces grooming.
+known_237_2,known_237,JO-E,known,Activation of this neuron induces wing flapping.
+known_243_0,known_243,L4,known,This neuron is involved in forward motion.
+known_242_0,known_242,L3,known,This neuron responds to OFF motion.
+known_242_1,known_242,L3,known,This neuron non-linearly amplifies dim stimuli.
+known_240_0,known_240,L1,known,This neuron responds to ON motion.
+known_240_1,known_240,L1,known,This neuron is responsive to OFF stimuli.
+known_244_0,known_244,LAL013,known,This neuron is involved in ipsilateral turning.
+known_244_1,known_244,LAL013,known,This neuron causes forward speed reduction upon bilateral activation.
+known_245_0,known_245,LAL073,known,This neuron regulates walking speed in a bidirectional manner.
+known_245_1,known_245,LAL073,known,This neuron scales odour-evoked run length.
+known_241_0,known_241,L2,known,This neuron is responsive to OFF stimuli.
+known_241_1,known_241,L2,known,This neuron is selective for blue light.
+known_241_2,known_241,L2,known,This neuron provides OFF motion input.
+known_246_0,known_246,LAL089,known,This neuron is involved in turning behaviour.
+known_246_1,known_246,LAL089,known,This neuron is associated with lower speed.
+known_246_2,known_246,LAL089,known,This neuron is involved in odour-evoked offset search.
+known_250_0,known_250,LB1b,known,This neuron responds to bitter taste.
+known_252_0,known_252,LB1d,known,this neuron responds to bitter taste
+known_247_0,known_247,LAL091,known,This neuron is involved in turning behaviour.
+known_247_1,known_247,LAL091,known,This neuron is associated with lower speed.
+known_247_2,known_247,LAL091,known,This neuron is involved in odour-evoked offset search.
+known_249_0,known_249,LB1a,known,This neuron responds to bitter taste.
+known_248_0,known_248,LAL093,known,This neuron is involved in turning behaviour.
+known_248_1,known_248,LAL093,known,This neuron is associated with lower speed.
+known_248_2,known_248,LAL093,known,This neuron is involved in odour-evoked offset search.
+known_251_0,known_251,LB1c,known,This neuron responds to bitter taste.
+known_253_0,known_253,LB1e,known,this neuron responds to glutamate with a mild aversive response
+known_254_0,known_254,LB3a,known,this neuron responds to water
+known_254_1,known_254,LB3a,known,this neuron takes part in appetitive behaviour
+known_255_0,known_255,LB3b,known,this neuron responds to sweet stimuli
+known_259_0,known_259,LC10b,known,this neuron responds to small visual objects
+known_257_0,known_257,LB3d,known,This neuron is involved in high salt avoidance.
+known_256_0,known_256,LB3c,known,This neuron responds to sweet stimuli.
+known_261_0,known_261,LC10d,known,this neuron responds to small visual objects
+known_260_0,known_260,LC10c,known,This neuron responds to small visual objects.
+known_262_0,known_262,LC10e,known,This neuron responds to small visual objects.
+known_263_0,known_263,LC11,known,This neuron responds to small visual objects.
+known_258_0,known_258,LC10a,known,This neuron responds to small visual objects.
+known_258_1,known_258,LC10a,known,This neuron takes part in courtship behaviour.
+known_269_0,known_269,LC21,known,this neuron responds to small visual objects
+known_268_0,known_268,LC18,known,This neuron is involved in small object detection.
+known_271_0,known_271,LC26,known,this neuron responds to visual loom stimuli
+known_271_1,known_271,LC26,known,this neuron responds to visual small object stimuli
+known_265_0,known_265,LC15,known,This neuron responds to thin vertical bars in the visual field.
+known_265_1,known_265,LC15,known,This neuron responds to large objects in the visual field.
+known_264_0,known_264,LC12,known,This neuron responds to visual loom stimuli.
+known_264_1,known_264,LC12,known,This neuron responds to visual large objects.
+known_264_2,known_264,LC12,known,This neuron responds to visual small objects.
+known_267_0,known_267,LC17,known,this neuron responds to visual loom stimuli
+known_267_1,known_267,LC17,known,this neuron responds to visual large objects
+known_267_2,known_267,LC17,known,this neuron responds to visual small objects
+known_267_3,known_267,LC17,known,this neuron forms electrical synapses for object tracking in flight
+known_270_0,known_270,LC25,known,This neuron responds to complex line motion.
+known_270_1,known_270,LC25,known,This neuron responds to visual thin vertical bar.
+,known_277,LgLG1a,known,
+,known_278,LgLG1b,known,
+known_266_0,known_266,LC16,known,This neuron responds to visual loom stimuli.
+known_266_1,known_266,LC16,known,This neuron is involved in retreat behavior.
+known_266_2,known_266,LC16,known,This neuron contributes to backwards movement behavior.
+known_266_3,known_266,LC16,known,This neuron contributes to freezing behavior.
+known_266_4,known_266,LC16,known,This neuron takes part in walking behavior.
+known_276_0,known_276,LgAG2,known,this neuron responds to appetitive tastants
+,known_279,LgLG2,known,
+,known_280,LgLG3,known,
+known_274_0,known_274,LC9,known,This neuron responds to visual loom stimuli.
+known_274_1,known_274,LC9,known,This neuron responds to visual small object stimuli.
+known_274_2,known_274,LC9,known,This neuron takes part in courtship behaviour.
+known_274_3,known_274,LC9,known,This neuron takes part in backward walking behaviour.
+known_282_0,known_282,LgLG5,known,this neuron responds to contact pheromone sensation
+known_272_0,known_272,LC4,known,This neuron responds to looming stimuli.
+known_272_1,known_272,LC4,known,This neuron takes part in the visual_loom process.
+known_272_2,known_272,LC4,known,This neuron takes part in the flight process.
+known_272_3,known_272,LC4,known,This neuron takes part in the escape_takeoff behaviour.
+known_275_0,known_275,LgAG1,known,this neuron responds to bitter aversive compounds
+known_275_1,known_275,LgAG1,known,this neuron responds to secreted cuticular hydrocarbons
+known_275_2,known_275,LgAG1,known,this neuron inhibits conspecific male courtship
+known_275_3,known_275,LgAG1,known,this neuron inhibits interspecies courtship
+known_281_0,known_281,LgLG4,known,This neuron responds to appetitive sugar.
+known_281_1,known_281,LgLG4,known,This neuron responds to low salt.
+known_273_0,known_273,LC6,known,This neuron responds to visual loom stimuli.
+known_273_1,known_273,LC6,known,This neuron responds to visual small object stimuli.
+known_273_2,known_273,LC6,known,This neuron takes part in flight behaviour.
+known_273_3,known_273,LC6,known,This neuron takes part in escape takeoff behaviour.
+known_283_0,known_283,LgLG6,known,this neuron responds to contact pheromone sensation
+known_284_0,known_284,LgLG7,known,this neuron responds to contact pheromone sensation
+known_287_0,known_287,LHAD1b2_a,known,this neuron drives approach
+known_286_0,known_286,LHAD1b2,known,This neuron drives approach behaviour.
+known_285_0,known_285,LgLG8,known,this neuron responds to contact pheromone sensation
+known_290_0,known_290,LHAD1b2_d,known,this neuron drives approach
+known_291_0,known_291,"LHAD1b2_a,LHAD1b2_c",known,This neuron drives approach
+known_288_0,known_288,LHAD1b2_b,known,This neuron drives approach.
+known_292_0,known_292,LHAD3b1,known,This neuron is involved in aversion.
+known_289_0,known_289,LHAD1b2_c,known,This neuron drives approach.
+known_293_0,known_293,LHAD3b1_a,known,This neuron is involved in aversion.
+known_295_0,known_295,LHAD3b1_c,known,This neuron is involved in aversion.
+known_294_0,known_294,LHAD3b1_b,known,This neuron is involved in aversion.
+known_296_0,known_296,LHAD3b1_d,known,This neuron is involved in aversion.
+known_297_0,known_297,LHAD3b1_e,known,This neuron is involved in aversion.
+known_298_0,known_298,LHAD3b1_f,known,This neuron is involved in aversion.
+known_299_0,known_299,LHAD3b1_g,known,This neuron is involved in aversion.
+known_300_0,known_300,LHAD3b1_h,known,This neuron is involved in aversion.
+known_301_0,known_301,LHAV1a1,known,This neuron takes part in aversive odour processing.
+known_303_0,known_303,LHAV4g8,known,This neuron has negative covariance with odour valence.
+known_302_0,known_302,LHAV2a2,known,This neuron responds to the rate of change of cVA concentration.
+known_307_0,known_307,LHPV4a1,known,This neuron is involved in aversion.
+known_308_0,known_308,"LHPV4a1,LHPV4a2",known,This neuron is involved in aversion.
+known_304_0,known_304,LHPD2a1,known,This neuron takes part in aversive memory retrieval.
+known_304_1,known_304,LHPD2a1,known,This neuron takes part in innate olfactory approach.
+known_309_0,known_309,LHPV4a2,known,This neuron is involved in aversion.
+known_310_0,known_310,LHPV4a3,known,This neuron is involved in aversion.
+known_305_0,known_305,LHPD2b1,known,This neuron takes part in aversive memory retrieval.
+known_305_1,known_305,LHPD2b1,known,This neuron takes part in innate olfactory approach.
+known_311_0,known_311,LHPV4a4,known,This neuron is involved in aversion.
+known_306_0,known_306,LHPV2g1,known,This neuron is involved in early hot/cold avoidance.
+known_306_1,known_306,LHPV2g1,known,This neuron senses rapid temperature change and temperature value.
+known_306_2,known_306,LHPV2g1,known,This neuron is not involved in aversive odour avoidance.
+known_312_0,known_312,LHPV4a4_a,known,This neuron is involved in aversion.
+known_313_0,known_313,LHPV4a4_b,known,This neuron is involved in aversion.
+known_315_0,known_315,LHPV4a5,known,This neuron is involved in aversion.
+known_317_0,known_317,LHPV4a5_b,known,This neuron is involved in aversion.
+known_314_0,known_314,LHPV4a4_c,known,This neuron is involved in aversion.
+known_316_0,known_316,LHPV4a5_a,known,This neuron is involved in aversion.
+known_318_0,known_318,"LHPV4a5, LHPV4k1",known,This neuron is involved in aversion.
+known_320_0,known_320,LHPV5a1_a,known,This neuron takes part in attraction.
+known_321_0,known_321,LHPV5a1_b,known,this neuron takes part in attraction
+known_319_0,known_319,LHPV5a1,known,This neuron is involved in aversion.
+known_325_0,known_325,LHPV5c1_b,known,This neuron is involved in aversion.
+known_326_0,known_326,LHPV5c1_c,known,This neuron is involved in aversion.
+known_323_0,known_323,LHPV5c1,known,This neuron is involved in aversion.
+known_322_0,known_322,LHPV5a2,known,This neuron responds to odour valence.
+known_324_0,known_324,LHPV5c1_a,known,This neuron is involved in aversion.
+known_329_0,known_329,lLN2F_b,known,this neuron is involved in presynaptic global gain control
+known_327_0,known_327,LHPV5c1_d,known,This neuron is involved in aversion.
+known_331_0,known_331,lLN2P_b,known,This neuron is involved in intra-glomerular gain control.
+known_330_0,known_330,lLN2P_a,known,This neuron is involved in intra-glomerular gain control.
+known_334_0,known_334,LPLC2,known,This neuron is involved in looming escape behavior.
+known_335_0,known_335,LPT04_HST,known,This neuron responds to horizontal wide-field motion.
+known_337_0,known_337,LPT22,known,this neuron responds to horizontal widefield motion
+known_333_0,known_333,LPLC1,known,This neuron responds to visual loom stimuli.
+known_333_1,known_333,LPLC1,known,This neuron is involved in collision avoidance behavior.
+known_338_0,known_338,LPT23,known,this neuron responds to horizontal widefield motion
+known_339_0,known_339,LPT26,known,this neuron responds to horizontal widefield motion
+known_332_0,known_332,lLN2P_c,known,This neuron postsynaptic PN inhibition.
+known_332_1,known_332,lLN2P_c,known,This neuron is involved in intra-glomerular gain control.
+known_336_0,known_336,LPT21,known,This neuron responds to horizontal wide-field motion.
+known_340_0,known_340,LPT27,known,This neuron responds to vertical wide-field motion.
+known_343_0,known_343,LPT31,known,this neuron responds to vertical wide-field motion
+known_341_0,known_341,LPT28,known,This neuron responds to vertical wide-field motion.
+known_345_0,known_345,LPT45_dCal1,known,this neuron responds to vertical wide-field motion
+known_347_0,known_347,LPT48_vCal3,known,this neuron responds to vertical wide-field motion
+known_342_0,known_342,LPT30,known,This neuron responds to vertical wide-field motion.
+known_344_0,known_344,LPT42_Nod4,known,This neuron responds to horizontal widefield motion.
+known_346_0,known_346,LPT47_vCal2,known,This neuron responds to vertical wide-field motion.
+known_348_0,known_348,LPT49,known,This neuron responds to vertical wide-field motion.
+known_349_0,known_349,LPT50,known,This neuron responds to vertical wide-field motion.
+known_352_0,known_352,M_l2PNm16,known,this neuron responds to the rate of temperature change
+known_353_0,known_353,M_l2PNm17,known,this neuron responds to the rate of temperature change
+known_350_0,known_350,LT52,known,This neuron detects leg movements during head grooming.
+known_354_0,known_354,M_lPNm11A,known,This neuron responds to the rate of temperature change.
+known_355_0,known_355,M_lPNm11B,known,This neuron responds to the rate of temperature change.
+known_356_0,known_356,M_lPNm11C,known,This neuron responds to the rate of temperature change.
+known_357_0,known_357,M_lv2PN9t49,known,this neuron responds to temperature and humidity
+known_360_0,known_360,M_vPNml60,known,this neuron responds to temperature and humidity
+known_351_0,known_351,M_l2PN10t19,known,This neuron responds to decaying fruit.
+known_351_1,known_351,M_l2PN10t19,known,This neuron responds to thermohygro conditions.
+known_351_2,known_351,M_l2PN10t19,known,This neuron is thermosensory.
+known_359_0,known_359,M_smPNm1,known,This neuron responds to temperature changes.
+known_359_1,known_359,M_smPNm1,known,This neuron responds to humidity changes.
+known_361_0,known_361,M_vPNml61,known,This neuron responds to temperature and humidity.
+known_362_0,known_362,M_vPNml62,known,this neuron responds to temperature and humidity
+known_364_0,known_364,MBON02,known,this neuron takes part in appetitive memory
+known_365_0,known_365,MBON03,known,This neuron takes part in appetitive memory.
+known_366_0,known_366,MBON04,known,This neuron takes part in appetitive memory.
+known_363_0,known_363,MBON01,known,This neuron takes part in appetitive memory.
+known_363_1,known_363,MBON01,known,This neuron takes part in courtship memory.
+known_358_0,known_358,M_lvPNm48,known,This neuron responds to humidity.
+known_358_1,known_358,M_lvPNm48,known,This neuron responds to heating.
+known_358_2,known_358,M_lvPNm48,known,This neuron responds to olfaction.
+known_358_3,known_358,M_lvPNm48,known,This neuron is involved in thermohygroception.
+known_367_0,known_367,MBON05,known,this neuron takes part in appetitive memory
+known_367_1,known_367,MBON05,known,activation of this neuron drives avoidance
+known_368_0,known_368,MBON06,known,this neuron responds to olfactory stimuli
+known_368_1,known_368,MBON06,known,this neuron takes part in appetitive memory
+known_369_0,known_369,MBON07,known,this neuron takes part in appetitive memory
+known_369_1,known_369,MBON07,known,this neuron promotes second-order memory
+known_371_0,known_371,MBON10,known,This neuron takes part in aversive memory.
+known_374_0,known_374,MBON13,known,This neuron takes part in aversive memory.
+known_370_0,known_370,MBON09,known,This neuron responds to olfactory stimuli.
+known_370_1,known_370,MBON09,known,This neuron responds to visual stimuli.
+known_370_2,known_370,MBON09,known,This neuron takes part in aversive memory.
+known_370_3,known_370,MBON09,known,Activation of this neuron drives approach behaviour.
+known_376_0,known_376,MBON15,known,This neuron takes part in aversive memory.
+known_377_0,known_377,MBON15-like,known,This neuron takes part in aversive memory.
+known_373_0,known_373,MBON12,known,This neuron takes part in aversive memory.
+known_373_1,known_373,MBON12,known,Activation of this neuron drives approach.
+known_375_0,known_375,MBON14,known,This neuron takes part in aversive memory.
+known_375_1,known_375,MBON14,known,This neuron takes part in appetitive learning.
+known_372_0,known_372,MBON11,known,This neuron takes part in hunger.
+known_372_1,known_372,MBON11,known,This neuron takes part in aversive memory.
+known_372_2,known_372,MBON11,known,Activation of this neuron drives approach.
+known_378_0,known_378,MBON16,known,This neuron responds to novelty.
+known_378_1,known_378,MBON16,known,This neuron is involved in aversive memory.
+known_378_2,known_378,MBON16,known,This neuron exhibits familiarity suppression.
+known_383_0,known_383,MBON20,known,This neuron takes part in aversive memory.
+known_381_0,known_381,MBON18,known,this neuron takes part in aversive memory
+known_381_1,known_381,MBON18,known,activation of this neuron drives approach
+known_382_0,known_382,MBON19,known,This neuron responds to visual stimuli.
+known_382_1,known_382,MBON19,known,This neuron is involved in aversive memory.
+known_385_0,known_385,MBON23,known,This neuron takes part in aversive memory.
+known_379_0,known_379,MBON17,known,This neuron is involved in aversive memory.
+known_379_1,known_379,MBON17,known,This neuron responds to novelty.
+known_379_2,known_379,MBON17,known,This neuron exhibits familiarity suppression.
+known_380_0,known_380,MBON17-like,known,This neuron is involved in aversive memory.
+known_380_1,known_380,MBON17-like,known,This neuron responds to novelty.
+known_380_2,known_380,MBON17-like,known,This neuron exhibits familiarity suppression.
+known_387_0,known_387,MBON25,known,This neuron takes part in appetitive memory.
+known_386_0,known_386,MBON24,known,This neuron responds to mechanosensory stimuli.
+known_386_1,known_386,MBON24,known,This neuron responds to gustatory stimuli.
+known_386_2,known_386,MBON24,known,This neuron takes part in appetitive memory.
+known_389_0,known_389,MBON27,known,This neuron responds to visual stimuli.
+known_389_1,known_389,MBON27,known,This neuron takes part in appetitive memory.
+known_392_0,known_392,MBON30,known,This neuron takes part in aversive memory.
+known_390_0,known_390,MBON28,known,This neuron takes part in aversive memory.
+known_390_1,known_390,MBON28,known,This neuron responds to novelty.
+known_393_0,known_393,MBON31,known,This neuron takes part in aversive memory.
+known_388_0,known_388,MBON26,known,This neuron responds to thermohygro stimuli.
+known_388_1,known_388,MBON26,known,This neuron takes part in appetitive memory.
+known_388_2,known_388,MBON26,known,Activation of this neuron increases angular motion.
+known_394_0,known_394,MBON32,known,this neuron responds to visual stimuli
+known_394_1,known_394,MBON32,known,this neuron is involved in aversive memory
+known_384_0,known_384,MBON21,known,This neuron takes part in appetitive memory.
+known_384_1,known_384,MBON21,known,Activation of this neuron drives avoidance.
+known_384_2,known_384,MBON21,known,This neuron is sufficient for aversive memory as an unconditioned stimulus.
+known_384_3,known_384,MBON21,known,This neuron is associated with low walking speed.
+known_384_4,known_384,MBON21,known,This neuron is associated with orientation toward upwind at stimulation conclusion.
+known_397_0,known_397,MBON35,known,this neuron responds to visual stimuli
+known_396_0,known_396,MBON34,known,This neuron takes part in aversive memory.
+known_399_0,known_399,MeMe_e10,known,this neuron responds to visual polarized light
+known_391_0,known_391,MBON29,known,This neuron takes part in appetitive memory.
+known_391_1,known_391,MBON29,known,Activation of this neuron drives avoidance.
+known_391_2,known_391,MBON29,known,This neuron is sufficient for aversive memory as an unconditioned stimulus.
+known_391_3,known_391,MBON29,known,Activation of this neuron increases angular motion.
+known_398_0,known_398,MDN,known,This neuron is involved in backwards walking behaviour in Drosophila.
+known_400_0,known_400,mesVUM-MJ,known,This neuron takes part in flight.
+known_402_0,known_402,MeTu2a,known,this neuron responds to polarized light
+known_401_0,known_401,MeTu1,known,this neuron responds to thin vertical bars in the visual field
+known_403_0,known_403,MeTu2b,known,This neuron responds to polarized light.
+known_406_0,known_406,MeTu3c,known,this neuron responds to chromatic visual stimuli
+known_405_0,known_405,MeTu3b,known,this neuron responds to visual chromatic stimuli
+known_404_0,known_404,MeTu3a,known,This neuron responds to polarized light.
+known_395_0,known_395,MBON33,known,This neuron is involved in visual aversive memory.
+known_395_1,known_395,MBON33,known,Activation of this neuron drives attraction.
+known_395_2,known_395,MBON33,known,"This neuron is sufficient for appetitive memory when acting as an unconditioned stimulus, likely through reward dopaminergic neurons (DANs)."
+known_409_0,known_409,MeTu4c,known,this neuron is a visual neuron
+known_407_0,known_407,MeTu4a,known,This neuron is involved in visual processing.
+known_408_0,known_408,MeTu4b,known,This neuron is involved in visual processing.
+known_411_0,known_411,Mi1,known,this neuron responds to ON stimuli with a delayed response
+known_410_0,known_410,MeTu4d,known,This neuron is involved in visual processing.
+known_414_0,known_414,Mi4,known,This neuron is an inhibitory neuron.
+known_412_0,known_412,Mi2,known,This neuron responds to OFF stimuli.
+known_415_0,known_415,Mi9,known,This neuron is responsive to OFF stimuli.
+known_416_0,known_416,MN1,known,This neuron controls proboscis positioning.
+known_417_0,known_417,MN2Da,known,This neuron controls proboscis positioning.
+known_413_0,known_413,Mi14,known,This neuron responds to blue light.
+known_413_1,known_413,Mi14,known,This neuron is responsive to OFF stimuli.
+known_418_0,known_418,MN2Db,known,This neuron controls proboscis positioning.
+known_420_0,known_420,MN3L,known,This neuron controls proboscis positioning.
+known_419_0,known_419,MN2V,known,This neuron controls proboscis positioning.
+known_421_0,known_421,MN3M,known,This neuron controls proboscis positioning.
+known_423_0,known_423,MN4b,known,This neuron controls proboscis positioning.
+known_422_0,known_422,MN4a,known,"this neuron controls proboscis positioning, specifically haustellum extension"
+known_424_0,known_424,MN6,known,"This neuron controls proboscis positioning, specifically labellar extension."
+known_425_0,known_425,MN7,known,This neuron responds to attractive stimuli.
+known_425_1,known_425,MN7,known,This neuron is involved in labellar opening/spreading.
+known_428_0,known_428,MN11D,known,This neuron takes part in pharyngeal pumping.
+known_430_0,known_430,MN13,known,This neuron controls salivation.
+known_427_0,known_427,MN9,known,"this neuron controls proboscis positioning, specifically rostrum protraction"
+known_429_0,known_429,MN12D,known,This neuron controls pharyngeal pumping.
+known_426_0,known_426,MN8,known,this neuron responds to attractive stimulus
+known_426_1,known_426,MN8,known,this neuron causes labellar opening/spreading
+known_432_0,known_432,MZ_lvPN,known,this neuron responds to temperature and humidity
+known_431_0,known_431,MTe50,known,this neuron responds to visual chromatic stimuli
+known_431_1,known_431,MTe50,known,this neuron responds to visual stimuli
+known_433_0,known_433,Nod1,known,this neuron responds to horizontal widefield motion
+known_435_0,known_435,Nod3,known,This neuron responds to horizontal visual motion.
+known_437_0,known_437,ORN_D,known,this neuron has negative covariance with odour valence
+known_434_0,known_434,Nod2,known,This neuron responds to horizontal widefield motion.
+known_436_0,known_436,Nod5,known,This neuron responds to vertical wide-field motion.
+known_439_0,known_439,ORN_DA2,known,this neuron responds to geosmin
+known_438_0,known_438,ORN_DA1,known,This neuron responds to cVA male pheromone.
+known_440_0,known_440,ORN_DA4l,known,This neuron responds to the bacterial metabolite indole.
+known_442_0,known_442,ORN_DC2,known,this neuron is involved in aversive responses
+known_443_0,known_443,ORN_DC3,known,this neuron responds to food
+known_446_0,known_446,ORN_DL2d,known,this neuron responds to food
+known_445_0,known_445,ORN_DL1,known,this neuron responds to aversive odour
+known_448_0,known_448,ORN_DL3,known,this neuron responds to pheromones
+known_444_0,known_444,ORN_DC4,known,This neuron responds to acid.
+known_444_1,known_444,ORN_DC4,known,This neuron responds to high concentration CO2.
+known_444_2,known_444,ORN_DC4,known,This neuron is involved in aversion.
+known_447_0,known_447,ORN_DL2v,known,This neuron responds to food.
+known_441_0,known_441,ORN_DC1,known,This neuron responds to citrus fruit.
+known_441_1,known_441,ORN_DC1,known,This neuron takes part in selective oviposition.
+known_450_0,known_450,ORN_DL5,known,this neuron responds to aversive odours
+known_452_0,known_452,ORN_DM2,known,this neuron takes part in attraction
+known_449_0,known_449,ORN_DL4,known,this neuron responds to the sex pheromone of the parasitic wasp L.boulardi
+known_453_0,known_453,ORN_DM3,known,this neuron responds to food
+known_457_0,known_457,ORN_DP1l,known,this neuron responds to food
+known_454_0,known_454,ORN_DM4,known,this neuron responds to food
+known_455_0,known_455,ORN_DM5,known,this neuron is involved in aversive responses
+known_456_0,known_456,ORN_DM6,known,This neuron responds to food.
+known_451_0,known_451,ORN_DM1,known,This neuron responds to phasic CO2.
+known_451_1,known_451,ORN_DM1,known,This neuron takes part in CO2 attraction.
+known_451_2,known_451,ORN_DM1,known,This neuron takes part in vinegar attraction.
+known_458_0,known_458,ORN_DP1m,known,This neuron responds to food.
+known_463_0,known_463,ORN_VA4,known,this neuron responds to food
+known_459_0,known_459,ORN_V,known,This neuron responds to CO2 and mediates aversion to CO2.
+known_464_0,known_464,ORN_VA6,known,this neuron responds to food
+known_465_0,known_465,ORN_VA7l,known,this neuron is involved in aversive responses
+known_466_0,known_466,ORN_VC3,known,This neuron responds to food.
+known_462_0,known_462,ORN_VA2,known,this neuron is involved in vinegar attraction
+known_462_1,known_462,ORN_VA2,known,this neuron has a phasic response to CO2
+known_462_2,known_462,ORN_VA2,known,this neuron is involved in CO2 attraction
+known_461_0,known_461,ORN_VA1d,known,This neuron responds to fly odour.
+known_461_1,known_461,ORN_VA1d,known,This neuron takes part in attraction in both sexes.
+known_460_0,known_460,ORN_VA1v,known,this neuron responds to the odour methyl laurate
+known_460_1,known_460,ORN_VA1v,known,this neuron is required for optimal male copulation
+known_467_0,known_467,ORN_VC5,known,this neuron takes part in egg-laying behaviour
+known_469_0,known_469,ORN_VL2p,known,This neuron is involved in aversive responses.
+known_474_0,known_474,ORN_VM5v,known,this neuron responds to food
+known_470_0,known_470,ORN_VM1,known,This neuron responds to food.
+known_472_0,known_472,ORN_VM3,known,this neuron responds to food
+known_471_0,known_471,ORN_VM2,known,This neuron responds to food.
+known_468_0,known_468,ORN_VL2a,known,This neuron responds to decaying fruit/plant matter.
+known_468_1,known_468,ORN_VL2a,known,Activation of this neuron promotes male courtship.
+known_475_0,known_475,ORN_VM7d,known,This neuron takes part in attraction.
+known_473_0,known_473,ORN_VM5d,known,This neuron responds to food.
+known_476_0,known_476,ORN_VM7v,known,This neuron is involved in attraction.
+known_481_0,known_481,oviIN,known,This neuron takes part in oviposition.
+known_477_0,known_477,oviDNa,known,This neuron takes part in oviposition.
+known_477_1,known_477,oviDNa,known,This neuron causes downward abdomen curl.
+known_483_0,known_483,P2b,known,This neuron takes part in courtship behaviour.
+known_478_0,known_478,oviDNa_a,known,This neuron takes part in oviposition.
+known_478_1,known_478,oviDNa_a,known,This neuron causes downward abdomen curl.
+known_479_0,known_479,oviDNa_b,known,This neuron takes part in oviposition.
+known_479_1,known_479,oviDNa_b,known,This neuron causes downward abdomen curl.
+known_480_0,known_480,oviDNb,known,This neuron takes part in oviposition.
+known_480_1,known_480,oviDNb,known,This neuron causes downward abdomen curl.
+known_482_0,known_482,P1,known,This neuron takes part in courtship song behaviour in Drosophila.
+known_486_0,known_486,PAM03,known,This neuron takes part in appetitive learning.
+known_486_1,known_486,PAM03,known,This neuron takes part in appetitive behaviour.
+known_488_0,known_488,PAM05_a,known,This neuron takes part in appetitive learning.
+known_488_1,known_488,PAM05_a,known,This neuron takes part in appetitive behaviour.
+known_489_0,known_489,PAM05_b,known,This neuron takes part in appetitive learning.
+known_489_1,known_489,PAM05_b,known,This neuron takes part in appetitive behaviour.
+known_485_0,known_485,PAM02,known,This neuron takes part in appetitive learning.
+known_485_1,known_485,PAM02,known,This neuron takes part in appetitive behaviour.
+known_487_0,known_487,PAM04,known,This neuron takes part in appetitive learning.
+known_487_1,known_487,PAM04,known,This neuron is sufficient for long-term memory of odour when hungry.
+known_491_0,known_491,PAM07,known,This neuron takes part in appetitive learning.
+known_491_1,known_491,PAM07,known,This neuron takes part in appetitive behaviour.
+known_484_0,known_484,PAM01,known,This neuron takes part in appetitive learning.
+known_484_1,known_484,PAM01,known,This neuron takes part in nutrient-dependent long-term memory.
+known_484_2,known_484,PAM01,known,This neuron takes part in short-term courtship conditioning.
+known_490_0,known_490,PAM06,known,This neuron is involved in appetitive learning.
+known_490_1,known_490,PAM06,known,This neuron responds to sweet taste through octopamine.
+known_490_2,known_490,PAM06,known,This neuron is involved in short-term memory.
+known_497_0,known_497,PAM09,known,This neuron takes part in appetitive learning.
+known_497_1,known_497,PAM09,known,This neuron takes part in appetitive behaviour.
+known_492_0,known_492,PAM08_a,known,this neuron takes part in appetitive learning
+known_492_1,known_492,PAM08_a,known,this neuron responds to sweet taste
+known_492_2,known_492,PAM08_a,known,this neuron releases octopamine for short-term memory
+known_494_0,known_494,PAM08_c,known,This neuron takes part in appetitive learning.
+known_494_1,known_494,PAM08_c,known,This neuron responds to sweet taste.
+known_494_2,known_494,PAM08_c,known,This neuron releases octopamine for short-term memory.
+known_493_0,known_493,PAM08_b,known,This neuron takes part in appetitive learning.
+known_493_1,known_493,PAM08_b,known,This neuron responds to sweet taste.
+known_493_2,known_493,PAM08_b,known,This neuron releases octopamine for short-term memory.
+known_495_0,known_495,PAM08_e,known,This neuron takes part in appetitive learning.
+known_495_1,known_495,PAM08_e,known,This neuron responds to sweet taste.
+known_495_2,known_495,PAM08_e,known,This neuron releases octopamine for short-term memory.
+known_499_0,known_499,PAM11,known,This neuron takes part in appetitive learning.
+known_499_1,known_499,PAM11,known,This neuron is sufficient for long-term memory of odour when hungry.
+known_498_0,known_498,PAM10,known,This neuron takes part in appetitive learning.
+known_498_1,known_498,PAM10,known,This neuron is sufficient for long-term memory of odour when hungry.
+known_496_0,known_496,PAM08,known,This neuron takes part in appetitive learning.
+known_496_1,known_496,PAM08,known,This neuron mediates sweet taste through octopamine for short-term memory.
+known_496_2,known_496,PAM08,known,This neuron responds to sugar.
+known_496_3,known_496,PAM08,known,This neuron responds to water.
+known_500_0,known_500,PAM12,known,This neuron takes part in appetitive learning.
+known_500_1,known_500,PAM12,known,This neuron takes part in appetitive behaviour.
+known_501_0,known_501,PAM13,known,This neuron takes part in appetitive learning.
+known_501_1,known_501,PAM13,known,This neuron takes part in appetitive behaviour.
+known_502_0,known_502,PAM14,known,This neuron takes part in appetitive learning.
+known_502_1,known_502,PAM14,known,This neuron takes part in appetitive behaviour.
+known_508_0,known_508,PEN,known,This neuron responds to heading direction.
+known_508_1,known_508,PEN,known,This neuron responds to angular velocity.
+known_509_0,known_509,PEN_a,known,This neuron responds to heading direction.
+known_509_1,known_509,PEN_a,known,This neuron responds to angular velocity.
+known_510_0,known_510,PEN_b,known,This neuron responds to heading direction.
+known_510_1,known_510,PEN_b,known,This neuron responds to angular velocity.
+known_504_0,known_504,pC1b,known,This neuron takes part in oviposition.
+known_504_1,known_504,pC1b,known,This neuron takes part in vaginal plate opening.
+known_504_2,known_504,pC1b,known,This neuron takes part in abdomen curl.
+known_504_3,known_504,pC1b,known,This neuron takes part in reproduction.
+known_504_4,known_504,pC1b,known,This neuron takes part in sine song.
+known_504_5,known_504,pC1b,known,This neuron takes part in pulse song.
+known_504_6,known_504,pC1b,known,This neuron takes part in courtship.
+known_504_7,known_504,pC1b,known,This neuron takes part in egg laying.
+known_511_0,known_511,PFL2,known,This neuron is involved in slowing and turning behaviour.
+known_512_0,known_512,PFL3,known,This neuron compares allocentric heading vs. goal angles.
+known_503_0,known_503,pC1a,known,This neuron takes part in oviposition.
+known_503_1,known_503,pC1a,known,This neuron takes part in vaginal plate opening.
+known_503_2,known_503,pC1a,known,This neuron takes part in abdomen curl.
+known_503_3,known_503,pC1a,known,This neuron takes part in reproduction.
+known_503_4,known_503,pC1a,known,This neuron takes part in sine song.
+known_503_5,known_503,pC1a,known,This neuron takes part in pulse song.
+known_503_6,known_503,pC1a,known,This neuron takes part in courtship.
+known_503_7,known_503,pC1a,known,This neuron takes part in egg laying.
+known_506_0,known_506,pC1d,known,This neuron takes part in oviposition.
+known_506_1,known_506,pC1d,known,This neuron takes part in vaginal plate opening.
+known_506_2,known_506,pC1d,known,This neuron takes part in abdomen curl.
+known_506_3,known_506,pC1d,known,This neuron takes part in reproduction.
+known_506_4,known_506,pC1d,known,This neuron takes part in sine song.
+known_506_5,known_506,pC1d,known,This neuron takes part in pulse song.
+known_506_6,known_506,pC1d,known,This neuron takes part in courtship.
+known_506_7,known_506,pC1d,known,This neuron takes part in egg laying.
+known_506_8,known_506,pC1d,known,This neuron takes part in aggression.
+known_507_0,known_507,pC1e,known,This neuron takes part in oviposition.
+known_507_1,known_507,pC1e,known,This neuron takes part in vaginal plate opening.
+known_507_2,known_507,pC1e,known,This neuron takes part in abdomen curl.
+known_507_3,known_507,pC1e,known,This neuron takes part in reproduction.
+known_507_4,known_507,pC1e,known,This neuron takes part in sine song.
+known_507_5,known_507,pC1e,known,This neuron takes part in pulse song.
+known_507_6,known_507,pC1e,known,This neuron takes part in courtship.
+known_507_7,known_507,pC1e,known,This neuron takes part in egg laying.
+known_507_8,known_507,pC1e,known,This neuron takes part in aggression.
+known_505_0,known_505,pC1c,known,This neuron takes part in oviposition.
+known_505_1,known_505,pC1c,known,This neuron takes part in vaginal plate opening.
+known_505_2,known_505,pC1c,known,This neuron takes part in abdomen curl.
+known_505_3,known_505,pC1c,known,This neuron takes part in reproduction.
+known_505_4,known_505,pC1c,known,This neuron takes part in sine song.
+known_505_5,known_505,pC1c,known,This neuron takes part in pulse song.
+known_505_6,known_505,pC1c,known,This neuron takes part in courtship.
+known_505_7,known_505,pC1c,known,This neuron takes part in egg laying.
+known_513_0,known_513,PhG1a,known,This neuron detects glycerol.
+known_513_1,known_513,PhG1a,known,This neuron induces proboscis extension.
+,known_518,PhG9,known,
+known_515_0,known_515,PhG1c,known,This neuron detects glycerol.
+known_515_1,known_515,PhG1c,known,This neuron induces proboscis extension.
+known_516_0,known_516,PhG3,known,This neuron detects glycerol.
+known_516_1,known_516,PhG3,known,This neuron induces proboscis extension.
+,known_519,PhG11,known,
+known_514_0,known_514,PhG1b,known,This neuron detects glycerol.
+known_514_1,known_514,PhG1b,known,This neuron induces proboscis extension.
+known_517_0,known_517,PhG4,known,This neuron detects glycerol.
+known_517_1,known_517,PhG4,known,This neuron induces proboscis extension.
+known_524_0,known_524,pMP2,known,This neuron takes part in pulse song production.
+known_523_0,known_523,pIP10,known,This neuron takes part in courtship song behaviour.
+known_520_0,known_520,PhG13,known,This neuron detects glycerol.
+known_520_1,known_520,PhG13,known,This neuron induces proboscis extension.
+known_521_0,known_521,PhG15,known,This neuron detects glycerol.
+known_521_1,known_521,PhG15,known,This neuron induces proboscis extension.
+known_526_0,known_526,PPL102,known,This neuron is involved in aversive responses.
+known_522_0,known_522,PhG16,known,This neuron detects glycerol.
+known_522_1,known_522,PhG16,known,This neuron induces proboscis extension.
+known_527_0,known_527,PPL103,known,This neuron responds to bitter.
+known_529_0,known_529,PPL106,known,this neuron responds to bitter
+known_528_0,known_528,PPL104,known,This neuron suppresses the activity of MBON-alpha'3 neurons in response to familiar stimuli.
+known_525_0,known_525,PPL101,known,This neuron responds to olfactory stimuli.
+known_525_1,known_525,PPL101,known,This neuron is involved in aversive responses.
+known_525_2,known_525,PPL101,known,"This neuron responds to neuropeptide F, which is associated with food deprivation."
+known_525_3,known_525,PPL101,known,"This neuron responds to octopamine, which is associated with sweet taste."
+known_530_0,known_530,putative_abd_Dsx_OA,known,This neuron takes part in egg-laying behaviour.
+known_530_1,known_530,putative_abd_Dsx_OA,known,This neuron is a motor neuron.
+known_534_0,known_534,R1-R6,known,This neuron takes part in achromatic vision.
+known_531_0,known_531,putative_abd_ppk,known,this neuron takes part in oviposition
+known_531_1,known_531,putative_abd_ppk,known,this neuron takes part in egg-laying
+known_531_2,known_531,putative_abd_ppk,known,this neuron takes part in reproduction
+known_535_0,known_535,R1-6,known,This neuron takes part in achromatic vision.
+known_532_0,known_532,putative_PU,known,this neuron takes part in oviposition
+known_532_1,known_532,putative_PU,known,this neuron takes part in egg-laying
+known_532_2,known_532,putative_PU,known,this neuron takes part in reproduction
+known_536_0,known_536,R7d,known,This neuron responds to UV light.
+known_533_0,known_533,putative_SPSN,known,This neuron takes part in egg laying.
+known_533_1,known_533,putative_SPSN,known,This neuron takes part in oviposition.
+known_533_2,known_533,putative_SPSN,known,This neuron takes part in reproduction.
+known_537_0,known_537,R7p,known,This neuron responds to UV light.
+known_539_0,known_539,R8d,known,This neuron responds to UV light.
+known_538_0,known_538,R7y,known,This neuron responds to UV light.
+known_540_0,known_540,R8p,known,This neuron responds to blue light.
+known_541_0,known_541,R8y,known,This neuron responds to green light.
+known_542_0,known_542,SA_VTV_1,known,This neuron is a chemosensory neuron.
+known_544_0,known_544,SA_VTV_2,known,this neuron is a chemosensory neuron
+known_543_0,known_543,SA_VTV_10,known,this neuron is a chemosensory neuron
+known_547_0,known_547,SA_VTV_5,known,this neuron is a chemosensory neuron
+known_545_0,known_545,SA_VTV_3,known,This neuron is a chemosensory neuron.
+known_546_0,known_546,SA_VTV_4,known,This neuron is a chemosensory neuron.
+known_548_0,known_548,SA_VTV_6,known,This neuron is a chemosensory neuron.
+known_549_0,known_549,SA_VTV_7,known,This neuron is a chemosensory neuron.
+known_551_0,known_551,SA_VTV_9,known,This neuron is a chemosensory neuron.
+known_553_0,known_553,SAch01,known,this neuron is a chemosensory neuron
+known_550_0,known_550,SA_VTV_8,known,This neuron is a chemosensory neuron.
+known_552_0,known_552,SA_VTV_DProN_1,known,This neuron is a chemosensory neuron.
+known_554_0,known_554,SAch02,known,this neuron is a chemosensory neuron
+known_555_0,known_555,SAchxx,known,this neuron is a chemosensory neuron
+known_557_0,known_557,SAD093,known,This neuron takes part in antennal grooming.
+,known_563,SApp04,known,
+known_559_0,known_559,SAG-like,known,This neuron takes part in reproduction.
+,known_564,SApp05,known,
+known_560_0,known_560,SApp01,known,This neuron is associated with the haltere.
+known_558_0,known_558,SAG,known,This neuron takes part in reproduction.
+known_558_1,known_558,SAG,known,This neuron responds to mating status.
+known_561_0,known_561,SApp02,known,This neuron is associated with the haltere.
+known_562_0,known_562,SApp03,known,This neuron is associated with the haltere.
+,known_569,SApp11,known,
+,known_571,SApp13,known,
+,known_572,SApp14,known,
+known_568_0,known_568,SApp10,known,This neuron is part of the notum.
+known_570_0,known_570,SApp12,known,this neuron is part of the haltere structure
+known_565_0,known_565,SApp06,known,This neuron is associated with the haltere.
+,known_575,SApp18,known,
+known_566_0,known_566,SApp07,known,This neuron is associated with the haltere.
+known_567_0,known_567,SApp08,known,This neuron is associated with the haltere.
+,known_573,SApp15,known,
+known_574_0,known_574,SApp17,known,this neuron is part of the haltere
+,known_577,SApp20,known,
+,known_578,SApp21,known,
+,known_581,SAppxx,known,
+,known_580,SApp23,known,
+known_576_0,known_576,SApp19,known,SApp19 notum is a Drosophila neuron type
+,known_579,SApp22,known,
+known_582_0,known_582,SAxx02,known,This neuron takes part in nociception.
+,known_586,SNpp19,known,
+,known_589,SNxx31,known,
+known_584_0,known_584,SMP108,known,This neuron takes part in second-order conditioning.
+known_583_0,known_583,SMP092,known,Activation of this neuron reduces groundspeed.
+known_587_0,known_587,SNxx27,known,This neuron takes part in nociception.
+known_588_0,known_588,SNxx29,known,This neuron takes part in nociception.
+known_585_0,known_585,SMP550,known,This neuron takes part in oviposition.
+known_590_0,known_590,T2,known,This neuron responds to orientation.
+known_591_0,known_591,T3,known,This neuron is involved in saccadic orientation towards landscape features during flight.
+known_592_0,known_592,T4a,known,This neuron responds to ON front-to-back motion.
+known_592_1,known_592,T4a,known,This neuron is orientation selective.
+known_597_0,known_597,T5b,known,This neuron responds to OFF motion.
+known_595_0,known_595,T4d,known,This neuron responds to ON downward motion.
+known_595_1,known_595,T4d,known,This neuron is orientation selective.
+known_596_0,known_596,T5a,known,This neuron responds to OFF motion.
+known_598_0,known_598,T5c,known,This neuron responds to OFF motion.
+known_593_0,known_593,T4b,known,This neuron responds to back-to-front motion.
+known_593_1,known_593,T4b,known,This neuron is orientation selective.
+known_594_0,known_594,T4c,known,This neuron responds to upward motion.
+known_594_1,known_594,T4c,known,This neuron is orientation selective.
+known_601_0,known_601,Tm2,known,this neuron responds to OFF stimuli
+known_600_0,known_600,Tm1,known,This neuron responds to OFF stimuli with a delayed response.
+known_599_0,known_599,T5d,known,This neuron responds to OFF motion.
+known_603_0,known_603,Tm3,known,this neuron responds to ON fast input
+known_602_0,known_602,Tm29,known,This neuron responds to UV light.
+known_605_0,known_605,Tm5b,known,This neuron responds to UV light.
+known_604_0,known_604,Tm4,known,This neuron is an OFF excitatory neuron.
+known_606_0,known_606,Tm5c,known,This neuron is involved in green detection.
+known_607_0,known_607,Tm9,known,This neuron receives OFF sustained input.
+known_608_0,known_608,TmY4,known,This neuron responds to stripe stimuli.
+known_610_0,known_610,TmY18,known,This neuron responds to blue light.
+known_609_0,known_609,TmY16,known,This neuron responds to specific orientations of visual stimuli.
+known_613_0,known_613,TmY9b,known,This neuron responds to stripe visual stimuli.
+known_615_0,known_615,TmY9q__perp,known,This neuron responds to stripe stimuli.
+known_611_0,known_611,TmY5a,known,This neuron responds to OFF stimuli.
+known_611_1,known_611,TmY5a,known,This neuron is motion selective.
+known_616_0,known_616,TNR_VP3a,known,This neuron is cold sensitive.
+known_614_0,known_614,TmY9q,known,This neuron responds to stripe stimuli.
+known_617_0,known_617,TNR_VP3b,known,this neuron is cold sensitive
+known_618_0,known_618,TRN_VP1m,known,this neuron responds to thermohygro
+known_612_0,known_612,TmY9a,known,This neuron responds to OFF stimuli.
+known_612_1,known_612,TmY9a,known,This neuron is selective for stripe stimuli.
+known_620_0,known_620,TuTuB_a,known,this neuron responds to visual polarized light
+known_621_0,known_621,TuTuB_b,known,this neuron responds to polarized light
+known_619_0,known_619,TRN_VP2,known,This neuron responds to heat.
+known_624_0,known_624,V1,known,This neuron responds to vertical wide-field motion.
+known_622_0,known_622,V_ilPN,known,This neuron responds to alcoholic fermentation.
+known_622_1,known_622,V_ilPN,known,This neuron responds to CO2.
+known_623_0,known_623,V_l2PN,known,This neuron responds to alcoholic fermentation.
+known_623_1,known_623,V_l2PN,known,This neuron responds to CO2 aversion.
+known_625_0,known_625,VA1d_adPN,known,This neuron responds to fly odour.
+known_625_1,known_625,VA1d_adPN,known,This neuron takes part in attraction in both sexes.
+known_631_0,known_631,VA4_lPN,known,this neuron responds to yeasty odors
+known_630_0,known_630,VA3_adPN,known,this neuron responds to yeasty/fruity odors
+known_626_0,known_626,VA1d_vPN,known,This neuron responds to fly odour.
+known_626_1,known_626,VA1d_vPN,known,This neuron takes part in attraction in both sexes.
+known_627_0,known_627,VA1v_adPN,known,This neuron detects the fly odour methyl laurate.
+known_627_1,known_627,VA1v_adPN,known,This neuron is required for optimal male copulation.
+,known_635,VA7m_lPN,known,
+known_628_0,known_628,VA1v_vPN,known,This neuron detects the fly odour methyl laurate.
+known_628_1,known_628,VA1v_vPN,known,This neuron is required for optimal male copulation.
+known_632_0,known_632,VA5_lPN,known,This neuron is associated with animal matter.
+known_633_0,known_633,VA6_adPN,known,this neuron responds to yeasty/plant matter and food
+known_634_0,known_634,VA7l_adPN,known,This neuron takes part in aversive animal matter-related behaviour.
+known_629_0,known_629,VA2_adPN,known,this neuron responds to alcoholic fermentation
+known_629_1,known_629,VA2_adPN,known,this neuron responds to vinegar
+known_629_2,known_629,VA2_adPN,known,this neuron responds to CO2
+known_629_3,known_629,VA2_adPN,known,this neuron mediates attraction to alcoholic fermentation
+known_629_4,known_629,VA2_adPN,known,this neuron mediates attraction to vinegar
+known_629_5,known_629,VA2_adPN,known,this neuron mediates attraction to CO2
+known_636_0,known_636,VC1_lPN,known,This neuron responds to plant matter.
+known_639_0,known_639,VC3m_lvPN,known,this neuron responds to decaying fruit
+known_638_0,known_638,VC3l_adPN,known,This neuron responds to dangerous plant matter.
+known_638_1,known_638,VC3l_adPN,known,This neuron responds to food.
+known_640_0,known_640,VC4_adPN,known,This neuron responds to alcoholic fermentation.
+known_641_0,known_641,VC5_adPN,known,This neuron responds to decaying fruit.
+known_641_1,known_641,VC5_adPN,known,This neuron takes part in egg-laying.
+known_642_0,known_642,VC5_lvPN,known,This neuron responds to decaying fruit.
+known_642_1,known_642,VC5_lvPN,known,This neuron takes part in egg-laying.
+known_643_0,known_643,vCal1,known,This neuron responds to vertical wide-field motion.
+known_644_0,known_644,vCH,known,This neuron responds to horizontal wide-field visual motion.
+known_645_0,known_645,VCvN,known,This neuron is involved in neck motor function.
+known_637_0,known_637,VC2_lPN,known,This neuron responds to yeasty stimuli.
+known_637_1,known_637,VC2_lPN,known,This neuron responds to dietary antioxidants.
+known_637_2,known_637,VC2_lPN,known,This neuron suppresses oviposition.
+known_647_0,known_647,VL1_ilPN,known,this neuron responds to decaying fruit
+known_646_0,known_646,VES041,known,This neuron inhibits flight saccades.
+known_648_0,known_648,VL1_vPN,known,this neuron responds to decaying fruit
+known_654_0,known_654,VM2_adPN,known,this neuron responds to fruity odors
+known_653_0,known_653,VM1_lPN,known,this neuron responds to decaying fruit
+known_653_1,known_653,VM1_lPN,known,this neuron responds to food
+known_652_0,known_652,VL2p_vPN,known,this neuron responds to decaying fruit or animal matter
+known_652_1,known_652,VL2p_vPN,known,this neuron mediates aversive responses
+known_651_0,known_651,VL2p_adPN,known,this neuron responds to decaying fruit or animal matter
+known_651_1,known_651,VL2p_adPN,known,this neuron mediates an aversive response
+known_655_0,known_655,VM3_adPN,known,this neuron responds to alcoholic fermentation
+known_656_0,known_656,VM4_adPN,known,this neuron responds to decaying fruit
+known_649_0,known_649,VL2a_adPN,known,This neuron responds to decaying fruit/plant matter.
+known_649_1,known_649,VL2a_adPN,known,Activation of this neuron promotes male courtship.
+known_650_0,known_650,VL2a_vPN,known,This neuron responds to decaying fruit/plant matter.
+known_650_1,known_650,VL2a_vPN,known,Activation of this neuron promotes male courtship.
+known_657_0,known_657,VM4_lvPN,known,this neuron responds to decaying fruit
+known_658_0,known_658,VM5d_adPN,known,this neuron responds to fruity odors
+known_661_0,known_661,VM7v_adPN,known,This neuron responds to fruity odors.
+known_661_1,known_661,VM7v_adPN,known,This neuron mediates attraction to fruity odors.
+known_659_0,known_659,VM5v_adPN,known,This neuron responds to yeasty/fruity odors.
+known_665_0,known_665,VP1d_il2PN,known,this neuron responds to temperature and humidity
+known_663_0,known_663,vMS13,known,This neuron responds to pulse song.
+known_663_1,known_663,vMS13,known,This neuron responds to wing vibration.
+known_666_0,known_666,VP1d+VP4_l2PN1,known,this neuron responds to evaporation and dry olfaction
+known_662_0,known_662,vMS11,known,This neuron regulates wing extension.
+known_662_1,known_662,vMS11,known,This neuron regulates the number of cycles per pulse of courtship song.
+known_664_0,known_664,vMS16,known,This neuron takes part in singing behaviour.
+known_664_1,known_664,vMS16,known,This neuron takes part in wing vibration behaviour.
+known_660_0,known_660,VM7d_adPN,known,This neuron responds to alcoholic fermentation/yeasty odors.
+known_660_1,known_660,VM7d_adPN,known,This neuron mediates attraction to alcoholic fermentation/yeasty odors.
+known_669_0,known_669,VP1l+VP3_ilPN,known,This neuron responds to cooling.
+known_668_0,known_668,VP1l+_lvPN,known,This neuron responds to temperature and humidity.
+known_667_0,known_667,VP1d+VP4_l2PN2,known,This neuron responds to evaporation and dry olfaction.
+known_672_0,known_672,VP1m+VP2_lvPN1,known,this neuron responds to humidity
+known_670_0,known_670,VP1m_l2PN,known,this neuron responds to temperature and humidity
+known_671_0,known_671,VP1m+_lvPN,known,This neuron responds to temperature and humidity.
+known_674_0,known_674,VP1m+VP5_ilPN,known,this neuron is a hygrosensory neuron
+known_675_0,known_675,VP2_adPN,known,This neuron responds to heat.
+known_673_0,known_673,VP1m+VP2_lvPN2,known,This neuron responds to a gradient of temperature change.
+known_676_0,known_676,VP2_l2PN,known,this neuron is a thermosensory neuron
+known_678_0,known_678,VP2+VC5_l2PN,known,this neuron is a thermosensory neuron
+known_682_0,known_682,VP3+VP1l_ivPN,known,This neuron responds to cooling.
+known_679_0,known_679,VP2+Z_lvPN,known,This neuron responds to heating.
+known_679_1,known_679,VP2+Z_lvPN,known,This neuron is thermosensory.
+known_683_0,known_683,VP4_vPN,known,This neuron responds to dryness.
+known_677_0,known_677,VP2+_adPN,known,This neuron responds to temperature changes.
+known_677_1,known_677,VP2+_adPN,known,This neuron responds to humidity changes.
+known_680_0,known_680,VP3+_l2PN,known,This neuron responds to cold stimuli.
+known_680_1,known_680,VP3+_l2PN,known,This neuron exhibits adaptation.
+known_684_0,known_684,VP4+_vPN,known,this neuron responds to humidity
+known_681_0,known_681,VP3+_vPN,known,This neuron responds to cold.
+known_681_1,known_681,VP3+_vPN,known,This neuron has a cold ON response.
+known_686_0,known_686,VP5+_l2PN,known,this neuron responds to humidity
+known_685_0,known_685,VP4+VL1_l2PN,known,this neuron responds to dry conditions
+known_685_1,known_685,VP4+VL1_l2PN,known,this neuron responds to thermohygro (temperature and humidity) stimuli
+known_689_0,known_689,VP5+Z_adPN,known,This neuron responds to humidity.
+known_687_0,known_687,VP5+VP2_l2PN,known,This neuron responds to humid heating.
+known_688_0,known_688,VP5+VP3_l2PN,known,this neuron is involved in humid_cooling
+known_691_0,known_691,VS,known,This neuron responds to vertical flow.
+known_690_0,known_690,vPR6,known,This neuron may encode the courtship song inter-pulse-interval.
+known_692_0,known_692,VS1,known,This neuron responds to visual vertical widefield motion.
+known_692_1,known_692,VS1,known,This neuron responds to rotation about the azimuthal axis.
+known_693_0,known_693,VS2,known,This neuron responds to rotation about the azimuthal axis.
+known_697_0,known_697,VS6,known,this neuron responds to rotation about the azimuthal axis at -120 degrees
+known_695_0,known_695,VS4,known,This neuron responds to rotation about the azimuthal axis.
+known_696_0,known_696,VS5,known,This neuron responds to rotation about the azimuthal axis.
+known_694_0,known_694,VS3,known,This neuron responds to rotation about the azimuthal axis.
+known_694_1,known_694,VS3,known,This neuron is involved in the processing of wide-field vertical motion.
+known_698_0,known_698,VS7,known,This neuron responds to vertical wide-field motion.
+known_699_0,known_699,VS8,known,This neuron responds to vertical wide-field motion.
+,known_703,WG1,known,
+known_701_0,known_701,VST1,known,this neuron responds to vertical widefield motion
+,known_706,WG4,known,
+known_702_0,known_702,VST2,known,This neuron responds to vertical widefield motion.
+,known_705,WG3,known,
+known_700_0,known_700,VSm,known,This neuron responds to vertical wide-field motion.
+known_707_0,known_707,Y13,known,This neuron responds to motion.
+known_704_0,known_704,WG2,known,This neuron responds to sugar.
+known_704_1,known_704,WG2,known,This neuron triggers feeding.
+known_708_0,known_708,ADNM1,known,This neuron responds to head movement.
+known_708_1,known_708,ADNM1,known,This neuron contributes to gaze stabilization.
+known_709_0,known_709,ADNM2,known,This neuron responds to head movement.
+known_709_1,known_709,ADNM2,known,This neuron contributes to gaze stabilization.
+known_712_0,known_712,"DLMn a, b",known,This neuron powers the wing depressor muscle involved in flight and song.
+known_713_0,known_713,DLMn c-f,known,This neuron powers the muscle responsible for wing depression during flight and song.
+known_710_0,known_710,Acc. ti flexor MN,known,This neuron assists tibia flexion during walking.
+known_711_0,known_711,Acc. tr flexor MN,known,This neuron assists trochanter flexion during walking.
+,known_719,MNhm42,known,
+,known_720,MNhm43,known,
+known_714_0,known_714,DVMn 1a-c,known,This neuron powers the muscle that elevates the wing during flight and song.
+known_716_0,known_716,"DVMn 3a, b",known,This neuron powers the wing elevator muscle involved in flight and song.
+known_715_0,known_715,"DVMn 2a, b",known,This neuron powers the muscle that elevates the wing during flight and song.
+known_718_0,known_718,Fe reductor MN,known,This neuron rotates/reduces the femur during walking.
+known_721_0,known_721,MNnm03,known,This neuron responds to head movement.
+known_721_1,known_721,MNnm03,known,This neuron contributes to gaze stabilization.
+known_717_0,known_717,FNM2,known,This neuron is involved in head movement.
+known_717_1,known_717,FNM2,known,This neuron is involved in gaze stabilization.
+known_724_0,known_724,MNnm09,known,This neuron responds to head movement.
+known_724_1,known_724,MNnm09,known,This neuron contributes to gaze stabilization.
+known_723_0,known_723,MNnm08,known,This neuron is involved in head movement.
+known_723_1,known_723,MNnm08,known,This neuron is involved in gaze stabilization.
+known_726_0,known_726,MNnm11,known,This neuron is involved in head movement.
+known_726_1,known_726,MNnm11,known,This neuron is involved in gaze stabilization.
+known_722_0,known_722,MNnm07,known,This neuron is involved in head movement.
+known_722_1,known_722,MNnm07,known,This neuron is involved in gaze stabilization.
+known_725_0,known_725,MNnm10,known,This neuron is involved in head movement.
+known_725_1,known_725,MNnm10,known,This neuron is involved in gaze stabilization.
+known_727_0,known_727,MNnm12,known,This neuron is involved in head movement.
+known_727_1,known_727,MNnm12,known,This neuron is involved in gaze stabilization.
+known_729_0,known_729,MNnm14,known,This neuron is involved in head movement.
+known_729_1,known_729,MNnm14,known,This neuron is involved in gaze stabilization.
+known_730_0,known_730,Pleural remotor/abductor MN,known,This neuron remotes/abducts the coxa during walking.
+known_728_0,known_728,MNnm13,known,This neuron is involved in head movement.
+known_728_1,known_728,MNnm13,known,This neuron is involved in gaze stabilization.
+known_732_0,known_732,Sternal adductor MN,known,This neuron adducts the coxa during walking.
+known_731_0,known_731,STTMm,known,This neuron is involved in the escape takeoff behaviour.
+known_733_0,known_733,Sternal anterior rotator MN,known,This neuron rotates the coxa anteriorly during walking.
+known_734_0,known_734,Sternal posterior rotator MN,known,This neuron rotates the coxa posteriorly during walking.
+known_735_0,known_735,Sternotrochanter MN,known,This neuron moves the coxa and trochanter during walking.
+known_737_0,known_737,Ta depressor MN,known,this neuron depresses the tarsus during walking
+known_738_0,known_738,Ta levator MN,known,this neuron levates the tarsus during walking
+known_739_0,known_739,Tergopleural/Pleural promotor MN,known,This neuron promotes coxa forward swing during walking.
+known_741_0,known_741,Ti extensor MN,known,this neuron extends the tibia during walking and posture
+known_736_0,known_736,TTMn,known,This neuron responds to stimuli that trigger escape takeoff.
+known_736_1,known_736,TTMn,known,This neuron is involved in the escape takeoff behaviour.
+known_742_0,known_742,Ti flexor MN,known,This neuron flexes the tibia during walking and posture.
+known_740_0,known_740,Tergotr. MN,known,This neuron moves the coxa and leg muscle (not TTM).
+,known_745,b1 MN,known,
+,known_746,b2 MN,known,
+known_743_0,known_743,Tr extensor MN,known,this neuron extends the trochanter/femur during walking
+,known_747,b3 MN,known,
+,known_751,hg3 MN,known,
+,known_750,hg2 MN,known,
+known_744_0,known_744,Tr flexor MN,known,This neuron flexes the trochanter/femur during walking.
+,known_752,hg4 MN,known,
+,known_756,i1 MN,known,
+known_748_0,known_748,hDVM MN,known,This neuron innervates the haltere power muscle.
+known_748_1,known_748,hDVM MN,known,This neuron is involved in flight stabilization.
+,known_757,i2 MN,known,
+known_753_0,known_753,hi1 MN,known,this neuron innervates the haltere steering muscle
+known_755_0,known_755,hiii2 MN,known,this neuron innervates the haltere steering muscle
+known_754_0,known_754,hi2 MN,known,This neuron innervates the haltere steering muscle.
+,known_758,iii1 MN,known,
+,known_759,iii3 MN,known,
+known_749_0,known_749,hg1 MN,known,This neuron innervates the fourth-axillary steering muscle in Drosophila.
+known_749_1,known_749,hg1 MN,known,This neuron is phasic in its activity pattern.
+known_760_0,known_760,ltm MN,known,this neuron moves the tarsus/claw via a long tendon
+known_764_0,known_764,ps2 MN,known,this neuron modulates wingbeat amplitude
+known_762_0,known_762,ltm2-femur MN,known,this neuron moves tarsus/claw via long tendon
+known_765_0,known_765,tp1 MN,known,this neuron modulates wingbeat amplitude
+known_763_0,known_763,ps1 MN,known,This neuron modulates wingbeat amplitude.
+known_766_0,known_766,tp2 MN,known,this neuron modulates wingbeat amplitude
+known_761_0,known_761,ltm1-tibia MN,known,This neuron moves the tarsus/claw via a long tendon.
+known_767_0,known_767,tpn MN,known,This neuron modulates wingbeat amplitude.
+lit_5_0,lit_5,AN08B074,lit,this neuron provides feedback during courtship song production
+lit_0_0,lit_0,5-HTPMPD01,lit,This neuron relays visual threat signals to central courtship neurons.
+lit_0_1,lit_0,5-HTPMPD01,lit,This neuron mediates threat-induced suppression of courtship.
+lit_1_0,lit_1,AC neuron,lit,This neuron responds to internal warmth.
+lit_1_1,lit_1,AC neuron,lit,"This neuron mediates slow, long-term thermal preference for optimal core body temperature selection."
+lit_2_0,lit_2,AMMC-A1,lit,This neuron computes graded auditory signals.
+lit_2_1,lit_2,AMMC-A1,lit,This neuron transforms sensory input into escape motor commands via the giant fiber pathway.
+lit_9_0,lit_9,Am,lit,This neuron mediates lateral connectivity in the distal lamina.
+lit_4_0,lit_4,AN08B031,lit,This neuron coordinates proboscis extension during male courtship.
+lit_4_1,lit_4,AN08B031,lit,This neuron coordinates foreleg lifting during male courtship.
+lit_8_0,lit_8,APL,lit,This neuron provides global inhibitory feedback to Kenyon cells.
+lit_8_1,lit_8,APL,lit,This neuron normalizes sensory input.
+lit_8_2,lit_8,APL,lit,This neuron maintains sparse odor representations for associative learning.
+lit_10_0,lit_10,BM-Vt,lit,This neuron responds to mechanosensory stimuli from dorsal head bristles.
+lit_10_1,lit_10,BM-Vt,lit,This neuron elicits dorsal head grooming.
+lit_6_0,lit_6,AOTU019,lit,This neuron detects visual objects near the fly's visual midline.
+lit_6_1,lit_6,AOTU019,lit,This neuron drives ipsilateral steering.
+lit_6_2,lit_6,AOTU019,lit,This neuron increases forward velocity.
+lit_6_3,lit_6,AOTU019,lit,This neuron has direction selectivity to boost steering gain when objects move away from midline.
+lit_6_4,lit_6,AOTU019,lit,This neuron is preferentially recruited by arousal.
+lit_6_5,lit_6,AOTU019,lit,This neuron is preferentially recruited by high forward velocity.
+lit_11_0,lit_11,BM-dPoOr,lit,This neuron responds to mechanosensory stimuli from dorsal head bristles.
+lit_11_1,lit_11,BM-dPoOr,lit,This neuron elicits dorsal head grooming.
+lit_12_0,lit_12,BM_Fr,lit,This neuron responds to mechanosensory detection of frontal bristle displacement on the medial anterior head.
+lit_12_1,lit_12,BM_Fr,lit,This neuron drives aimed grooming of the frontal region.
+lit_13_0,lit_13,BM_FrOr,lit,This neuron responds to mechanosensory detection of frontoorbital bristle displacement on the lateral anterior head.
+lit_13_1,lit_13,BM_FrOr,lit,This neuron drives aimed grooming of the frontoorbital region.
+lit_15_0,lit_15,BM_InOc,lit,This neuron responds to mechanosensory signals from interocellar bristles.
+lit_15_1,lit_15,BM_InOc,lit,This neuron drives aimed grooming behaviors.
+lit_15_2,lit_15,BM_InOc,lit,This neuron drives avoidance behaviors.
+lit_14_0,lit_14,BM_Hau,lit,This neuron responds to mechanosensory detection of haustellum bristle displacement.
+lit_14_1,lit_14,BM_Hau,lit,This neuron drives aimed grooming of the haustellum region.
+lit_17_0,lit_17,BM_MaPa,lit,This neuron detects maxillary palp bristle displacement.
+lit_17_1,lit_17,BM_MaPa,lit,This neuron computes grooming motor commands for targeted grooming behavior.
+lit_16_0,lit_16,BM_InOm,lit,This neuron responds to tactile bristle stimuli.
+lit_16_1,lit_16,BM_InOm,lit,This neuron contributes to grooming behaviors.
+lit_16_2,lit_16,BM_InOm,lit,This neuron contributes to avoidance behaviors.
+lit_16_3,lit_16,BM_InOm,lit,This neuron takes part in eye maintenance.
+lit_18_0,lit_18,BM_Oc,lit,This neuron responds to mechanosensory detection of ocellar bristle displacement on the dorsal anterior head.
+lit_18_1,lit_18,BM_Oc,lit,This neuron drives aimed grooming of the ocellar region.
+lit_19_0,lit_19,BM_Or,lit,This neuron responds to mechanosensory detection of orbital bristle displacement on the lateral anterior head.
+lit_19_1,lit_19,BM_Or,lit,This neuron drives aimed grooming of the orbital region.
+lit_21_0,lit_21,BM_Vib,lit,This neuron responds to mechanosensory signals from vibrissae bristle displacement.
+lit_21_1,lit_21,BM_Vib,lit,This neuron drives aimed grooming behaviors of the ventral head region.
+lit_20_0,lit_20,BM_Taste,lit,This neuron responds to mechanosensory detection of labellar taste bristle displacement.
+lit_20_1,lit_20,BM_Taste,lit,This neuron drives aimed grooming of the labellum and neighboring ventral head/proboscis regions.
+lit_23_0,lit_23,BM_dOcci,lit,This neuron responds to mechanosensory detection of dorsal occipital bristle displacement on the dorsal posterior head.
+lit_23_1,lit_23,BM_dOcci,lit,This neuron drives an avoidance-like head nodding response.
+lit_24_0,lit_24,BM_dPoOr,lit,This neuron responds to mechanosensory detection of dorsal postorbital bristle displacement on the dorsal posterior head.
+lit_24_1,lit_24,BM_dPoOr,lit,This neuron drives aimed grooming of the dorsal postorbital region.
+lit_22_0,lit_22,BM_Vt_PoOc,lit,This neuron responds to mechanosensory detection of vertical bristle displacement on the dorsal posterior head.
+lit_22_1,lit_22,BM_Vt_PoOc,lit,This neuron responds to mechanosensory detection of postocellar bristle displacement on the dorsal posterior head.
+lit_22_2,lit_22,BM_Vt_PoOc,lit,This neuron drives aimed grooming of the dorsal posterior head region.
+lit_26_0,lit_26,BiT,lit,This neuron reciprocally regulates sugar ingestion downstream of ISNs.
+lit_26_1,lit_26,BiT,lit,This neuron reciprocally regulates water ingestion downstream of ISNs.
+lit_27_0,lit_27,C2,lit,This neuron computes lateral inhibition and parallax motion cues.
+lit_27_1,lit_27,C2,lit,This neuron modulates perceived gap width for climbing decisions.
+lit_30_0,lit_30,CB0041,lit,This neuron relays gustatory input to downstream Sustain neurons.
+lit_25_0,lit_25,BM_vOcci_vPoOr,lit,This neuron responds to mechanosensory detection of ventral occipital and ventral postorbital bristle displacement on the ventral posterior head.
+lit_25_1,lit_25,BM_vOcci_vPoOr,lit,This neuron drives aimed grooming of the ventral posterior head region.
+lit_28_0,lit_28,C3,lit,This neuron computes delayed inhibitory feedback to modulate T4 direction selectivity.
+lit_28_1,lit_28,C3,lit,This neuron takes part in estimating distance and parallax for climbing decisions.
+lit_29_0,lit_29,CAPA,lit,This neuron responds to hemolymph sugar levels.
+lit_29_1,lit_29,CAPA,lit,This neuron responds to hemolymph water levels.
+lit_29_2,lit_29,CAPA,lit,This neuron drives osmoregulatory behaviors via neuropeptide release.
+lit_29_3,lit_29,CAPA,lit,This neuron drives feeding behaviors via neuropeptide release.
+lit_31_0,lit_31,CB0233,lit,This neuron relays valence signals from Fox neurons to feeding and learning circuits.
+lit_31_1,lit_31,CB0233,lit,This neuron integrates ascending information for behavioral regulation.
+lit_33_0,lit_33,CB0499,lit,This neuron mediates the proboscis extension reflex.
+lit_33_1,lit_33,CB0499,lit,This neuron contributes to sucrose feeding burst initiation.
+lit_32_0,lit_32,CB0302,lit,This neuron modulates the duration of protein (yeast) feeding bursts in an amino acid state-dependent manner.
+lit_32_1,lit_32,CB0302,lit,This neuron increases per-sip ingestion volume.
+lit_35_0,lit_35,CEM,lit,This neuron innervates the entry segment of the crop duct.
+lit_35_1,lit_35,CEM,lit,This neuron controls crop patency.
+lit_34_0,lit_34,CB3500,lit,This neuron integrates information from multiple sensory and central pathways.
+lit_34_1,lit_34,CB3500,lit,This neuron coordinates the release of multiple NSC hormone types.
+lit_37_0,lit_37,CRE011,lit,This neuron integrates nine mushroom body output signals.
+lit_37_1,lit_37,CRE011,lit,This neuron computes reward-modulated motor commands for adaptive behavior.
+lit_39_0,lit_39,CSD,lit,This neuron integrates sensory inputs to stabilize olfactory processing.
+lit_39_1,lit_39,CSD,lit,This neuron drives attraction to higher ethanol concentrations.
+lit_41_0,lit_41,Cm9,lit,"This neuron transforms nervous system signals to drive motor behavior and locomotion, including climbing."
+lit_36_0,lit_36,CL062_a,lit,"This neuron is sufficient to elicit a conserved set of aggressive actions (wing threat, wing extension, thrusting, alert stance) in both male and female flies without a conspecific target."
+lit_36_1,lit_36,CL062_a,lit,"This neuron exhibits sexually dimorphic temporal dynamics, with longer wing threat bouts in males and faster habituation in females."
+lit_38_0,lit_38,CRZ,lit,This neuron computes stress-modulated reward signals.
+lit_38_1,lit_38,CRZ,lit,This neuron drives appetitive behaviors like ejaculation.
+lit_38_2,lit_38,CRZ,lit,This neuron modulates sleep-arousal states.
+lit_44_0,lit_44,DA1_lvPN,lit,This neuron responds to cVA signals.
+lit_44_1,lit_44,DA1_lvPN,lit,This neuron drives female receptivity.
+lit_44_2,lit_44,DA1_lvPN,lit,This neuron drives male aggression.
+lit_40_0,lit_40,CT1,lit,This neuron computes contrast-polarity-tuned inhibition for T4/T5 motion detectors.
+lit_40_1,lit_40,CT1,lit,This neuron serves to normalize gain.
+lit_40_2,lit_40,CT1,lit,This neuron guides optomotor turning behavior.
+lit_42_0,lit_42,DA1_ORN,lit,This neuron responds to male pheromone sensory signals.
+lit_42_1,lit_42,DA1_ORN,lit,This neuron relays courtship decisions.
+lit_42_2,lit_42,DA1_ORN,lit,This neuron relays aggression decisions.
+lit_43_0,lit_43,DA1_lPN,lit,This neuron computes cVA identity signals.
+lit_43_1,lit_43,DA1_lPN,lit,This neuron computes cVA position signals.
+lit_43_2,lit_43,DA1_lPN,lit,This neuron relays male presence information for aggression circuitry activation.
+lit_46_0,lit_46,DC3_adPN,lit,This neuron responds to farnesol odor signals.
+lit_46_1,lit_46,DC3_adPN,lit,This neuron relays farnesol odor signals from the glomerulus to the lateral horn.
+lit_46_2,lit_46,DC3_adPN,lit,This neuron enables pheromone-associated behavioral responses.
+lit_49_0,lit_49,DL3_lPN,lit,This neuron receives unknown odor signals from DL3-ORNs.
+lit_49_1,lit_49,DL3_lPN,lit,This neuron relays unknown odor signals from DL3-ORNs to downstream circuitry.
+lit_47_0,lit_47,DH31,lit,This neuron responds to luminal immune ROS.
+lit_47_1,lit_47,DH31,lit,This neuron triggers Ca2+ flux to release the DH31 neuropeptide.
+lit_47_2,lit_47,DH31,lit,This neuron takes part in initiating gut pathogen defense.
+lit_45_0,lit_45,DA2_lPN,lit,This neuron responds to geosmin-specific olfactory signals.
+lit_45_1,lit_45,DA2_lPN,lit,This neuron relays geosmin-specific olfactory signals from the antennal lobe to the lateral horn and mushroom body.
+lit_45_2,lit_45,DA2_lPN,lit,This neuron encodes aversive odor valence.
+lit_45_3,lit_45,DA2_lPN,lit,This neuron guides avoidance behaviors.
+lit_51_0,lit_51,DL5_adPN,lit,This neuron responds to olfactory input from the DL5 glomerulus.
+lit_51_1,lit_51,DL5_adPN,lit,This neuron transforms olfactory input from the DL5 glomerulus into higher-order signals to encode specific odor stimuli for behavioral processing.
+lit_48_0,lit_48,DH44,lit,This neuron responds to nutritional state.
+lit_48_1,lit_48,DH44,lit,This neuron responds to food value.
+lit_48_2,lit_48,DH44,lit,This neuron drives foraging behavior.
+lit_48_3,lit_48,DH44,lit,This neuron drives satiety behavior.
+lit_48_4,lit_48,DH44,lit,This neuron drives metabolic homeostasis behavior.
+lit_52_0,lit_52,DM1_lPN,lit,This neuron computes invariant odor representations.
+lit_52_1,lit_52,DM1_lPN,lit,This neuron drives attraction behaviors toward low-concentration ethanol.
+lit_52_2,lit_52,DM1_lPN,lit,This neuron drives attraction behaviors toward low-concentration methanol.
+lit_50_0,lit_50,DL4_adPN,lit,This neuron responds to danger pheromone signals.
+lit_50_1,lit_50,DL4_adPN,lit,This neuron relays danger pheromone signals to the ventroposterior lateral horn.
+lit_50_2,lit_50,DL4_adPN,lit,This neuron relays danger pheromone signals to the mushroom body calyx.
+lit_50_3,lit_50,DL4_adPN,lit,This neuron mediates avoidance behavior.
+lit_54_0,lit_54,DM6_adPN,lit,This neuron responds to valeric acid odor stimuli.
+lit_54_1,lit_54,DM6_adPN,lit,This neuron serves as a second-order projection neuron for conserved pathway control.
+lit_53_0,lit_53,DM2_lPN,lit,This neuron relays Or22a OSN odor input to higher centers.
+lit_53_1,lit_53,DM2_lPN,lit,This neuron sharpens response kinetics to support odor-guided behavioral decisions.
+lit_59_0,lit_59,DNa03,lit,This neuron computes rotational velocity control.
+lit_59_1,lit_59,DNa03,lit,This neuron transforms angular velocity signals to regulate walking dynamics.
+lit_55_0,lit_55,DN1a,lit,This neuron integrates light and temperature cues to drive circadian rhythms.
+lit_55_1,lit_55,DN1a,lit,This neuron regulates sleep timing via neuropeptide signaling.
+lit_55_2,lit_55,DN1a,lit,This neuron regulates morning activity via neuropeptide signaling.
+lit_60_0,lit_60,DNa04,lit,This neuron computes rotational velocity control.
+lit_60_1,lit_60,DNa04,lit,This neuron transforms angular velocity signals to regulate walking dynamics.
+lit_58_0,lit_58,DNa02,lit,This neuron computes ipsiversive steering commands by integrating sensory inputs.
+lit_58_1,lit_58,DNa02,lit,"This neuron drives transient, high-gain turning maneuvers."
+lit_58_2,lit_58,DNa02,lit,This neuron adjusts stride length for rotational locomotion.
+lit_56_0,lit_56,DN1pA,lit,This neuron computes seasonal sleep-wake cycle reorganization.
+lit_56_1,lit_56,DN1pA,lit,This neuron computes thermal sleep-wake cycle reorganization.
+lit_56_2,lit_56,DN1pA,lit,This neuron regulates daytime sleep.
+lit_56_3,lit_56,DN1pA,lit,This neuron regulates evening activity peaks.
+lit_57_0,lit_57,DNa01,lit,This neuron computes sustained low-gain rotational velocity commands.
+lit_57_1,lit_57,DNa01,lit,This neuron drives flexible steering behaviors during locomotion.
+lit_57_2,lit_57,DNa01,lit,This neuron drives turning behaviors during locomotion.
+lit_61_0,lit_61,DNa15,lit,This neuron computes descending motor commands to initiate turning maneuvers during free flight saccade control.
+lit_62_0,lit_62,DNb01,lit,This neuron computes directional saccade commands.
+lit_62_1,lit_62,DNb01,lit,This neuron transforms directional saccade commands into ipsilateral motor outputs.
+lit_62_2,lit_62,DNb01,lit,This neuron drives spontaneous flight saccades.
+lit_64_0,lit_64,DNb05,lit,This neuron computes ipsiversive steering signals to drive rotational velocity during walking.
+lit_63_0,lit_63,DNb02,lit,This neuron computes flexible steering commands to drive turning behavior.
+lit_63_1,lit_63,DNb02,lit,This neuron recruits the DN network to drive turning behavior.
+lit_67_0,lit_67,DNg11,lit,This neuron computes bilateral front leg rubbing commands.
+lit_67_1,lit_67,DNg11,lit,This neuron initiates anterior grooming behavior.
+lit_66_0,lit_66,DNg10,lit,This neuron does not have significant activity linked to grooming behaviors.
+lit_66_1,lit_66,DNg10,lit,This neuron does not have significant activity linked to locomotion behaviors.
+lit_65_0,lit_65,DNb06,lit,This neuron computes contraversive steering signals during locomotion.
+lit_65_1,lit_65,DNb06,lit,This neuron facilitates rotational velocity during locomotion.
+lit_65_2,lit_65,DNb06,lit,This neuron facilitates directional control during locomotion.
+lit_69_0,lit_69,DNg14,lit,This neuron computes motor commands to drive stereotyped abdominal dipping behavior.
+lit_69_1,lit_69,DNg14,lit,This neuron computes motor commands to drive stereotyped vibration behavior.
+lit_68_0,lit_68,DNg13,lit,This neuron computes stride length extension for ipsiversive steering.
+lit_68_1,lit_68,DNg13,lit,This neuron computes stride length extension for heading correction during swerve maneuvers.
+lit_68_2,lit_68,DNg13,lit,This neuron's computation of stride length extension during swerve maneuvers enhances forward velocity.
+lit_72_0,lit_72,DNg34,lit,This neuron encodes forward walking velocity.
+lit_72_1,lit_72,DNg34,lit,This neuron regulates locomotion speed.
+lit_75_0,lit_75,DNp02,lit,this neuron responds to anterior looming threats
+lit_75_1,lit_75,DNp02,lit,this neuron drives backward escape takeoffs
+lit_70_0,lit_70,DNg27,lit,This neuron innervates the wing tectulum.
+lit_70_1,lit_70,DNg27,lit,This neuron modulates flight behavior.
+lit_70_2,lit_70,DNg27,lit,This neuron modulates starvation-dependent foraging locomotion.
+lit_73_0,lit_73,DNg68,lit,This neuron mediates bitter avoidance via leucokinin peptide release.
+lit_73_1,lit_73,DNg68,lit,This neuron promotes feeding via acetylcholine release.
+lit_73_2,lit_73,DNg68,lit,The output of this neuron is determined by activation intensity.
+lit_74_0,lit_74,DNp01,lit,This neuron integrates auditory and visual looming inputs.
+lit_74_1,lit_74,DNp01,lit,This neuron computes spike timing that selects short-mode escape takeoffs.
+lit_74_2,lit_74,DNp01,lit,This neuron drives rapid jump initiation.
+lit_76_0,lit_76,DNp03,lit,This neuron responds to looming visual input.
+lit_76_1,lit_76,DNp03,lit,This neuron computes and initiates evasive flight saccades.
+lit_76_2,lit_76,DNp03,lit,This neuron takes part in collision avoidance behavior.
+lit_78_0,lit_78,DNp06,lit,This neuron integrates visual threat and thermal signals to compute escape turn commands.
+lit_78_1,lit_78,DNp06,lit,This neuron drives evasive flight maneuvers for collision avoidance.
+lit_71_0,lit_71,DNg28,lit,This neuron responds to proboscis bitter taste detection.
+lit_71_1,lit_71,DNg28,lit,This neuron responds to leg bitter taste detection.
+lit_71_2,lit_71,DNg28,lit,This neuron projects signals to the enteric nervous system.
+lit_71_3,lit_71,DNg28,lit,This neuron promotes crop contractions.
+lit_71_4,lit_71,DNg28,lit,This neuron takes part in anticipatory mobilization of food reserves upon bitter (toxic food) detection.
+lit_77_0,lit_77,DNp04,lit,This neuron amplifies backward escape takeoffs.
+lit_77_1,lit_77,DNp04,lit,This neuron serves as a behavioral trigger for escape responses.
+lit_77_2,lit_77,DNp04,lit,This neuron does not modulate visually guided avoidance turns.
+lit_82_0,lit_82,DNp11,lit,this neuron responds to posterior looming threats
+lit_82_1,lit_82,DNp11,lit,this neuron drives forward escape takeoffs
+lit_79_0,lit_79,DNp07,lit,This neuron encodes visually-evoked landing intensity via spike rate.
+lit_79_1,lit_79,DNp07,lit,This neuron drives six-legged landing extensions.
+lit_79_2,lit_79,DNp07,lit,This neuron regulates appropriate landing motor programs.
+lit_81_0,lit_81,DNp10,lit,This neuron responds to visual feedback.
+lit_81_1,lit_81,DNp10,lit,This neuron computes landing intensity from visual feedback.
+lit_81_2,lit_81,DNp10,lit,This neuron drives six-legged extension motor programs.
+lit_85_0,lit_85,DNp28,lit,This neuron computes locomotor commands to drive forward walking behavior in female flies.
+,lit_90,DNp67,lit,
+lit_86_0,lit_86,DNp32,lit,This neuron computes a protein intake setpoint in mated females.
+lit_86_1,lit_86,DNp32,lit,This neuron regulates feeding behavior.
+lit_80_0,lit_80,DNp09,lit,This neuron responds to visual signals.
+lit_80_1,lit_80,DNp09,lit,This neuron responds to courtship signals.
+lit_80_2,lit_80,DNp09,lit,This neuron computes forward locomotion commands.
+lit_80_3,lit_80,DNp09,lit,This neuron drives goal-directed walking behavior.
+lit_80_4,lit_80,DNp09,lit,This neuron drives freezing behavior.
+lit_80_5,lit_80,DNp09,lit,This neuron drives mate pursuit behavior.
+lit_84_0,lit_84,DNp15,lit,This neuron encodes amplified rotational optic flow asymmetries.
+lit_84_1,lit_84,DNp15,lit,This neuron drives corrective steering during high-speed walking.
+lit_84_2,lit_84,DNp15,lit,This neuron drives gaze stabilization during high-speed walking.
+lit_83_0,lit_83,DNp13,lit,This neuron computes sex-dimorphic motor commands to drive ovipositor extrusion in females.
+lit_83_1,lit_83,DNp13,lit,This neuron computes sex-dimorphic motor commands to modulate song/wing movement in males.
+lit_83_2,lit_83,DNp13,lit,This neuron takes part in mating-related behaviors.
+lit_89_0,lit_89,DNp44,lit,This neuron responds to dry-sensory signals.
+lit_89_1,lit_89,DNp44,lit,This neuron relays dry-sensory signals to motor circuits.
+lit_89_2,lit_89,DNp44,lit,This neuron takes part in desiccation avoidance behaviors.
+lit_88_0,lit_88,DNp42,lit,This neuron relays aversive odour-triggered signals from the brain to the ventral nerve cord.
+lit_88_1,lit_88,DNp42,lit,This neuron drives avoidance locomotion (backing up) in response to toxic odours.
+lit_91_0,lit_91,DNpe050,lit,This neuron integrates bilateral CL062 inputs to compute descending motor commands.
+lit_91_1,lit_91,DNpe050,lit,This neuron serves as a key output hub for locomotor control.
+,lit_98,Dm2,lit,
+lit_94_0,lit_94,DSKMP1A,lit,This neuron inhibits male courtship behavior.
+lit_94_1,lit_94,DSKMP1A,lit,This neuron is more likely active in males that do not initiate courtship.
+lit_99_0,lit_99,Dm3b,lit,This neuron responds to orientation.
+lit_92_0,lit_92,DNx02,lit,This neuron responds to eye mechanosensory input.
+lit_92_1,lit_92,DNx02,lit,This neuron transforms eye mechanosensory input into head grooming motor commands.
+lit_92_2,lit_92,DNx02,lit,This neuron coordinates upward/inward head movements during sensory-driven grooming sequences.
+lit_95_0,lit_95,DSKMP1B,lit,This neuron computes satiety signals.
+lit_95_1,lit_95,DSKMP1B,lit,This neuron computes arousal signals.
+lit_95_2,lit_95,DSKMP1B,lit,This neuron inhibits male courtship initiation.
+lit_95_3,lit_95,DSKMP1B,lit,This neuron regulates feeding behavior.
+lit_95_4,lit_95,DSKMP1B,lit,This neuron regulates mating behavior.
+lit_100_0,lit_100,Dm3v,lit,This neuron encodes local visual stimulus orientation.
+lit_93_0,lit_93,DPM,lit,This neuron responds to serotonergic neuromodulatory signals.
+lit_93_1,lit_93,DPM,lit,This neuron responds to GABAergic neuromodulatory signals.
+lit_93_2,lit_93,DPM,lit,This neuron transforms sensory inputs into consolidated memory traces.
+lit_93_3,lit_93,DPM,lit,This neuron takes part in sleep regulation behavior.
+lit_93_4,lit_93,DPM,lit,This neuron takes part in associative learning behavior.
+lit_96_0,lit_96,Delta7,lit,This neuron responds to allocentric head direction signals.
+lit_96_1,lit_96,Delta7,lit,This neuron performs long-range inhibition to stabilize single E-PG activity bumps.
+lit_96_2,lit_96,Delta7,lit,This neuron takes part in maintaining stable heading representation.
+lit_102_0,lit_102,Dm9,lit,This neuron computes color-opponent signals via spectral feedback inhibition.
+lit_102_1,lit_102,Dm9,lit,This neuron regulates light adaptation.
+lit_102_2,lit_102,Dm9,lit,This neuron mediates photoreceptor interactions.
+lit_105_0,lit_105,ER2,lit,This neuron conveys polarization input from the superior visual pathway to the central complex compass system.
+lit_103_0,lit_103,EL,lit,This neuron computes segmental posture.
+lit_103_1,lit_103,EL,lit,This neuron computes escape dynamics.
+lit_103_2,lit_103,EL,lit,This neuron regulates left-right symmetric crawling.
+lit_103_3,lit_103,EL,lit,This neuron regulates wakefulness.
+lit_104_0,lit_104,EPG,lit,This neuron encodes allocentric heading direction as a rotating activity bump in the ellipsoid body.
+lit_104_1,lit_104,EPG,lit,This neuron serves as the brain's internal compass for navigation and spatial memory.
+lit_109_0,lit_109,ER4m,lit,This neuron conveys polarization input from the anterior visual pathway to the central complex compass system.
+lit_106_0,lit_106,ER3d,lit,This neuron promotes wakefulness.
+lit_106_1,lit_106,ER3d,lit,This neuron shortens sleep bouts.
+lit_106_2,lit_106,ER3d,lit,This neuron increases arousal probability.
+lit_106_3,lit_106,ER3d,lit,This neuron does not induce locomotor hyperactivity.
+lit_108_0,lit_108,ER4d,lit,This neuron computes visual feature-based inhibition to tether head direction to environmental cues.
+lit_108_1,lit_108,ER4d,lit,This neuron enables spatial memory.
+lit_108_2,lit_108,ER4d,lit,This neuron enables stable navigation.
+lit_107_0,lit_107,ER3m,lit,This neuron responds to sleep-promoting signals.
+lit_107_1,lit_107,ER3m,lit,This neuron increases sleep duration.
+lit_107_2,lit_107,ER3m,lit,This neuron increases sleep bout length.
+lit_107_3,lit_107,ER3m,lit,This neuron reduces arousal probability.
+lit_107_4,lit_107,ER3m,lit,This neuron takes part in homeostatic sleep recovery after injury.
+lit_110_0,lit_110,ER5,lit,This neuron encodes a weak sleep homeostatic signal.
+lit_110_1,lit_110,ER5,lit,This neuron promotes sleep duration within the ellipsoid body circuit.
+lit_111_0,lit_111,ExR1,lit,This neuron encodes arousal states.
+lit_111_1,lit_111,ExR1,lit,This neuron conveys wake-promoting signals to ellipsoid body ring neurons.
+lit_111_2,lit_111,ExR1,lit,This neuron regulates behavioral arousal.
+lit_113_0,lit_113,FB4K,lit,This neuron responds to visual motion signals.
+lit_113_1,lit_113,FB4K,lit,This neuron guides steering behaviors.
+lit_113_2,lit_113,FB4K,lit,This neuron takes part in spatial navigation.
+lit_112_0,lit_112,ExR2,lit,This neuron responds to optic flow.
+lit_112_1,lit_112,ExR2,lit,This neuron computes rotational speed from optic flow.
+lit_112_2,lit_112,ExR2,lit,This neuron encodes fly rotation.
+lit_112_3,lit_112,ExR2,lit,This neuron serves as a behavioral motor command for rotational movement.
+lit_114_0,lit_114,FB5AB,lit,This neuron responds to odor signals.
+lit_114_1,lit_114,FB5AB,lit,This neuron transforms sensory input into navigational commands for olfactory exploration.
+lit_117_0,lit_117,FB6F,lit,This neuron promotes consolidated night sleep.
+lit_117_1,lit_117,FB6F,lit,This neuron increases sleep bout duration.
+lit_120_0,lit_120,GFC3,lit,this neuron integrates GFI signals
+lit_120_1,lit_120,GFC3,lit,this neuron transforms hind leg tension into escape movement via TG3 projections
+lit_115_0,lit_115,FB6A,lit,This neuron forms interhemispheric reciprocal inhibitory synapses.
+lit_115_1,lit_115,FB6A,lit,This neuron generates antiphase SWA oscillations as part of the half-centre oscillator.
+lit_118_0,lit_118,GFC1,lit,This neuron receives GFI input at the inframedial bridge.
+lit_118_1,lit_118,GFC1,lit,This neuron projects output to leg neuropils in all three thoracic ganglion segments.
+lit_118_2,lit_118,GFC1,lit,This neuron modulates leg movement during escape.
+lit_127_0,lit_127,HRN_VP5,lit,this neuron responds to humidity
+lit_119_0,lit_119,GFC2,lit,This neuron computes parallel escape reflexes.
+lit_119_1,lit_119,GFC2,lit,This neuron integrates GFI inputs.
+lit_119_2,lit_119,GFC2,lit,This neuron triggers wing motor outputs.
+lit_119_3,lit_119,GFC2,lit,This neuron triggers leg motor outputs.
+lit_119_4,lit_119,GFC2,lit,This neuron triggers wing and leg motor outputs independent of the primary GFI pathway.
+lit_121_0,lit_121,GFC4,lit,This neuron responds to GFI signals.
+lit_121_1,lit_121,GFC4,lit,This neuron transforms GFI signals into motor commands.
+lit_121_2,lit_121,GFC4,lit,This neuron coordinates front leg tension during escape behaviors.
+lit_121_3,lit_121,GFC4,lit,This neuron coordinates front leg movement during escape behaviors.
+lit_126_0,lit_126,HRN_VP4,lit,This neuron responds to dry stimuli.
+lit_123_0,lit_123,Giant Fiber,lit,This neuron responds to sensory threat input.
+lit_123_1,lit_123,Giant Fiber,lit,This neuron drives rapid escape jumps.
+lit_123_2,lit_123,Giant Fiber,lit,This neuron drives flight behaviors.
+lit_123_3,lit_123,Giant Fiber,lit,This neuron takes part in prey survival against predators.
+lit_122_0,lit_122,GLNO,lit,This neuron responds to motor flow cues.
+lit_122_1,lit_122,GLNO,lit,This neuron responds to optic flow cues.
+lit_122_2,lit_122,GLNO,lit,This neuron computes rotational velocity from motor and optic flow cues.
+lit_122_3,lit_122,GLNO,lit,This neuron drives angular path integration for head direction representation.
+lit_124_0,lit_124,H2,lit,This neuron computes back-to-front optic flow.
+lit_124_1,lit_124,H2,lit,This neuron drives rotational optomotor stabilization.
+lit_124_2,lit_124,H2,lit,This neuron drives compensatory body rotations during forward walking.
+lit_125_0,lit_125,HBeyelet,lit,This neuron responds to ambient light signals.
+lit_125_1,lit_125,HBeyelet,lit,This neuron promotes wakefulness.
+lit_125_2,lit_125,HBeyelet,lit,This neuron relays graded light information to circadian pacemaker neurons.
+lit_131_0,lit_131,Hugin-RG,lit,This neuron computes unknown signals.
+lit_131_1,lit_131,Hugin-RG,lit,This neuron serves unverified behavioral roles.
+lit_132_0,lit_132,IB112,lit,This neuron is required for aggressive behaviours.
+lit_130_0,lit_130,HSS,lit,This neuron computes direction-selective visual motion signals.
+lit_130_1,lit_130,HSS,lit,This neuron drives optomotor flight stabilization.
+lit_130_2,lit_130,HSS,lit,This neuron drives compensatory head-turning behaviors.
+lit_129_0,lit_129,HSN,lit,This neuron computes horizontal optic flow to signal self-motion.
+lit_129_1,lit_129,HSN,lit,This neuron drives optomotor steering for course control.
+lit_129_2,lit_129,HSN,lit,This neuron drives flight stabilization for course control.
+lit_128_0,lit_128,HSE,lit,This neuron computes horizontal optic flow.
+lit_128_1,lit_128,HSE,lit,This neuron stabilizes flight.
+lit_128_2,lit_128,HSE,lit,This neuron controls yaw.
+lit_128_3,lit_128,HSE,lit,This neuron serves optomotor responses.
+lit_128_4,lit_128,HSE,lit,This neuron serves head stabilization during turns.
+lit_133_0,lit_133,IPC,lit,This neuron responds to nutrient availability signals via insulin-like peptides.
+lit_133_1,lit_133,IPC,lit,This neuron regulates metabolism.
+lit_133_2,lit_133,IPC,lit,This neuron regulates growth.
+lit_133_3,lit_133,IPC,lit,This neuron regulates feeding behaviors.
+,lit_143,JO-DA,lit,
+lit_136_0,lit_136,JO-A,lit,This neuron responds to high-frequency antennal vibration signals.
+lit_136_1,lit_136,JO-A,lit,This neuron drives sound-evoked male chaining courtship behavior.
+,lit_144,JO-DP,lit,
+lit_134_0,lit_134,ISN,lit,This neuron integrates hunger and thirst signals.
+lit_134_1,lit_134,ISN,lit,This neuron reciprocally regulates sugar ingestion.
+lit_134_2,lit_134,ISN,lit,This neuron reciprocally regulates water ingestion.
+lit_134_3,lit_134,ISN,lit,This neuron serves a homeostatic ecological function.
+lit_137_0,lit_137,JO-B,lit,This neuron responds to vibration signals from the antennal pedicel.
+lit_137_1,lit_137,JO-B,lit,This neuron transforms auditory input into motor commands for flight behavior.
+lit_142_0,lit_142,JO-D,lit,This neuron detects rotation of the third antennal segment relative to the second segment.
+lit_135_0,lit_135,ITP,lit,This neuron responds to time-of-day-dependent dopaminergic signals.
+lit_135_1,lit_135,ITP,lit,This neuron promotes morning wakefulness.
+lit_135_2,lit_135,ITP,lit,This neuron promotes locomotor activity.
+lit_135_3,lit_135,ITP,lit,This neuron takes part in reducing sleep inertia.
+lit_135_4,lit_135,ITP,lit,This neuron takes part in enhancing daytime arousal.
+,lit_159,JO-mz,lit,
+,lit_150,JO-EVL,lit,
+lit_149_0,lit_149,JO-EV,lit,this neuron is a mechanosensory neuron
+lit_138_0,lit_138,JO-C,lit,This neuron responds to antennal rotation signals.
+lit_138_1,lit_138,JO-C,lit,This neuron responds to antennal deflection signals.
+lit_138_2,lit_138,JO-C,lit,This neuron drives wind detection behavior.
+lit_138_3,lit_138,JO-C,lit,This neuron drives grooming behavior.
+lit_145_0,lit_145,JO-E,lit,This neuron responds to static antenna deflection signals.
+lit_145_1,lit_145,JO-E,lit,This neuron triggers grooming behavior.
+lit_145_2,lit_145,JO-E,lit,This neuron triggers wing flapping behavior.
+lit_151_0,lit_151,JO-EVM,lit,This neuron computes rotational angular velocity from antennal segment movement.
+lit_151_1,lit_151,JO-EVM,lit,This neuron stabilizes flight orientation and balance.
+lit_147_0,lit_147,JO-EDM,lit,This neuron responds to antennal segment movement.
+lit_147_1,lit_147,JO-EDM,lit,This neuron computes rotational angular velocity from antennal segment movement.
+lit_147_2,lit_147,JO-EDM,lit,This neuron stabilizes flight orientation.
+lit_153_0,lit_153,JO-F,lit,This neuron responds to antennal mechanosensory input.
+lit_153_1,lit_153,JO-F,lit,This neuron contributes to grooming behaviors.
+lit_153_2,lit_153,JO-F,lit,This neuron contributes to avoidance behaviors.
+lit_161_0,lit_161,KCab,lit,This neuron responds to odors and encodes sparse odor representations.
+lit_161_1,lit_161,KCab,lit,This neuron mediates middle-term aversive olfactory memory retrieval by regulating PKA activation dynamics.
+lit_160_0,lit_160,KC,lit,This neuron encodes sparse odor representations.
+lit_160_1,lit_160,KC,lit,This neuron mediates aversive olfactory learning by driving plastic synapses onto MB output neurons.
+lit_160_2,lit_160,KC,lit,This neuron guides approach/avoidance behavior.
+lit_164_0,lit_164,L1,lit,This neuron computes ON/OFF contrast signals from photoreceptors.
+lit_164_1,lit_164,L1,lit,This neuron drives motion detection.
+lit_164_2,lit_164,L1,lit,This neuron takes part in visual-guided behaviors like water seeking.
+lit_165_0,lit_165,L2,lit,This neuron computes transient contrast signals from photoreceptors.
+lit_165_1,lit_165,L2,lit,This neuron drives motion detection.
+lit_165_2,lit_165,L2,lit,This neuron drives visual behavior.
+lit_166_0,lit_166,L3,lit,This neuron encodes absolute luminance.
+lit_166_1,lit_166,L3,lit,This neuron encodes contrast.
+lit_166_2,lit_166,L3,lit,This neuron provides bidirectional gain control to enable optomotor turning behavior.
+lit_166_3,lit_166,L3,lit,This neuron provides bidirectional gain control to enable motion detection behavior.
+lit_163_0,lit_163,KCg-m,lit,This neuron is olfaction-selective.
+lit_163_1,lit_163,KCg-m,lit,This neuron receives predominant dendritic input from olfactory projection neurons in the mushroom body main calyx.
+lit_163_2,lit_163,KCg-m,lit,"After multisensory learning, the distal γ-lobe axon segments of this neuron gain excitatory response to the trained, reward-paired colour cue."
+lit_162_0,lit_162,KCg-d,lit,This neuron is visually selective.
+lit_162_1,lit_162,KCg-d,lit,This neuron receives predominant dendritic input from visual projection neurons in the mushroom body accessory calyx.
+lit_162_2,lit_162,KCg-d,lit,This neuron normally evokes hyperpolarization in response to untrained odor cues.
+lit_162_3,lit_162,KCg-d,lit,"After multisensory learning, this neuron's distal γ-lobe axon segments gain excitatory response to the trained, reward-paired odour cue."
+lit_167_0,lit_167,L4,lit,This neuron responds to brightness decrements.
+lit_167_1,lit_167,L4,lit,This neuron responds to motion.
+lit_167_2,lit_167,L4,lit,This neuron acts as a feed-forward driver for dialect learning.
+lit_167_3,lit_167,L4,lit,This neuron acts as a feed-forward driver for OFF-motion vision.
+lit_168_0,lit_168,L5,lit,This neuron responds to photoreceptor signals.
+lit_168_1,lit_168,L5,lit,This neuron produces motion detection outputs.
+lit_168_2,lit_168,L5,lit,This neuron enables conspecific visual responsiveness.
+lit_168_3,lit_168,L5,lit,This neuron enables threat visual responsiveness.
+lit_170_0,lit_170,LBL40,lit,This neuron mediates hindleg tibia flexion during the stance phase of backward walking.
+lit_169_0,lit_169,LAL073,lit,This neuron bidirectionally regulates walking ground speed.
+lit_169_1,lit_169,LAL073,lit,This neuron bidirectionally regulates odor-evoked run length.
+lit_169_2,lit_169,LAL073,lit,This neuron modulates locomotion to optimize foraging efficiency during odor-guided navigation.
+lit_174_0,lit_174,LC10d,lit,This neuron drives reaching behavior associated with appetitive approach responses.
+lit_171_0,lit_171,LC10,lit,This neuron responds to motion-based visual features of small moving objects.
+lit_171_1,lit_171,LC10,lit,This neuron guides directed social behaviors like courtship and aggression.
+lit_175_0,lit_175,LC11,lit,This neuron computes motion detection for small discrete objects.
+lit_175_1,lit_175,LC11,lit,This neuron drives short-timescale freezing behavior in walking Drosophila.
+lit_172_0,lit_172,LC10a,lit,This neuron responds to motion discontinuities.
+lit_172_1,lit_172,LC10a,lit,This neuron drives reaching behaviors.
+lit_172_2,lit_172,LC10a,lit,This neuron takes part in social tracking during aggression.
+lit_172_3,lit_172,LC10a,lit,This neuron takes part in social tracking during courtship.
+lit_176_0,lit_176,LC12,lit,This neuron detects looming motion.
+lit_176_1,lit_176,LC12,lit,This neuron detects motion discontinuities.
+lit_176_2,lit_176,LC12,lit,This neuron triggers aggression behaviors.
+lit_176_3,lit_176,LC12,lit,This neuron triggers escape behaviors.
+lit_176_4,lit_176,LC12,lit,This neuron projects visual cues to central brain glomeruli.
+lit_177_0,lit_177,LC13,lit,This neuron responds to spot stimuli.
+lit_177_1,lit_177,LC13,lit,This neuron computes visual motion detection.
+lit_177_2,lit_177,LC13,lit,This neuron transforms spot stimuli into avoidance flight turns.
+lit_177_3,lit_177,LC13,lit,This neuron takes part in evading predators.
+lit_178_0,lit_178,LC15,lit,This neuron computes relative object distance from motion signals.
+lit_178_1,lit_178,LC15,lit,This neuron detects small moving objects.
+lit_178_2,lit_178,LC15,lit,This neuron modulates self-motion sensitivity.
+lit_181_0,lit_181,LC18,lit,This neuron responds to temporal contrast.
+lit_181_1,lit_181,LC18,lit,This neuron detects minute moving objects.
+lit_181_2,lit_181,LC18,lit,This neuron takes part in identifying small prey or threats.
+lit_180_0,lit_180,LC17,lit,This neuron responds to looming motion.
+lit_180_1,lit_180,LC17,lit,This neuron regulates the spatial aspects of male courtship behavior.
+lit_180_2,lit_180,LC17,lit,This neuron regulates the temporal aspects of male courtship behavior.
+lit_182_0,lit_182,LC20,lit,This neuron computes visual information.
+lit_179_0,lit_179,LC16,lit,This neuron responds to looming stimuli.
+lit_179_1,lit_179,LC16,lit,This neuron takes part in defensive escape behaviors.
+lit_179_2,lit_179,LC16,lit,This neuron takes part in backward walking behavior.
+lit_179_3,lit_179,LC16,lit,This neuron takes part in courtship suppression.
+,lit_185,LC23,lit,
+lit_186_0,lit_186,LC25,lit,This neuron detects motion of thin long lines.
+lit_187_0,lit_187,LC26,lit,This neuron is involved in looming object detection.
+lit_187_1,lit_187,LC26,lit,This neuron has no sensitivity to locomotor gain modulation.
+lit_184_0,lit_184,LC22,lit,This neuron responds to looming stimuli.
+lit_184_1,lit_184,LC22,lit,This neuron transforms sensory input into avoidance flight turns.
+lit_183_0,lit_183,LC21,lit,This neuron detects small moving objects.
+lit_183_1,lit_183,LC21,lit,This neuron modulates self-motion sensitivity.
+lit_183_2,lit_183,LC21,lit,This neuron guides visual tracking behaviors.
+lit_183_3,lit_183,LC21,lit,This neuron guides navigation behaviors.
+lit_189_0,lit_189,LC6,lit,This neuron responds to slow dark looming visual motion.
+lit_189_1,lit_189,LC6,lit,This neuron triggers escape takeoff behavior.
+lit_188_0,lit_188,LC4,lit,This neuron encodes looming angular velocity.
+lit_188_1,lit_188,LC4,lit,This neuron drives escape takeoffs.
+lit_188_2,lit_188,LC4,lit,This neuron modulates courtship behavior via the giant fiber system.
+lit_191_0,lit_191,LHAD1b2,lit,This neuron integrates olfactory and learned inputs.
+lit_191_1,lit_191,LHAD1b2,lit,This neuron drives innate approach behavior in mated females.
+lit_191_2,lit_191,LHAD1b2,lit,This neuron drives polyamine preference in mated females.
+lit_194_0,lit_194,LHAV2a2,lit,This neuron encodes approaching male speed via a phasic ON response to dynamic cVA signal.
+lit_190_0,lit_190,LC9,lit,This neuron computes visual features for object tracking.
+lit_190_1,lit_190,LC9,lit,This neuron computes visual features for courtship.
+lit_190_2,lit_190,LC9,lit,This neuron regulates spatial aspects of male courtship behavior.
+lit_190_3,lit_190,LC9,lit,This neuron regulates temporal aspects of male courtship behavior.
+lit_195_0,lit_195,LHAV4a5,lit,This neuron encodes negative valence.
+lit_195_1,lit_195,LHAV4a5,lit,This neuron produces ACV-specific transient responses.
+lit_192_0,lit_192,LHAD3b1,lit,This neuron computes asymmetric wingbeat modulation.
+lit_192_1,lit_192,LHAD3b1,lit,This neuron transforms bilateral lateral protocerebrum inputs into controlled yaw turning during flight.
+lit_196_0,lit_196,LHAV6a1,lit,This neuron computes forward locomotion commands independent of valence.
+lit_196_1,lit_196,LHAV6a1,lit,This neuron drives increased forward movement.
+lit_193_0,lit_193,LHAV1a1,lit,This neuron responds to aversive odor signals.
+lit_193_1,lit_193,LHAV1a1,lit,This neuron computes negative valence from aversive odor signals.
+lit_193_2,lit_193,LHAV1a1,lit,This neuron drives innate avoidance behavior during egg-laying.
+lit_198_0,lit_198,LHPD2b1,lit,This neuron integrates appetitive odor inputs.
+lit_198_1,lit_198,LHPD2b1,lit,This neuron drives memory retrieval.
+lit_198_2,lit_198,LHPD2b1,lit,This neuron drives innate attraction.
+lit_204_0,lit_204,LLPC2,lit,This neuron responds to upward visual motion.
+lit_201_0,lit_201,LHPV6a1,lit,This neuron computes non-aggressive behavioral outputs in Drosophila.
+lit_200_0,lit_200,LHPV5k1,lit,This neuron computes flight speed modulation.
+lit_200_1,lit_200,LHPV5k1,lit,This neuron projects to the central complex.
+lit_200_2,lit_200,LHPV5k1,lit,This neuron decreases wingbeat frequency during visual stimulation.
+lit_197_0,lit_197,LHPD2a1,lit,This neuron integrates odor and memory inputs to compute valence.
+lit_197_1,lit_197,LHPD2a1,lit,This neuron drives innate attraction.
+lit_197_2,lit_197,LHPD2a1,lit,This neuron drives aversive memory retrieval.
+lit_197_3,lit_197,LHPD2a1,lit,This neuron modulates flight power for approach behavior.
+lit_199_0,lit_199,LHPV5a1,lit,This neuron encodes transient odor information via short-term plasticity.
+lit_199_1,lit_199,LHPV5a1,lit,This neuron drives upwind walking surges during rapid odor intensity increases.
+lit_205_0,lit_205,LNO2,lit,This neuron computes body-centric translational velocity.
+lit_205_1,lit_205,LNO2,lit,This neuron inhibits lateral velocity tuning.
+lit_205_2,lit_205,LNO2,lit,This neuron enables precise steering control during locomotion.
+lit_202_0,lit_202,LHPV6a3,lit,This neuron computes non-aggressive behavioral outputs in Drosophila.
+lit_202_1,lit_202,LHPV6a3,lit,This neuron serves ecological roles distinct from aggressive threat actions in Drosophila.
+lit_202_2,lit_202,LHPV6a3,lit,This neuron serves ecological roles distinct from thrusting actions in Drosophila.
+lit_207_0,lit_207,LPC1,lit,This neuron responds to back-to-front translational optic flow.
+lit_207_1,lit_207,LPC1,lit,This neuron regulates forward walking speed during self-motion.
+lit_206_0,lit_206,LNd,lit,This neuron acts as an evening circadian pacemaker.
+lit_206_1,lit_206,LNd,lit,This neuron drives anticipatory locomotor activity peaks.
+lit_206_2,lit_206,LNd,lit,This neuron synchronizes behavior to light/dark cycles.
+lit_209_0,lit_209,LPLC2,lit,This neuron responds to looming motion.
+lit_209_1,lit_209,LPLC2,lit,This neuron encodes stimulus size.
+lit_209_2,lit_209,LPLC2,lit,This neuron drives escape behaviors including jumping and flight turns.
+lit_208_0,lit_208,LPLC1,lit,This neuron responds to looming motion features.
+lit_208_1,lit_208,LPLC1,lit,This neuron drives collision avoidance behaviors.
+lit_208_2,lit_208,LPLC1,lit,This neuron takes part in slowing behavior.
+lit_208_3,lit_208,LPLC1,lit,This neuron takes part in jumping behavior.
+lit_212_0,lit_212,LPi34,lit,This neuron responds to upward motion.
+lit_212_1,lit_212,LPi34,lit,This neuron provides inhibition to other neurons.
+lit_212_2,lit_212,LPi34,lit,This neuron stabilizes visual motion processing.
+lit_212_3,lit_212,LPi34,lit,This neuron guides flight behavior.
+lit_211_0,lit_211,LPN,lit,This neuron integrates circadian and temperature cues to compute sleep-wake timing.
+lit_211_1,lit_211,LPN,lit,This neuron promotes daytime sleep.
+lit_211_2,lit_211,LPN,lit,This neuron modulates locomotor activity.
+lit_213_0,lit_213,LPi43,lit,This neuron computes motion-opponent inhibition to sharpen looming selectivity in visual processing.
+lit_213_1,lit_213,LPi43,lit,This neuron computes motion-opponent inhibition to enhance flow-field sensitivity in visual processing.
+lit_215_0,lit_215,LT11,lit,This neuron conveys wavelength-specific visual information required for navigation towards blue (410–440 nm) light sources during phototaxis.
+lit_216_0,lit_216,Lai,lit,This neuron responds to photoreceptor input.
+lit_216_1,lit_216,Lai,lit,This neuron modulates signal gain.
+lit_216_2,lit_216,Lai,lit,This neuron modulates adaptation.
+lit_216_3,lit_216,Lai,lit,This neuron takes part in visual processing.
+lit_222_0,lit_222,MBON02,lit,This neuron releases glutamate required for ARM.
+lit_218_0,lit_218,Lawf1,lit,This neuron computes wide-field feedback signals to suppress orientation responses to flickering stripes.
+lit_218_1,lit_218,Lawf1,lit,This neuron regulates visual processing.
+lit_217_0,lit_217,Lat,lit,This neuron responds to visual stimuli related to mating partners.
+lit_217_1,lit_217,Lat,lit,This neuron computes visual tracking of mating partners.
+lit_217_2,lit_217,Lat,lit,This neuron guides pursuit behavior.
+lit_217_3,lit_217,Lat,lit,This neuron validates courtship targets.
+lit_219_0,lit_219,Lawf2,lit,This neuron responds to wide-field feedback.
+lit_219_1,lit_219,Lawf2,lit,This neuron modulates orientation sensitivity at specific flicker frequencies.
+lit_219_2,lit_219,Lawf2,lit,This neuron optimizes visual processing for distinct temporal patterns.
+lit_221_0,lit_221,MBON01,lit,This neuron responds to odor associations.
+lit_221_1,lit_221,MBON01,lit,This neuron computes negative valence signals.
+lit_221_2,lit_221,MBON01,lit,This neuron transforms odor associations into avoidance behaviors.
+lit_221_3,lit_221,MBON01,lit,This neuron takes part in courtship suppression.
+lit_221_4,lit_221,MBON01,lit,This neuron takes part in reward-based learning.
+lit_223_0,lit_223,MBON03,lit,This neuron integrates sensory inputs to encode negative valence.
+lit_223_1,lit_223,MBON03,lit,This neuron drives avoidance behaviors.
+lit_223_2,lit_223,MBON03,lit,This neuron serves as a long-term memory engram for aversive olfactory stimuli.
+lit_224_0,lit_224,MBON05,lit,This neuron computes wake-promoting signals.
+lit_224_1,lit_224,MBON05,lit,This neuron inhibits sucrose reward responses.
+lit_224_2,lit_224,MBON05,lit,This neuron mediates innate avoidance behaviors.
+lit_224_3,lit_224,MBON05,lit,This neuron mediates memory forgetting behaviors.
+lit_227_0,lit_227,MBON08,lit,This neuron computes odor-responsive outputs from the medial γ3 compartment.
+lit_227_1,lit_227,MBON08,lit,This neuron mediates non-associative turning behaviors.
+lit_225_0,lit_225,MBON06,lit,This neuron conveys appetitive memory signals from β1 to α lobes.
+lit_225_1,lit_225,MBON06,lit,This neuron modulates output to support long-term memory consolidation.
+lit_225_2,lit_225,MBON06,lit,This neuron modulates output to support behavioral intent.
+lit_226_0,lit_226,MBON07,lit,This neuron computes appetitive valence.
+lit_226_1,lit_226,MBON07,lit,This neuron transforms sensory inputs into approach behaviors.
+lit_226_2,lit_226,MBON07,lit,This neuron suppresses turning.
+lit_226_3,lit_226,MBON07,lit,This neuron promotes crawling toward rewarded odors.
+lit_228_0,lit_228,MBON09,lit,This neuron integrates sensory inputs to compute odor responses.
+lit_228_1,lit_228,MBON09,lit,This neuron modulates turning behavior.
+lit_228_2,lit_228,MBON09,lit,This neuron supports early long-term memory consolidation.
+lit_228_3,lit_228,MBON09,lit,This neuron supports behavioral plasticity.
+lit_229_0,lit_229,MBON10,lit,This neuron responds to male pheromone cVA.
+lit_229_1,lit_229,MBON10,lit,This neuron modulates polyamine preference for mating.
+lit_229_2,lit_229,MBON10,lit,This neuron suppresses flight.
+lit_229_3,lit_229,MBON10,lit,This neuron promotes rest states.
+lit_230_0,lit_230,MBON11,lit,This neuron transforms aversive memory signals into behavioral outputs.
+lit_230_1,lit_230,MBON11,lit,This neuron encodes valence to drive approach or avoidance responses.
+lit_234_0,lit_234,MBON15,lit,This neuron is involved in the inhibitory control of inappropriate motor responses to airflow no-go stimulus.
+lit_231_0,lit_231,MBON12,lit,This neuron encodes learned odor valence.
+lit_231_1,lit_231,MBON12,lit,This neuron encodes approach behavior.
+lit_231_2,lit_231,MBON12,lit,This neuron promotes sleep.
+lit_231_3,lit_231,MBON12,lit,This neuron consolidates long-term memory.
+lit_235_0,lit_235,MBON16,lit,This neuron is involved in the inhibitory control of inappropriate motor responses to airflow no-go stimulus.
+lit_233_0,lit_233,MBON14,lit,This neuron computes aversive memory valence.
+lit_233_1,lit_233,MBON14,lit,This neuron computes novelty/familiarity signals.
+lit_233_2,lit_233,MBON14,lit,This neuron drives avoidance behavior.
+lit_233_3,lit_233,MBON14,lit,This neuron drives habituation to repeated odors.
+lit_236_0,lit_236,MBON17,lit,This neuron is involved in the inhibitory control of inappropriate motor responses to airflow no-go stimulus.
+lit_232_0,lit_232,MBON13,lit,This neuron inhibits sucrose consumption.
+lit_232_1,lit_232,MBON13,lit,This neuron suppresses inappropriate motor responses.
+lit_232_2,lit_232,MBON13,lit,This neuron takes part in late-phase wLTM consolidation.
+lit_232_3,lit_232,MBON13,lit,This neuron takes part in ethanol preference expression.
+lit_237_0,lit_237,MBON18,lit,This neuron retrieves aversive olfactory memories.
+lit_237_1,lit_237,MBON18,lit,This neuron biases approach behavior.
+lit_237_2,lit_237,MBON18,lit,This neuron relays plasticity signals to downstream circuits for conditioned avoidance.
+lit_239_0,lit_239,MBON20,lit,this neuron responds to learned aversive odour signals
+lit_239_1,lit_239,MBON20,lit,this neuron modulates descending avoidance output
+lit_238_0,lit_238,MBON19,lit,This neuron reads out courtship-reward long-term memory.
+lit_238_1,lit_238,MBON19,lit,This neuron drives behavioral expression of courtship-reward long-term memory.
+lit_238_2,lit_238,MBON19,lit,This neuron inhibits inappropriate motor responses to airflow.
+lit_241_0,lit_241,MBON29,lit,This neuron signals aversive valence.
+lit_241_1,lit_241,MBON29,lit,This neuron drives increased angular turning motion on activation.
+lit_240_0,lit_240,MBON21,lit,This neuron computes aversive valence signals in response to odors.
+lit_240_1,lit_240,MBON21,lit,This neuron drives avoidance behavior.
+lit_240_2,lit_240,MBON21,lit,This neuron reduces locomotion speed in response to odors.
+lit_243_0,lit_243,MBON33,lit,This neuron signals appetitive valence.
+lit_243_1,lit_243,MBON33,lit,This neuron drives attraction to activating light.
+lit_243_2,lit_243,MBON33,lit,This neuron induces appetitive olfactory memory.
+lit_242_0,lit_242,MBON32,lit,This neuron integrates lateralized olfactory signals.
+lit_242_1,lit_242,MBON32,lit,This neuron integrates thermosensory signals.
+lit_242_2,lit_242,MBON32,lit,This neuron integrates visual signals.
+lit_242_3,lit_242,MBON32,lit,This neuron computes stimulus-directed steering behavior.
+lit_245_0,lit_245,MDN,lit,This neuron integrates multi-modal sensory inputs.
+lit_245_1,lit_245,MDN,lit,This neuron computes backward locomotion as an escape response to threats.
+lit_245_2,lit_245,MDN,lit,This neuron drives backward locomotion as an escape response to threats.
+lit_249_0,lit_249,MN6,lit,This neuron computes labellar extension commands.
+lit_249_1,lit_249,MN6,lit,This neuron drives feeding behavior.
+lit_246_0,lit_246,MN1,lit,This neuron computes motor output to drive wingbeat frequency.
+lit_246_1,lit_246,MN1,lit,This neuron computes motor output to drive wingbeat amplitude via muscle contraction.
+lit_246_2,lit_246,MN1,lit,This neuron serves flight locomotion.
+lit_244_0,lit_244,MC61,lit,This neuron conveys wavelength-specific visual information required for navigation towards UV (350 nm) light sources during phototaxis.
+lit_244_1,lit_244,MC61,lit,This neuron conveys wavelength-specific visual information required for navigation towards green (570 nm) light sources during phototaxis.
+,lit_253,Mi15,lit,
+lit_250_0,lit_250,MN8,lit,This neuron computes labella spreading patterns during PER.
+lit_250_1,lit_250,MN8,lit,This neuron regulates olfactory behavior.
+lit_251_0,lit_251,MN9,lit,This neuron computes rostrum extension and labellar spreading to transform feeding initiation into proboscis deployment for food ingestion.
+lit_248_0,lit_248,MN5,lit,This neuron computes wingbeat frequency via DLM calcium regulation.
+lit_248_1,lit_248,MN5,lit,This neuron computes wingbeat amplitude via DLM calcium regulation.
+lit_248_2,lit_248,MN5,lit,This neuron serves the ecological function of flight control.
+lit_248_3,lit_248,MN5,lit,This neuron serves the ecological function of escape maneuvers.
+lit_247_0,lit_247,MN11D,lit,This neuron responds to the need to pump ingested food from the cibarium into the esophagus.
+lit_247_1,lit_247,MN11D,lit,This neuron innervates pharyngeal muscles to pump ingested food from the cibarium into the esophagus.
+lit_247_2,lit_247,MN11D,lit,This neuron controls ingestion volume.
+lit_247_3,lit_247,MN11D,lit,This neuron controls ingestion rate.
+lit_254_0,lit_254,Mi4,lit,This neuron computes delayed inhibitory signals to suppress non-preferred motion directions.
+lit_254_1,lit_254,Mi4,lit,This neuron stabilizes rotational optomotor responses.
+lit_252_0,lit_252,Mi1,lit,This neuron responds to ON-pathway luminance increments.
+lit_252_1,lit_252,Mi1,lit,This neuron serves as a primary excitatory input to T4 for ON motion detection.
+lit_255_0,lit_255,Mi9,lit,This neuron computes spatiotemporal inhibition to T4 neurons.
+lit_255_1,lit_255,Mi9,lit,This neuron enhances direction selectivity by suppressing OFF motion.
+lit_255_2,lit_255,Mi9,lit,This neuron enables multiplicative nonlinearities in ON pathways.
+lit_258_0,lit_258,OA-VPM5,lit,This neuron does not compute or transform sensory inputs to drive appetitive olfactory approach or reinforcement behaviors.
+lit_257_0,lit_257,OA-VPM4,lit,This neuron suppresses odor tracking.
+lit_257_1,lit_257,OA-VPM4,lit,This neuron prioritizes feeding initiation.
+lit_257_2,lit_257,OA-VPM4,lit,This neuron acts as a behavioral brake when food cues are present.
+lit_259_0,lit_259,OA-VUMa2,lit,This neuron transforms unconditioned stimulus signals into appetitive reinforcement.
+lit_259_1,lit_259,OA-VUMa2,lit,This neuron serves as a mediator for associative learning in Drosophila.
+lit_256_0,lit_256,OA-VPM3,lit,This neuron modulates visual processing gain during walking.
+lit_256_1,lit_256,OA-VPM3,lit,This neuron's activity correlates with forward velocity during walking.
+lit_256_2,lit_256,OA-VPM3,lit,This neuron is non-essential for appetitive olfactory approach behavior.
+lit_260_0,lit_260,ORN_DA2,lit,This neuron detects geosmin.
+lit_260_1,lit_260,ORN_DA2,lit,This neuron computes avoidance signals.
+lit_260_2,lit_260,ORN_DA2,lit,This neuron enables innate evasion of toxic mold during oviposition.
+lit_261_0,lit_261,ORN_DC2,lit,This neuron detects odors that activate the DC2 glomerulus.
+lit_261_1,lit_261,ORN_DC2,lit,This neuron transmits input specifically to DC2 PNs.
+lit_263_0,lit_263,ORN_DL3,lit,This neuron responds to cVA concentration thresholds.
+lit_263_1,lit_263,ORN_DL3,lit,This neuron regulates male social group dynamics.
+lit_263_2,lit_263,ORN_DL3,lit,This neuron regulates network structure.
+lit_264_0,lit_264,ORN_DM1,lit,This neuron responds to odorant concentration and identity.
+lit_264_1,lit_264,ORN_DM1,lit,This neuron mediates innate attraction behaviors.
+lit_262_0,lit_262,ORN_DC3,lit,This neuron detects low-concentration farnesol.
+lit_262_1,lit_262,ORN_DC3,lit,This neuron excites DC3 glomerulus neurons.
+lit_262_2,lit_262,ORN_DC3,lit,This neuron enables selective odor detection.
+lit_262_3,lit_262,ORN_DC3,lit,This neuron enables behavioral responses.
+lit_266_0,lit_266,ORN_DM4,lit,This neuron is not required for attraction to 3 p.p.m. apple cider vinegar.
+lit_267_0,lit_267,ORN_DM5,lit,This neuron mediates aversion to high concentration apple cider vinegar.
+lit_267_1,lit_267,ORN_DM5,lit,This neuron mediates aversion to ethyl butyrate.
+lit_265_0,lit_265,ORN_DM2,lit,This neuron responds to repellent detection.
+lit_265_1,lit_265,ORN_DM2,lit,This neuron transforms sensory input into aversive behavior.
+lit_265_2,lit_265,ORN_DM2,lit,This neuron modulates attraction based on co-activation.
+lit_268_0,lit_268,ORN_DM6,lit,This neuron responds to pentanoic acid.
+lit_269_0,lit_269,ORN_VA1d,lit,this neuron responds to the courtship-related pheromones methyl palmitate (MP) and methyl myristate (MM)
+lit_271_0,lit_271,ORN_VA2,lit,This neuron mediates innate attraction to low concentration apple cider vinegar.
+lit_270_0,lit_270,ORN_VA1v,lit,This neuron responds to the fly cuticular pheromone PA.
+lit_270_1,lit_270,ORN_VA1v,lit,This neuron takes part in promoting male courtship behavior.
+lit_273_0,lit_273,ORN_VM6l,lit,This neuron detects ammonia and amines to encode odor identity.
+lit_273_1,lit_273,ORN_VM6l,lit,This neuron enables behavioral responses to ammonia and amine chemical cues.
+lit_272_0,lit_272,ORN_VM2,lit,This neuron detects ethyl butyrate.
+lit_272_1,lit_272,ORN_VM2,lit,This neuron relays olfactory input to the central brain.
+lit_272_2,lit_272,ORN_VM2,lit,This neuron supports odor-guided behaviors.
+lit_274_0,lit_274,ORN_VM6m,lit,This neuron mediates detection of ammonia/amine odorants.
+lit_274_1,lit_274,ORN_VM6m,lit,This neuron provides peripheral input from the sacculus to the VM6 ammonia/amine circuit.
+lit_278_0,lit_278,PAM03,lit,This neuron provides an acute appetitive reinforcement signal during feeding.
+lit_275_0,lit_275,ORN_VM6v,lit,This neuron mediates detection of ammonia/amine odorants.
+lit_275_1,lit_275,ORN_VM6v,lit,This neuron provides peripheral input from ac1 coeloconic sensilla to the VM6 ammonia/amine circuit.
+lit_276_0,lit_276,PAM01,lit,This neuron computes reward memory signals in the mushroom body.
+lit_276_1,lit_276,PAM01,lit,This neuron computes aversion memory signals in the mushroom body.
+lit_276_2,lit_276,PAM01,lit,This neuron drives courtship conditioning behaviors.
+lit_276_3,lit_276,PAM01,lit,This neuron drives extinction behaviors.
+lit_277_0,lit_277,PAM02,lit,This neuron encodes reward value to drive extinction of aversive associations.
+lit_277_1,lit_277,PAM02,lit,This neuron inhibits water memory expression during hunger states.
+lit_280_0,lit_280,PAM06,lit,This neuron integrates sensory inputs in mushroom body convergence zones.
+lit_280_1,lit_280,PAM06,lit,This neuron modulates behavior via lateral horn projections.
+lit_279_0,lit_279,PAM05,lit,This neuron computes odor-dependent value plasticity.
+lit_279_1,lit_279,PAM05,lit,This neuron drives hunger-driven sugar memory.
+lit_279_2,lit_279,PAM05,lit,This neuron biases flight navigation.
+lit_281_0,lit_281,PAM08,lit,This neuron responds to reward signals.
+lit_281_1,lit_281,PAM08,lit,This neuron transforms sensory inputs into short-term memory.
+lit_281_2,lit_281,PAM08,lit,This neuron transforms sensory inputs into motor control for appetitive behaviors.
+lit_282_0,lit_282,PAM10,lit,This neuron responds to reward signals.
+lit_282_1,lit_282,PAM10,lit,This neuron drives positive valence.
+lit_282_2,lit_282,PAM10,lit,This neuron modifies olfactory learning for appetitive behavior.
+lit_285_0,lit_285,PEG,lit,This neuron computes head direction signals to stabilize orientation in darkness.
+lit_285_1,lit_285,PEG,lit,This neuron detects polyamine/yeast stimuli to guide oviposition site selection.
+lit_283_0,lit_283,PAM11,lit,This neuron computes reward value signals.
+lit_283_1,lit_283,PAM11,lit,This neuron computes valence signals.
+lit_283_2,lit_283,PAM11,lit,This neuron drives appetitive long-term memory formation.
+lit_283_3,lit_283,PAM11,lit,This neuron modulates food choice behaviors.
+lit_284_0,lit_284,PAM12,lit,This neuron encodes valence via bidirectional activity.
+lit_284_1,lit_284,PAM12,lit,This neuron modulates mushroom body learning.
+lit_284_2,lit_284,PAM12,lit,This neuron drives behavioral responses to reward stimuli.
+lit_284_3,lit_284,PAM12,lit,This neuron drives behavioral responses to aversive stimuli.
+lit_286_0,lit_286,PEN,lit,This neuron computes angular velocity.
+lit_286_1,lit_286,PEN,lit,This neuron computes heading.
+lit_286_2,lit_286,PEN,lit,This neuron drives E-PG population signals.
+lit_286_3,lit_286,PEN,lit,This neuron enables orientation tracking.
+lit_286_4,lit_286,PEN,lit,This neuron enables rotational behavior.
+lit_290_0,lit_290,PFL1,lit,This neuron acts as a morphological control for steering computations.
+lit_290_1,lit_290,PFL1,lit,This neuron serves as a non-contributory baseline for ipsilateral turning behavior.
+lit_289_0,lit_289,PFGs,lit,This neuron computes sleep-promoting signals via tyramine.
+lit_289_1,lit_289,PFGs,lit,This neuron regulates sleep duration in a sex-specific manner.
+lit_289_2,lit_289,PFGs,lit,This neuron regulates sleep timing in a sex-specific manner.
+lit_291_0,lit_291,PFL2,lit,This neuron computes steering gain based on goal deviation.
+lit_291_1,lit_291,PFL2,lit,This neuron drives rotational speed during navigation.
+lit_291_2,lit_291,PFL2,lit,This neuron drives backward stepping during navigation.
+lit_292_0,lit_292,PFL3,lit,This neuron computes heading-error signals by integrating allocentric and goal signals.
+lit_292_1,lit_292,PFL3,lit,This neuron drives egocentric steering commands for compass-directed navigation.
+lit_293_0,lit_293,PFNa,lit,This neuron is robustly tuned to ipsilateral airflow direction (~45° from midline in the hemisphere of the cell body).
+lit_296_0,lit_296,PFNp,lit,This neuron regulates variance of left-right locomotor handedness (turn bias) across the population
+lit_294_0,lit_294,PFNd,lit,This neuron computes a world-centric heading map scaled by translational velocity.
+lit_294_1,lit_294,PFNd,lit,This neuron guides navigation.
+lit_294_2,lit_294,PFNd,lit,This neuron guides locomotion.
+lit_295_0,lit_295,PFNm,lit,This neuron responds to ipsilateral airflow direction.
+lit_295_1,lit_295,PFNm,lit,This neuron's airflow-evoked responses are suppressed by olfactory input.
+lit_301_0,lit_301,PPL104,lit,This neuron encodes innate odor novelty.
+,lit_306,PVLP024,lit,
+lit_297_0,lit_297,PFNv,lit,This neuron computes world-centric heading and velocity-transformed maps to encode backward/contralateral navigation.
+lit_297_1,lit_297,PFNv,lit,This neuron serves as a complementary directional signal for locomotion control.
+lit_299_0,lit_299,PPL101,lit,This neuron responds to aversive reinforcement values.
+lit_299_1,lit_299,PPL101,lit,This neuron responds to appetitive reinforcement values.
+lit_299_2,lit_299,PPL101,lit,This neuron transforms sensory inputs into odor memory consolidation.
+lit_299_3,lit_299,PPL101,lit,This neuron transforms sensory inputs into behavioral tracking.
+lit_300_0,lit_300,PPL103,lit,This neuron encodes aversive value.
+lit_300_1,lit_300,PPL103,lit,This neuron encodes shock intensity.
+lit_300_2,lit_300,PPL103,lit,This neuron drives long-term memory consolidation.
+lit_300_3,lit_300,PPL103,lit,This neuron modulates feeding decisions via the mushroom body.
+lit_303_0,lit_303,PPL106,lit,This neuron encodes aversive value.
+lit_303_1,lit_303,PPL106,lit,This neuron gates long-term memory formation.
+lit_303_2,lit_303,PPL106,lit,This neuron modulates food choice decisions.
+lit_302_0,lit_302,PPL105,lit,This neuron encodes relative aversive value by integrating innate and learned signals.
+lit_302_1,lit_302,PPL105,lit,This neuron drives punishment reinforcement for long-term memory formation.
+lit_304_0,lit_304,PPM1201,lit,This neuron responds to locomotion initiation signals.
+lit_304_1,lit_304,PPM1201,lit,This neuron transmits signals via dopaminergic transmission to the AL.
+lit_304_2,lit_304,PPM1201,lit,This neuron serves as a behavioral trigger for movement.
+lit_305_0,lit_305,PSI,lit,This neuron relays giant fiber signals to dorsal longitudinal motor neurons.
+lit_305_1,lit_305,PSI,lit,This neuron drives wing muscle contraction for escape flight initiation.
+lit_308_0,lit_308,R1-6,lit,This neuron computes broadband luminance signals.
+lit_308_1,lit_308,R1-6,lit,This neuron computes contrast signals.
+lit_308_2,lit_308,R1-6,lit,This neuron drives motion detection.
+lit_308_3,lit_308,R1-6,lit,This neuron drives stochastic locomotion bursts for visually-guided behavior.
+lit_310_0,lit_310,R7,lit,This neuron responds to UV spectral contrast.
+lit_310_1,lit_310,R7,lit,This neuron regulates sleep-wake cycles.
+lit_310_2,lit_310,R7,lit,This neuron mediates orientation behaviors.
+lit_309_0,lit_309,R1-R6,lit,This neuron computes broadband luminance signals.
+lit_309_1,lit_309,R1-R6,lit,This neuron computes motion signals.
+lit_309_2,lit_309,R1-R6,lit,This neuron drives optomotor responses.
+lit_309_3,lit_309,R1-R6,lit,This neuron drives circadian entrainment behaviors.
+lit_311_0,lit_311,R7p,lit,This neuron responds to UV spectral signals.
+lit_311_1,lit_311,R7p,lit,This neuron mediates phototaxis behavior.
+lit_311_2,lit_311,R7p,lit,This neuron mediates ventral UV polarotaxis behavior.
+lit_315_0,lit_315,R8y,lit,This neuron computes green spectral signals for color-opponent processing.
+lit_315_1,lit_315,R8y,lit,This neuron supports color preference behavior.
+lit_315_2,lit_315,R8y,lit,This neuron supports visual discrimination behavior.
+lit_312_0,lit_312,R7y,lit,This neuron computes UV spectral signals for color-opponent processing.
+lit_312_1,lit_312,R7y,lit,This neuron computes blue spectral signals for color-opponent processing.
+lit_312_2,lit_312,R7y,lit,This neuron supports phototaxis behavior.
+lit_312_3,lit_312,R7y,lit,This neuron supports color vision behavior.
+lit_313_0,lit_313,R8,lit,This neuron computes blue-green spectral contrast.
+lit_313_1,lit_313,R8,lit,This neuron computes circadian light input.
+lit_313_2,lit_313,R8,lit,This neuron regulates sleep.
+lit_313_3,lit_313,R8,lit,This neuron modulates activity peaks.
+lit_313_4,lit_313,R8,lit,This neuron drives phototaxis behavior.
+lit_314_0,lit_314,R8p,lit,This neuron computes blue spectral input for color-opponent processing.
+lit_314_1,lit_314,R8p,lit,This neuron mediates blue spectral attractiveness behavior.
+lit_314_2,lit_314,R8p,lit,This neuron mediates ventral green polarotaxis behavior.
+,lit_323,SMP353,lit,
+,lit_324,SMP354,lit,
+lit_318_0,lit_318,SLP316,lit,This neuron integrates pacemaker input to compute intrinsic circadian period.
+lit_318_1,lit_318,SLP316,lit,This neuron modulates daytime sleep/wake balance for locomotor activity timing.
+lit_316_0,lit_316,SAG,lit,This neuron responds to sex peptide signals from abdominal ganglia.
+lit_316_1,lit_316,SAG,lit,This neuron suppresses mating receptivity.
+lit_316_2,lit_316,SAG,lit,This neuron drives post-mating behaviors.
+lit_320_0,lit_320,SMP092,lit,This neuron computes a speed-reduction signal that modulates ground velocity during locomotion.
+lit_320_1,lit_320,SMP092,lit,This neuron modulates ground velocity during locomotion without altering turning behavior.
+lit_317_0,lit_317,SIFa,lit,This neuron responds to metabolic cues.
+lit_317_1,lit_317,SIFa,lit,This neuron responds to social cues.
+lit_317_2,lit_317,SIFa,lit,This neuron takes part in computing behavioral timing.
+lit_317_3,lit_317,SIFa,lit,This neuron takes part in computing energy balance.
+lit_317_4,lit_317,SIFa,lit,This neuron regulates mating duration.
+lit_317_5,lit_317,SIFa,lit,This neuron regulates food intake.
+lit_317_6,lit_317,SIFa,lit,This neuron regulates sleep.
+lit_325_0,lit_325,SMP368,lit,This neuron computes circadian timing signals to drive wakefulness.
+lit_325_1,lit_325,SMP368,lit,This neuron serves as a central clock output for behavioral arousal.
+lit_330_0,lit_330,T1,lit,This neuron integrates visual input to compute orientation-specific responses.
+lit_330_1,lit_330,T1,lit,This neuron enhances behavioral detection of flickering stimuli.
+lit_329_0,lit_329,SpsP,lit,This neuron responds to body-centric translational velocity.
+lit_329_1,lit_329,SpsP,lit,This neuron inhibits forward motion.
+lit_329_2,lit_329,SpsP,lit,This neuron integrates sleep drive with navigation signals.
+lit_326_0,lit_326,SMP531,lit,This neuron computes circadian timing signals.
+lit_326_1,lit_326,SMP531,lit,This neuron drives wakefulness.
+lit_326_2,lit_326,SMP531,lit,This neuron serves as a central clock output.
+lit_326_3,lit_326,SMP531,lit,This neuron promotes arousal via the central complex.
+lit_321_0,lit_321,SMP108,lit,This neuron integrates glutamatergic inputs.
+lit_321_1,lit_321,SMP108,lit,This neuron integrates dopaminergic inputs.
+lit_321_2,lit_321,SMP108,lit,This neuron computes cholinergic outputs.
+lit_321_3,lit_321,SMP108,lit,This neuron's cholinergic outputs drive appetitive memory formation.
+lit_321_4,lit_321,SMP108,lit,This neuron's cholinergic outputs drive upwind locomotion.
+lit_322_0,lit_322,SMP232,lit,This neuron is a sleep-promoting circadian neuron.
+lit_322_1,lit_322,SMP232,lit,This neuron integrates temperature signals.
+lit_322_2,lit_322,SMP232,lit,This neuron integrates light signals.
+lit_322_3,lit_322,SMP232,lit,This neuron regulates nocturnal sleep.
+lit_322_4,lit_322,SMP232,lit,This neuron regulates E peak offset.
+lit_322_5,lit_322,SMP232,lit,This neuron receives inhibitory input from DN1as.
+lit_332_0,lit_332,T2a,lit,This neuron responds to low-speed luminance-defined bar motion.
+lit_331_0,lit_331,T2,lit,"This neuron computes size-tuned, fast-adapting visual signals."
+lit_331_1,lit_331,T2,lit,This neuron detects small moving objects.
+lit_331_2,lit_331,T2,lit,This neuron drives downstream motor circuits.
+lit_339_0,lit_339,TRN_VP2,lit,This neuron responds to heating.
+lit_344_0,lit_344,Tm29,lit,This neuron responds to UV and blue light.
+lit_337_0,lit_337,T5c,lit,This neuron responds to upward luminance decrement motion.
+lit_337_1,lit_337,T5c,lit,This neuron drives optomotor steering responses.
+lit_333_0,lit_333,T3,lit,This neuron detects small moving objects.
+lit_333_1,lit_333,T3,lit,This neuron drives saccadic tracking behavior.
+lit_333_2,lit_333,T3,lit,This neuron provides excitatory input to downstream visual centers.
+lit_334_0,lit_334,T4c,lit,This neuron computes upward motion direction selectivity via opponent inhibition.
+lit_334_1,lit_334,T4c,lit,This neuron serves as the primary ON pathway input for motion detection in the fly visual system.
+lit_340_0,lit_340,TTMn,lit,This neuron transforms GFI input into TTM muscle contraction.
+lit_340_1,lit_340,TTMn,lit,This neuron powers the fast jump phase of escape behavior.
+lit_342_0,lit_342,Tm2,lit,This neuron computes transient OFF-motion signals via temporal filtering.
+lit_342_1,lit_342,Tm2,lit,This neuron drives direction-selective T5 motion detection.
+lit_341_0,lit_341,Tm1,lit,This neuron computes OFF-motion signals via temporal filtering.
+lit_341_1,lit_341,Tm1,lit,This neuron transforms luminance changes into excitatory input for T5.
+lit_341_2,lit_341,Tm1,lit,This neuron enables direction-selective motion detection.
+lit_345_0,lit_345,Tm3,lit,This neuron computes transient ON-pathway light increments.
+lit_345_1,lit_345,Tm3,lit,This neuron drives fast motion detection in T4 cells.
+lit_345_2,lit_345,Tm3,lit,This neuron enables behavioral responses to moving edges.
+lit_347_0,lit_347,Tm5a,lit,This neuron computes narrow UV-green hue selectivity.
+lit_347_1,lit_347,Tm5a,lit,This neuron computes luminance invariance.
+lit_347_2,lit_347,Tm5a,lit,This neuron supports spectral color discrimination behavior.
+lit_348_0,lit_348,Tm5b,lit,This neuron computes narrow violet hue selectivity via sparse nonlinear integration.
+lit_348_1,lit_348,Tm5b,lit,This neuron enables spectral preference behavior.
+lit_348_2,lit_348,Tm5b,lit,This neuron enables color discrimination behavior.
+lit_346_0,lit_346,Tm4,lit,This neuron computes OFF-motion signals via temporal filtering.
+lit_346_1,lit_346,Tm4,lit,This neuron transmits OFF-motion signals to T5.
+lit_346_2,lit_346,Tm4,lit,This neuron serves as a key excitatory input for dark-contrast motion detection.
+lit_349_0,lit_349,Tm5c,lit,This neuron computes broad color tuning.
+lit_349_1,lit_349,Tm5c,lit,This neuron computes luminance sensitivity.
+lit_349_2,lit_349,Tm5c,lit,This neuron mediates UV preference behavior.
+lit_349_3,lit_349,Tm5c,lit,This neuron mediates spectral discrimination behavior.
+lit_354_0,lit_354,VA2_adPN,lit,This neuron relays Or92a olfactory input to encode positive odor valence.
+lit_354_1,lit_354,VA2_adPN,lit,This neuron serves as a control for conserved pathway adaptation dynamics.
+lit_351_0,lit_351,Tm9,lit,This neuron computes low-pass filtered OFF-motion signals.
+lit_351_1,lit_351,Tm9,lit,This neuron relays low-pass filtered OFF-motion signals to T5.
+lit_351_2,lit_351,Tm9,lit,This neuron enables direction-selective motion detection.
+lit_351_3,lit_351,Tm9,lit,This neuron enables luminance gain control.
+lit_355_0,lit_355,VA6_adPN,lit,This neuron responds to odor-evoked signals from the VA6 glomerulus.
+lit_355_1,lit_355,VA6_adPN,lit,This neuron relays odor-evoked signals to higher centers.
+lit_355_2,lit_355,VA6_adPN,lit,This neuron takes part in olfactory processing.
+lit_355_3,lit_355,VA6_adPN,lit,This neuron takes part in behavioral responses.
+lit_356_0,lit_356,VES041,lit,This neuron inhibits spontaneous saccades.
+lit_356_1,lit_356,VES041,lit,This neuron stabilizes flight state transitions.
+lit_356_2,lit_356,VES041,lit,This neuron promotes straight flight trajectories.
+lit_358_0,lit_358,VP2_adPN,lit,This neuron responds to heating sensory signals.
+lit_358_1,lit_358,VP2_adPN,lit,This neuron relays heating sensory signals from the VP2 glomerulus to the lACA and lateral horn for thermosensory processing.
+lit_357_0,lit_357,VM5d_adPN,lit,This neuron relays odor input from Or85b OSNs to higher centers.
+lit_357_1,lit_357,VM5d_adPN,lit,This neuron exhibits reduced adaptation to repeated stimuli.
+lit_357_2,lit_357,VM5d_adPN,lit,This neuron supports species-specific olfactory behavior.
+lit_361_0,lit_361,VS1,lit,This neuron encodes rotation around the +120.8° azimuthal axis of the fly.
+lit_362_0,lit_362,VS2,lit,This neuron encodes rotation around the +126.0° azimuthal axis of the fly.
+lit_359_0,lit_359,VP3+_vPN,lit,This neuron responds to sustained cooling sensory signals.
+lit_359_1,lit_359,VP3+_vPN,lit,This neuron relays sustained cooling sensory signals from the VP3 glomerulus to higher brain centers.
+lit_359_2,lit_359,VP3+_vPN,lit,This neuron enables thermoregulatory behavioral responses.
+lit_360_0,lit_360,VS,lit,This neuron computes vertical optic flow from T4/T5 inputs.
+lit_360_1,lit_360,VS,lit,This neuron drives wide-field visual behaviors like roll detection and self-motion compensation.
+lit_363_0,lit_363,VS3,lit,This neuron encodes rotation around the +164.3° azimuthal axis of the fly.
+lit_364_0,lit_364,VS4,lit,This neuron encodes rotation around the -165.1° azimuthal axis of the fly.
+lit_365_0,lit_365,VS5,lit,This neuron encodes rotation around the -147.9° azimuthal axis of the fly.
+lit_366_0,lit_366,VS6,lit,This neuron encodes rotation around the -120.4° azimuthal axis of the fly.
+lit_368_0,lit_368,Y13,lit,This neuron responds to visual motion in a direction-selective manner.
+lit_370_0,lit_370,dMS2,lit,This neuron is required for normal sine song production.
+lit_367_0,lit_367,V_l2PN,lit,This neuron transmits olfactory information from the antennal lobe to the lateral horn.
+lit_367_1,lit_367,V_l2PN,lit,This neuron occasionally crosses the midline to project to the contralateral lateral horn target area.
+lit_374_0,lit_374,hDeltaA,lit,This neuron mediates preference for immobile over mobile objects
+lit_369_0,lit_369,aSP22,lit,This neuron integrates spike counts to compute a ramp-to-threshold signal.
+lit_369_1,lit_369,aSP22,lit,This neuron drives conserved courtship motor actions like proboscis extension and sex-specific abdominal movements.
+lit_372_0,lit_372,dPR1,lit,This neuron computes pulse song production.
+lit_372_1,lit_372,dPR1,lit,This neuron selectively drives pulse song.
+lit_372_2,lit_372,dPR1,lit,This neuron inhibits sine song.
+lit_371_0,lit_371,dMS9,lit,This neuron is required for pulse song production.
+lit_371_1,lit_371,dMS9,lit,This neuron contributes to sine song.
+lit_371_2,lit_371,dMS9,lit,This neuron produces abnormal polycyclic pulses when activated.
+,lit_379,hDeltaK,lit,
+lit_376_0,lit_376,hDeltaC,lit,This neuron modulates jump probability in response to mobile objects.
+lit_373_0,lit_373,dorsal_tpGRN,lit,This neuron responds to amino acid-rich (yeast) food on the proboscis.
+lit_373_1,lit_373,dorsal_tpGRN,lit,This neuron's activity is modulated by the fly's internal amino acid state.
+lit_377_0,lit_377,hDeltaF,lit,This neuron computes wakefulness.
+lit_377_1,lit_377,hDeltaF,lit,This neuron suppresses sleep duration.
+lit_377_2,lit_377,hDeltaF,lit,This neuron increases wake transition probability.
+lit_377_3,lit_377,hDeltaF,lit,This neuron regulates sleep-wake cycles.
+lit_378_0,lit_378,hDeltaJ,lit,This neuron modulates the balance between goal-directed object inspection and exploratory ball-walk behavior.
+lit_375_0,lit_375,hDeltaB,lit,This neuron computes allocentric spatial vectors for navigation.
+lit_375_1,lit_375,hDeltaB,lit,This neuron computes world-centric spatial vectors for navigation.
+lit_375_2,lit_375,hDeltaB,lit,This neuron encodes travel direction.
+lit_375_3,lit_375,hDeltaB,lit,This neuron encodes speed.
+lit_375_4,lit_375,hDeltaB,lit,This neuron guides movement through the environment.
+lit_380_0,lit_380,hDeltaM,lit,This neuron mediates the execution of the ball-pull interaction motor motif.
+lit_381_0,lit_381,hg1 MN,lit,This neuron innervates the first haltere homolog steering muscle.
+lit_381_1,lit_381,hg1 MN,lit,Silencing this neuron during courtship reduces the production of sine song.
+,lit_387,mesVUM-MJ,lit,
+lit_383_0,lit_383,hg3 MN,lit,This neuron innervates the third haltere homolog steering muscle.
+lit_383_1,lit_383,hg3 MN,lit,Silencing this neuron during courtship increases the fraction of slow-mode pulse song pulses.
+lit_382_0,lit_382,hg2 MN,lit,This neuron innervates the second haltere homolog steering muscle.
+lit_382_1,lit_382,hg2 MN,lit,Activation of this neuron during flight increases inter-fly variance of all measured wing kinematic parameters without changing mean values.
+lit_382_2,lit_382,hg2 MN,lit,Silencing of this neuron during courtship reduces sine song production.
+lit_385_0,lit_385,il3LN6,lit,This neuron provides contralateral inhibition to lPNs.
+lit_385_1,lit_385,il3LN6,lit,This neuron sharpens bilateral cVA contrast.
+lit_388_0,lit_388,oviDNa,lit,This neuron computes a population-level rise-to-threshold signal to trigger the motor program for egg-laying behavior.
+lit_386_0,lit_386,l-LNv,lit,This neuron integrates light and circadian signals.
+lit_386_1,lit_386,l-LNv,lit,This neuron drives morning arousal.
+lit_386_2,lit_386,l-LNv,lit,This neuron regulates sleep timing via PDF release.
+lit_389_0,lit_389,oviDNb,lit,This neuron integrates substrate value and internal state to compute a rise-to-threshold calcium signal that triggers the egg-deposition motor program.
+lit_391_0,lit_391,pC1a,lit,This neuron responds to mating status signals.
+lit_391_1,lit_391,pC1a,lit,This neuron suppresses oviposition.
+lit_391_2,lit_391,pC1a,lit,This neuron modulates female receptivity.
+lit_391_3,lit_391,pC1a,lit,This neuron inhibits OviIN neurons.
+lit_384_0,lit_384,i2 MN,lit,This neuron innervates the phasic first axillary steering muscle.
+lit_384_1,lit_384,i2 MN,lit,Activation of this neuron during flight produces the strongest recorded flight kinematic effect.
+lit_384_2,lit_384,i2 MN,lit,Activation of this neuron during flight adjusts stroke amplitude.
+lit_384_3,lit_384,i2 MN,lit,Activation of this neuron during flight adjusts forward deviation.
+lit_384_4,lit_384,i2 MN,lit,Activation of this neuron during flight adjusts backward deviation.
+lit_384_5,lit_384,i2 MN,lit,Activation of this neuron during flight adjusts wingbeat frequency.
+lit_393_0,lit_393,pC1c,lit,This neuron is disinhibited by mating.
+lit_393_1,lit_393,pC1c,lit,This neuron promotes wakefulness.
+lit_393_2,lit_393,pC1c,lit,This neuron suppresses dFB sleep-promoting neurons.
+lit_390_0,lit_390,oviIN,lit,"This neuron integrates mating signals, food signals, and circadian signals."
+lit_390_1,lit_390,oviIN,lit,This neuron inhibits oviposition.
+lit_390_2,lit_390,oviIN,lit,This neuron prevents runaway circuit activity.
+lit_390_3,lit_390,oviIN,lit,This neuron gates egg-laying based on internal physiological state.
+lit_394_0,lit_394,pC1d,lit,This neuron integrates social behavior signals.
+lit_394_1,lit_394,pC1d,lit,This neuron drives time-locked aggression.
+lit_394_2,lit_394,pC1d,lit,This neuron facilitates persistent female aggression through headbutting and chasing.
+lit_397_0,lit_397,pIP10,lit,This neuron computes descending motor commands that transform brain song decisions into deterministic pulse song wing extension behaviors.
+lit_392_0,lit_392,pC1b,lit,This neuron controls female sexual receptivity.
+lit_392_1,lit_392,pC1b,lit,This neuron is a potential mediator of circadian regulation of female mating receptivity.
+lit_392_2,lit_392,pC1b,lit,This neuron is a potential feedback conduit conveying mating status to the circadian clock.
+lit_398_0,lit_398,pMP2,lit,This neuron computes pulse song selection.
+lit_398_1,lit_398,pMP2,lit,This neuron drives motor programs to produce courtship song in males.
+lit_403_0,lit_403,vMS17,lit,This neuron controls male courtship song production.
+lit_399_0,lit_399,ps1 MN,lit,This neuron innervates the posterior sternopleural steering muscle.
+lit_399_1,lit_399,ps1 MN,lit,Silencing this neuron during courtship reduces the production of pulse song.
+lit_402_0,lit_402,vMS11,lit,This neuron controls wing extension.
+lit_402_1,lit_402,vMS11,lit,This neuron controls cycles per pulse (CPP) of the song.
+lit_404_0,lit_404,vPR6,lit,This neuron computes interpulse intervals.
+lit_404_1,lit_404,vPR6,lit,This neuron modulates pulse mode selection to drive pulse song production.
+lit_404_2,lit_404,vPR6,lit,This neuron modulates pulse mode selection to tune pulse song production.
+lit_401_0,lit_401,tp2 MN,lit,This neuron innervates the tergopleural steering muscle.
+lit_401_1,lit_401,tp2 MN,lit,Silencing this neuron during courtship disrupts nearly all aspects of courtship song production.
+lit_401_2,lit_401,tp2 MN,lit,Activation of this neuron during flight produces no observable kinematic phenotype.
+lit_400_0,lit_400,s-LNv,lit,This neuron acts as a master circadian pacemaker.
+lit_400_1,lit_400,s-LNv,lit,This neuron generates locomotor rhythms.
+lit_400_2,lit_400,s-LNv,lit,This neuron synchronizes locomotor rhythms.
+lit_400_3,lit_400,s-LNv,lit,This neuron drives anticipatory morning activity peaks.
+lit_400_4,lit_400,s-LNv,lit,This neuron drives anticipatory evening activity peaks.
+lit_406_0,lit_406,vpoEN,lit,This neuron responds to conspecific pulse song inter-pulse intervals.
+lit_406_1,lit_406,vpoEN,lit,This neuron drives female sexual receptivity.
+lit_406_2,lit_406,vpoEN,lit,This neuron sends auditory input to vpoDNs.
+lit_405_0,lit_405,vpoDN,lit,This neuron integrates auditory signals.
+lit_405_1,lit_405,vpoDN,lit,This neuron integrates internal sexual state signals.
+lit_405_2,lit_405,vpoDN,lit,This neuron drives conserved vaginal plate opening.
+lit_405_3,lit_405,vpoDN,lit,This neuron signals female receptivity for copulation.
+lit_409_0,lit_409,yDm8,lit,This neuron computes linear color signals via broad inhibition to transform visual input.
+lit_409_1,lit_409,yDm8,lit,This neuron serves as a key medulla interneuron for color processing.
+lit_407_0,lit_407,vpoIN,lit,This neuron responds to courtship song signals.
+lit_407_1,lit_407,vpoIN,lit,This neuron responds to agonistic song signals.
+lit_407_2,lit_407,vpoIN,lit,This neuron suppresses female sexual receptivity.
+lit_408_0,lit_408,w-cHIN,lit,This neuron responds to haltere mechanosensory information.
+lit_408_1,lit_408,w-cHIN,lit,This neuron relays haltere mechanosensory information to the contralateral wing neuropil.
+lit_408_2,lit_408,w-cHIN,lit,This neuron takes part in coordinating wing position during flight.

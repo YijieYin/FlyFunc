@@ -3,6 +3,7 @@
 Writes, under <data-dir>/<dataset>/:
   targets.csv  every scored type that has claims (cell_type, super_class)
   panel.csv    the panel types whose claims every prediction is also checked against
+  names.csv    every cell type with the anonymised name to use for it in prompts
 
 Run once per dataset version, after split_claims.py.
 
@@ -15,7 +16,7 @@ import os
 
 import pandas as pd
 
-from common import CONNECTOME_DIR, DATASETS, load_types, sample_panel
+from common import CONNECTOME_DIR, DATASETS, anonymised_names, load_types, sample_panel
 
 
 def parse_args():
@@ -40,6 +41,8 @@ def main():
     os.makedirs(out, exist_ok=True)
     targets.to_csv(os.path.join(out, "targets.csv"), index=False)
     panel.to_csv(os.path.join(out, "panel.csv"), index=False)
+    anonymised_names(args.dataset, args.connectome_dir).to_csv(
+        os.path.join(out, "names.csv"), index=False)
     n_panel_claims = claims.cell_type.isin(panel.cell_type).sum()
     print(f"{args.dataset}: {len(types)} scored types, {len(targets)} with claims; "
           f"panel of {len(panel)} types ({n_panel_claims} claims)")

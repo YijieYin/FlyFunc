@@ -33,9 +33,10 @@ PORT=$((20000 + RANDOM % 20000))
 SCRIPT="$1"
 shift
 
-# Reasoning is switched off: both tasks are short judgments, and it is much faster.
+# Thinking is switched off (both tasks are short judgments, and it is much faster).
+# --reasoning off removes it from the chat template; the zero budget is a backstop.
 "$LLAMA_BIN" -m "$GGUF" --port "$PORT" -ngl 99 --no-mmap --jinja \
-    --ctx-size $((CTX_PER_SLOT * N_PARALLEL)) -np "$N_PARALLEL" --reasoning-budget 0 \
+    --ctx-size $((CTX_PER_SLOT * N_PARALLEL)) -np "$N_PARALLEL" --reasoning off --reasoning-budget 0 \
     > "logs/llama_server_${SLURM_JOB_ID}.log" 2>&1 &
 SERVER_PID=$!
 trap 'kill $SERVER_PID' EXIT
