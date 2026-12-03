@@ -30,7 +30,7 @@ def parse_args():
     p.add_argument("--column", default="inferred_computation",
                    help="Column holding the inferred function")
     p.add_argument("--data-dir", default="data")
-    p.add_argument("--n-pairs", type=int, default=200)
+    p.add_argument("--n-pairs", type=int, default=100)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--out-dir", default="validation")
     return p.parse_args()

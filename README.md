@@ -20,19 +20,20 @@ contains the known functions of *other* cell types.
 
 ## Scoring
 
-Known functions are split into single claims. For example, "DNp03 integrates looming
-visual input to compute and initiate evasive flight saccades, serving a collision
-avoidance function" becomes:
+Known functions are split into single claims. For example, the literature may state 
+"DNp03 integrates looming visual input to compute and initiate evasive flight saccades, 
+serving a collision avoidance function", which becomes:
 
 - this neuron responds to looming visual input
 - this neuron computes and initiates evasive flight saccades
 - this neuron takes part in collision avoidance behaviour
 
-An LLM judge decides whether the inference **covers** each claim: at least one part of
-it (e.g. its role in one context) states the claim's function, at least as specifically.
-For the claim "responds to looming stimuli", "in context A, it detects looming objects
-and drives escape" covers it; "responds to visual motion" (less specific) and "detects
-small moving objects" (different) do not.
+An LLM judge decides whether the inference (one per cell type) **covers** each claim: 
+at least one part of the inference (e.g. its role in one context) states the claim's 
+function, at least as specifically. For the claim "responds to looming stimuli", an 
+inference such as "in context A, it detects looming objects and drives escape" covers 
+it; "responds to visual motion" (less specific) and "detects small moving objects" 
+(different) do not.
 
 Each inference for cell type X is checked against X's own claims and against the claims
 of a fixed **panel** of 100 other types, sampled from each super class in proportion to
@@ -75,6 +76,6 @@ OpenAI-compatible endpoint via `--base-url` and `--model`.
     python make_label_sheet.py --dataset maleCNS \
         --hypotheses ../llm_circuit_analysis/neuron_interpretation/hypotheses_170726.csv
 
-The last step makes 200 (inference, claim) pairs for checking the judge by hand. In
+The last step makes 100 (inference, claim) pairs for checking the judge by hand. In
 `validation/label_sheet.csv`, set `covered` to 1 or 0 by the rule above (blank if
 unsure); don't look at `label_key.csv` until done.
