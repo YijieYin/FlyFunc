@@ -50,7 +50,7 @@ huggingface-cli download <repo> --include "*Q8_0*" --local-dir /path/to/models
 | `-ngl 99` | put the whole model on the GPU |
 | `--jinja` | use the model's own chat template; needed for the reasoning setting to apply |
 | `--reasoning off`, `--reasoning-budget 0` | no thinking: the judgments are short, and it is much faster. `--reasoning off` removes thinking from the chat template; with only the zero budget, replies can arrive empty |
-| `-np N`, `--ctx-size N × per-slot` | N requests at once; the context is shared among them, so each gets `ctx-size / N` tokens. A request (prediction + 40 claims + answer) must fit in one share |
+| `-np N`, `--ctx-size N × per-slot` | N requests at once; the context is shared among them, so each gets `ctx-size / N` tokens. A request (prediction + one claim + answer, a few hundred tokens) must fit in one share |
 | `--no-mmap` | read the model into memory up front. The server answers only once the whole file is read: ~11 min for 37 GB from a network disk |
 
 Override them at submission: `GGUF=... N_PARALLEL=4 CTX_PER_SLOT=16384 sbatch run_with_llama.sh ...`.

@@ -1,9 +1,9 @@
 """Score predicted neuron functions against the known claims.
 
-For each target cell type, an LLM judge decides which claims the prediction covers:
-the type's own claims, mixed with the claims of the false-cover panel (other types).
-The claims are shuffled and shown in chunks, so the judge cannot tell which are the
-type's own.
+For each target cell type, an LLM judge decides whether the prediction covers each
+claim: the type's own claims and those of the false-cover panel (other types). Each
+(prediction, claim) pair is judged on its own, so the judge cannot tell which claims
+are the type's own, and a verdict does not depend on the other claims.
 
 Per type:
   recall              share of its own claims covered
@@ -28,24 +28,24 @@ import pandas as pd
 from openai import OpenAI
 from tqdm import tqdm
 
-from common import DATASETS, call_json
+from common import DATASETS
 
-SYSTEM_PROMPT = """You compare a predicted description of a Drosophila neuron type's function with a numbered list of claims about neuron function.
+SYSTEM_PROMPT = """You compare a predicted description of a Drosophila neuron type's function with one claim about neuron function.
 
-The prediction may describe several roles, for example different roles in different contexts. A claim is covered if at least one part of the prediction states the same function as the claim, at least as specifically. For example, for the claim "this neuron responds to looming stimuli":
+The prediction may describe several roles, for example different roles in different contexts. The claim is covered if at least one part of the prediction states the same function as the claim, at least as specifically. For example, for the claim "this neuron responds to looming stimuli":
 - covered: "in context A, it detects looming objects and drives escape"
 - not covered: "it responds to visual motion" (less specific than the claim)
 - not covered: "it detects small moving objects" (a different function)
 
-Judge each claim on its own, on function only. Cell-type names in the prediction are anonymised and carry no meaning.
+Judge on function only. Cell-type names in the prediction are anonymised and carry no meaning.
 
-Return exactly one JSON object: {"covered": [numbers of the covered claims]}"""
+Answer with one word: yes if the claim is covered, no if not."""
 
 USER_TEMPLATE = """Prediction:
 {prediction}
 
-Claims:
-{claims}"""
+Claim:
+{claim}"""
 
 
 def parse_args():
@@ -63,10 +63,22 @@ def parse_args():
                    help="Judge model name sent to the endpoint (llama-server ignores it)")
     p.add_argument("--workers", type=int, default=8,
                    help="Requests in flight at once; match the server's parallel slots")
-    p.add_argument("--chunk-size", type=int, default=40,
-                   help="Claims shown to the judge per request")
     p.add_argument("--seed", type=int, default=0)
     return p.parse_args()
+
+
+def judge(client, model, prediction, claim, seed=0, retries=3):
+    """Return whether the prediction covers the claim."""
+    for attempt in range(retries):
+        response = client.chat.completions.create(
+            model=model, temperature=0.0, seed=seed + attempt, max_tokens=4,
+            messages=[{"role": "system", "content": SYSTEM_PROMPT},
+                      {"role": "user", "content": USER_TEMPLATE.format(prediction=prediction,
+                                                                       claim=claim)}])
+        answer = (response.choices[0].message.content or "").strip().lower()
+        if answer.startswith(("yes", "no")):
+            return answer.startswith("yes")
+    raise RuntimeError(f"no yes/no answer after {retries} attempts: {answer!r}")
 
 
 def load_predictions(path, column):
@@ -100,41 +112,30 @@ def main():
         with open(judgments_path) as fh:
             done = {(j["cell_type"], j["claim_id"]) for j in map(json.loads, fh)}
 
-    # One job per (target, chunk of claims still to judge).
+    # One request per (target, claim) pair not yet judged.
     jobs = []
-    for i, target in enumerate(targets.cell_type):
+    for target in targets.cell_type:
         if target not in predictions:
             continue
-        own = claims[claims.cell_type == target]
-        others = panel_claims[panel_claims.cell_type != target]
-        todo = pd.concat([own, others])
-        todo = todo[[(target, c) not in done for c in todo.claim_id]]
-        todo = todo.iloc[np.random.default_rng([args.seed, i]).permutation(len(todo))]
-        for start in range(0, len(todo), args.chunk_size):
-            jobs.append((target, todo.iloc[start:start + args.chunk_size]))
-    print(f"{len(done)} judgments already made, {len(jobs)} requests to send")
+        todo = pd.concat([claims[claims.cell_type == target],
+                          panel_claims[panel_claims.cell_type != target]])
+        jobs += [(target, cid, claim) for cid, claim in zip(todo.claim_id, todo.claim)
+                 if (target, cid) not in done]
+    print(f"{len(done)} judgments already made, {len(jobs)} to make")
 
     client = OpenAI(base_url=args.base_url, api_key=os.environ.get("OPENAI_API_KEY", "none"))
 
-    def judge(target, chunk):
-        listing = "\n".join(f"{k + 1}. {c}" for k, c in enumerate(chunk.claim))
-        result = call_json(client, args.model, SYSTEM_PROMPT,
-                           USER_TEMPLATE.format(prediction=predictions[target], claims=listing),
-                           seed=args.seed)
-        covered = {int(k) for k in result.get("covered", []) if str(k).strip().isdigit()}
-        return [{"cell_type": target, "claim_id": cid, "covered": k + 1 in covered}
-                for k, cid in enumerate(chunk.claim_id)]
+    def run(target, cid, claim):
+        return {"cell_type": target, "claim_id": cid,
+                "covered": judge(client, args.model, predictions[target], claim, args.seed)}
 
-    with ThreadPoolExecutor(args.workers) as pool, open(judgments_path, "a") as fh:
-        futures = [pool.submit(judge, t, c) for t, c in jobs]
-        for future in tqdm(as_completed(futures), total=len(futures)):
+    with ThreadPoolExecutor(args.workers) as pool, open(judgments_path, "a", buffering=1) as fh:
+        futures = [pool.submit(run, *job) for job in jobs]
+        for future in tqdm(as_completed(futures), total=len(futures), mininterval=30):
             try:
-                rows = future.result()
+                fh.write(json.dumps(future.result()) + "\n")
             except Exception as e:
                 print(f"  failed: {e}")
-                continue
-            fh.writelines(json.dumps(r) + "\n" for r in rows)
-            fh.flush()
 
     # ---- Scores ----
     with open(judgments_path) as fh:
