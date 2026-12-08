@@ -34,8 +34,11 @@ Common problems:
 
 ## 2. Get a model
 
-Any chat model in GGUF format works. The reference judge is Qwen3.6-35B-A3B
-(Q8_0, 37 GB; Q4_K_M, about 21 GB, fits smaller GPUs). Download to a large disk, not
+Any chat model in GGUF format works. The reference judge is Qwen3-30B-A3B-Instruct-2507
+(`bartowski/Qwen_Qwen3-30B-A3B-Instruct-2507-GGUF`, Q8_0, 32 GB; Q4_K_M, about 19 GB,
+fits smaller GPUs). Prefer a model with attention only: llama-server can then reuse the
+part of the prompt shared by all claims of a type (instructions and prediction). Hybrid
+models such as Qwen3.5/3.6 reprocess the whole prompt for every claim, about 9× slower. Download to a large disk, not
 your home folder:
 
 ```bash
@@ -51,9 +54,9 @@ huggingface-cli download <repo> --include "*Q8_0*" --local-dir /path/to/models
 | `--jinja` | use the model's own chat template; needed for the reasoning setting to apply |
 | `--reasoning off`, `--reasoning-budget 0` | no thinking: the judgments are short, and it is much faster. `--reasoning off` removes thinking from the chat template; with only the zero budget, replies can arrive empty |
 | `-np N`, `--ctx-size N × per-slot` | N requests at once; the context is shared among them, so each gets `ctx-size / N` tokens. A request (prediction + one claim + answer, a few hundred tokens) must fit in one share |
-| `--no-mmap` | read the model into memory up front. The server answers only once the whole file is read: ~11 min for 37 GB from a network disk |
+| `--no-mmap` | read the model into memory up front. The server answers only once the whole file is read: ~10 min for 32 GB from a network disk |
 
-Override them at submission: `GGUF=... N_PARALLEL=4 CTX_PER_SLOT=16384 sbatch run_with_llama.sh ...`.
+Override them at submission: `GGUF=... N_PARALLEL=8 CTX_PER_SLOT=4096 sbatch run_with_llama.sh ...`.
 The server log is `logs/llama_server_<jobid>.log`; check it first when a job fails.
 
 ## 4. Test by hand

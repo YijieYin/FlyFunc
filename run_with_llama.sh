@@ -24,10 +24,10 @@ export LD_LIBRARY_PATH=/public/gcc/12_2_0/lib64:$LD_LIBRARY_PATH
 source ~/miniconda3/etc/profile.d/conda.sh
 conda activate llm
 
-GGUF="${GGUF:-/cephfs2/yyin/huggingface/hub/qwen36_gguf/allura-org_Qwen3.6-35B-A3B-Anko-Q8_0.gguf}"
+GGUF="${GGUF:-/cephfs2/yyin/huggingface/hub/qwen3_30b_gguf/Qwen_Qwen3-30B-A3B-Instruct-2507-Q8_0.gguf}"
 LLAMA_BIN="${LLAMA_BIN:-$HOME/llama.cpp/build/bin/llama-server}"
-N_PARALLEL="${N_PARALLEL:-8}"         # requests served at once
-CTX_PER_SLOT="${CTX_PER_SLOT:-8192}"  # tokens per request: prompt + answer
+N_PARALLEL="${N_PARALLEL:-16}"        # requests served at once
+CTX_PER_SLOT="${CTX_PER_SLOT:-2048}"  # tokens per request: prompt + answer
 PORT=$((20000 + RANDOM % 20000))
 
 SCRIPT="$1"
@@ -41,7 +41,7 @@ shift
 SERVER_PID=$!
 trap 'kill $SERVER_PID' EXIT
 
-# The whole GGUF is read before the server answers (~11 min for 37 GB off cephfs2).
+# The whole GGUF is read before the server answers (~10 min for 32 GB off cephfs2).
 for _ in $(seq 1 270); do
     curl -sf "http://localhost:$PORT/health" > /dev/null && break
     kill -0 $SERVER_PID 2> /dev/null || { echo "llama-server exited early; see logs/llama_server_${SLURM_JOB_ID}.log"; exit 1; }
