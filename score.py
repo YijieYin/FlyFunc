@@ -119,14 +119,15 @@ def main():
             continue
         todo = pd.concat([claims[claims.cell_type == target],
                           panel_claims[panel_claims.cell_type != target]])
-        jobs += [(target, cid, claim) for cid, claim in zip(todo.claim_id, todo.claim)
-                 if (target, cid) not in done]
+        jobs += [(target, cid, ct, claim) for cid, ct, claim
+                 in zip(todo.claim_id, todo.cell_type, todo.claim) if (target, cid) not in done]
     print(f"{len(done)} judgments already made, {len(jobs)} to make")
 
     client = OpenAI(base_url=args.base_url, api_key=os.environ.get("OPENAI_API_KEY", "none"))
 
-    def run(target, cid, claim):
-        return {"cell_type": target, "claim_id": cid,
+    def run(target, cid, claim_cell_type, claim):
+        return {"cell_type": target, "prediction": predictions[target], "claim_id": cid,
+                "claim_cell_type": claim_cell_type, "claim": claim,
                 "covered": judge(client, args.model, predictions[target], claim, args.seed)}
 
     with ThreadPoolExecutor(args.workers) as pool, open(judgments_path, "a", buffering=1) as fh:
@@ -153,10 +154,10 @@ def main():
 
         recall, false_cover = rate(own), rate(others.claim_id)
         rows.append({"cell_type": target, "super_class": super_class[target],
-                     "has_prediction": target in predictions,
                      "recall": recall, "false_cover": false_cover,
                      "false_cover_same": rate(same.claim_id),
-                     "score": recall - false_cover})
+                     "score": recall - false_cover,
+                     "prediction": predictions.get(target, "")})
     per_type = pd.DataFrame(rows)
     per_type.to_csv(os.path.join(args.out_dir, "per_type.csv"), index=False)
 
@@ -167,7 +168,7 @@ def main():
     summary = {
         "dataset": args.dataset, "predictions": args.predictions, "column": args.column,
         "judge_model": args.model, "seed": args.seed,
-        "n_targets": len(per_type), "n_predicted": int(per_type.has_prediction.sum()),
+        "n_targets": len(per_type), "n_predicted": int((per_type.prediction != "").sum()),
         "n_missing_judgments": int(n_missing),
         "score": per_type.score.mean(), "recall": per_type.recall.mean(),
         "false_cover": per_type.false_cover.mean(),

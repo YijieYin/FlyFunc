@@ -64,8 +64,10 @@ types, and the prediction `insufficient_info`, score 0. Then:
     mkdir -p logs
     sbatch run_with_llama.sh score.py --dataset maleCNS --predictions preds.csv --out-dir results/mine
 
-This writes `summary.json` (overall scores), `per_type.csv` and `judgments.jsonl` (every
-judge decision; an interrupted run resumes from it). `run_with_llama.sh` serves the
+This writes `summary.json` (overall scores), `per_type.csv` (scores and the prediction
+of each type) and `judgments.jsonl` (every judge decision, with the prediction and the
+claim's text and cell type; an interrupted run resumes from it). To see what a type missed, look up its
+own claims (`claim_cell_type` equal to `cell_type`) with `covered` false. `run_with_llama.sh` serves the
 judge on a GPU node ([setup](docs/llama_server.md)); `score.py` also accepts any
 OpenAI-compatible endpoint via `--base-url` and `--model`.
 
