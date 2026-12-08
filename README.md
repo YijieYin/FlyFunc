@@ -73,9 +73,6 @@ OpenAI-compatible endpoint via `--base-url` and `--model`.
 
     sbatch run_with_llama.sh split_claims.py          # statements -> data/claims.csv
     python build_dataset.py --dataset FAFB            # targets, panel, names -> data/FAFB/
-    python make_label_sheet.py --dataset maleCNS \
-        --hypotheses ../llm_circuit_analysis/neuron_interpretation/hypotheses_170726.csv
 
-The last step makes 100 (inference, claim) pairs for checking the judge by hand. In
-`validation/label_sheet.csv`, set `covered` to 1 or 0 by the rule above (blank if
-unsure); don't look at `label_key.csv` until done.
+The judge was checked against 100 hand-labelled (inference, claim) pairs; see
+`validation/`.

@@ -7,18 +7,20 @@ labelling.
 
 The hand labels are the reference for choosing and checking the LLM judge.
 
-Usage:
-    python make_label_sheet.py --dataset maleCNS \
+Usage, from the repo root:
+    python validation/make_label_sheet.py --dataset maleCNS \
         --hypotheses ../llm_circuit_analysis/neuron_interpretation/hypotheses_170726.csv
 """
 
 import argparse
 import os
+import sys
 
 import numpy as np
 import pandas as pd
 
-from common import DATASETS
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from common import DATASETS  # noqa: E402
 
 
 def parse_args():
