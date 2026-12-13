@@ -9,7 +9,7 @@ The hand labels are the reference for choosing and checking the LLM judge.
 
 Usage, from the repo root:
     python validation/make_label_sheet.py --dataset maleCNS \
-        --hypotheses ../llm_circuit_analysis/neuron_interpretation/hypotheses_170726.csv
+        --hypotheses ../llm_circuit_analysis/neuron_interpretation/hypotheses/hypotheses_170726.csv
 """
 
 import argparse
